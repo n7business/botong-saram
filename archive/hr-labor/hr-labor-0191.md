@@ -3,7 +3,7 @@ id: hr-labor-0191
 domain: hr-labor
 claim: 2026년 11월 보험료부터 장기요양보험료는 '건강보험료 × 13.14%'로 계산하므로, 직원 급여에서 장기요양보험료를 공제할 때 급여
   프로그램이나 엑셀 계산식을 이 비율로 바꿔야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 노인장기요양보험법
   article: 제9조
   effective: '2026-11-13'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 장기요양보험료

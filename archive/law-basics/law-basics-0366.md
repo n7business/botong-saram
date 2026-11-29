@@ -3,7 +3,7 @@ id: law-basics-0366
 domain: law-basics
 claim: 방문판매법 위반 신고포상금은 이전에 1천만 원이던 한도가 없어지고 과징금 부과액의 최대 10%까지 지급되므로, 과징금이 큰 위반일수록
   신고 유인이 커진다는 점을 알아야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 방문판매 등에 관한 법률 시행령
   article: null
   effective: '2026-11-18'
+  revised_note: 2026-11-24 개정 시행
+  current_effective: '2026-11-24'
 contributor: null
 tags:
 - 방문판매법

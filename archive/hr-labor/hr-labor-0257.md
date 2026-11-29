@@ -3,7 +3,7 @@ id: hr-labor-0257
 domain: hr-labor
 claim: 직원 본인뿐 아니라 배우자나 부양가족이 6개월 이상 요양해야 하는 질병·부상으로 직원이 연간 임금총액의 12.5%를 넘는 의료비를 부담해도
   퇴직금 중간정산을 해 줄 수 있으며, 이때 의료비는 소득세법 시행령 제118조의5에서 정한 의료비만 인정된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 근로자퇴직급여 보장법 시행령
   article: 제3조제1항제3호
   effective: '2026-11-28'
+  revised_note: 2026-03-24 개정 시행
+  current_effective: '2026-03-24'
 contributor: null
 tags:
 - 퇴직금

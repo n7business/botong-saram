@@ -3,7 +3,7 @@ id: business-plan-0496
 domain: business-plan
 claim: 창업 예정 3개월 이내이거나 창업한 지 6개월이 안 된 사업자는 2026-11-29 23:59까지 구글폼으로 신청하면 12월 10일 강남구여성능력개발센터에서
   모두의창업 멘토에게 BM·마케팅이나 서비스 개발 고도화를 주제로 50분 동안 1:1 창업 멘토링을 받을 수 있으며, 교육비는 5,000원이다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-18'
 last_confirmed: '2026-11-18'
-review_by: null
+review_by: '2026-11-29'
 supersedes: null
 superseded_by: null
 experiment: null

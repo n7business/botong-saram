@@ -3,7 +3,7 @@ id: hr-labor-0192
 domain: hr-labor
 claim: 연말정산이나 퇴직정산 때 2026년 10월분까지의 장기요양보험료는 예전 산식으로 계산하므로, 지난달 보험료까지 13.14%로 다시 계산해
   정산하면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 노인장기요양보험법
   article: 제9조
   effective: '2026-11-13'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 장기요양보험료

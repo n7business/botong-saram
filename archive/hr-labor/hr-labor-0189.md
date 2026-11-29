@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 경북 포항시와 충남 서산시의 사업주는 2026년 11월 21일부터 2027년 11월 20일까지 고용위기 선제대응지역 우대를 받아 다른
   지역보다 높은 수준의 고용유지지원금을 받을 수 있으므로, 경영이 어려워져 감원을 검토한다면 해고 전에 휴업·휴직으로 고용을 유지하고 고용유지지원금
   신청부터 검토해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 고용보험법
   article: 제21조
   effective: '2026-11-21'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 고용유지지원금

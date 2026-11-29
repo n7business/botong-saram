@@ -3,7 +3,7 @@ id: hr-labor-0169
 domain: hr-labor
 claim: 직원과 짜고 허위 이직신고를 해서 실업급여를 받게 하는 공모형 부정수급은 자진신고를 해도 감면 혜택이 없고, 제보자는 최대 5,000만
   원의 신고포상금을 받으므로 직원의 실업급여를 위해 퇴사 사유를 꾸며 주면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 고용보험법
   article: 제112조
   effective: '2026-11-09'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 부정수급

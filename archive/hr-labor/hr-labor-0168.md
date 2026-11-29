@@ -3,7 +3,7 @@ id: hr-labor-0168
 domain: hr-labor
 claim: 고용장려금이나 직업능력개발 지원금을 부정하게 받은 사실이 있으면 노동부 조사가 시작되기 전에 자진신고해야 추가징수를 면제받고 지급제한기간도
   최대 3분의 1까지 줄일 수 있으며, 조사가 시작된 뒤에는 이 혜택을 받을 수 없다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 고용보험법
   article: 제35조
   effective: '2026-11-09'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 부정수급

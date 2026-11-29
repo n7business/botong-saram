@@ -3,7 +3,7 @@ id: law-basics-0365
 domain: law-basics
 claim: 방문판매·후원방문판매 사업자가 방문판매법을 어기면 그 위반에 가담한 임직원도 공정위에 신고해 포상금을 받을 수 있으므로, 직원에게 위법한
   영업을 시키면 내부 신고로 드러날 위험이 커졌다는 점을 알아야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 방문판매 등에 관한 법률 시행령
   article: null
   effective: '2026-11-18'
+  revised_note: 2026-11-24 개정 시행
+  current_effective: '2026-11-24'
 contributor: null
 tags:
 - 방문판매법

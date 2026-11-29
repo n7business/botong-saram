@@ -3,7 +3,7 @@ id: hr-labor-0170
 domain: hr-labor
 claim: 같은 사업장에서 실업급여를 3회 이상 반복해서 받은 사람의 허위 이직신고 여부를 고용노동부가 2026년 11월 9일부터 12월 31일까지
   특별점검하므로, 같은 직원을 퇴사시켰다가 다시 채용하는 사업장은 이직할 때마다 실제 사유를 보여 주는 자료를 남겨 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 고용보험법
   article: 제62조
   effective: '2026-11-09'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 실업급여

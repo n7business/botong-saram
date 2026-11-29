@@ -3,7 +3,7 @@ id: hr-labor-0084
 domain: hr-labor
 claim: 회사가 먼저 퇴직을 권했다면 위로금·퇴사일을 담은 권고사직 합의서를 쓰고 이직 사유도 사실대로 '권고사직'으로 신고해야 하며, 자진퇴사를
   권고사직으로 허위 신고하면 부정수급 공모가 된다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 고용보험법
   article: null
   effective: '2026-11-06'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 권고사직

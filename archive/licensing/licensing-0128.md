@@ -3,7 +3,7 @@ id: licensing-0128
 domain: licensing
 claim: 고용보험 당연적용 사업장이 직원을 가입시키지 않았어도 근로자가 근무 사실을 증명해 피보험자격 확인청구를 하면 폐업 여부와 관계없이 3년
   이내 근무기간이 소급 가입되어 실업급여를 받을 수 있으므로, 사업주는 퇴사·폐업으로 미가입 문제가 끝났다고 보면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -28,6 +28,8 @@ law_ref:
   law: 고용보험법
   article: 제17조
   effective: '2026-11-07'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 고용보험

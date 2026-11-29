@@ -3,7 +3,7 @@ id: business-plan-0722
 domain: business-plan
 claim: 창업 3년 미만 초기창업기업이나 예비창업자는 2026-11-29 23:59까지 이메일(sjm@hufs.ac.kr)로 신청하면 용인 한국외대
   글로벌캠퍼스 창업보육센터의 15평 보육실에 최대 5년 동안 입주할 수 있지만, 월 임대료 442,200원과 보증금 330만 원을 내야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-28'
 last_confirmed: '2026-11-28'
-review_by: null
+review_by: '2026-11-29'
 supersedes: null
 superseded_by: null
 experiment: null

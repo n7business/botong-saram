@@ -3,7 +3,7 @@ id: licensing-0061
 domain: licensing
 claim: 자영업자도 고용보험에 가입했거나 가입된 것으로 보는 경우에는 실업급여 수급 대상인 피보험자가 되므로, 폐업에 대비하려는 사업주는 자영업자
   고용보험 가입 여부를 먼저 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 고용보험법
   article: 제2조제1호
   effective: '2026-11-05'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 고용보험

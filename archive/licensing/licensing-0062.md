@@ -3,7 +3,7 @@ id: licensing-0062
 domain: licensing
 claim: 실업급여를 받을 권리는 양도·압류·담보 제공이 금지되고 실업급여수급계좌에 입금된 금액 전액에 관한 채권도 압류할 수 없으므로, 사업주는
   직원에게 받을 돈이 있어도 실업급여를 담보로 잡거나 압류해 회수할 수 없다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 고용보험법
   article: 제38조
   effective: '2026-11-05'
+  revised_note: 2026-05-26 공포, 11-27 시행 개정
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 실업급여
