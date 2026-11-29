@@ -13,7 +13,7 @@ sources:
   quote: '소상공인365 데이터 정기 업데이트 중입니다. 일정 : (금) 18:00 ~ (일) 12:00'
   source: 소상공인365 (소진공 빅데이터 플랫폼)
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: '2027-02-26'
 supersedes: null
 superseded_by: null

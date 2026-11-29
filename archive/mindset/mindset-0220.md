@@ -1,7 +1,7 @@
 ---
 id: mindset-0220
 domain: mindset
-claim: 내 메뉴·콘텐츠·상품을 누가 베껴도 거기에 매달리지 말고, 따라오는 사람에게 지지 않도록 다음 것을 만들며 계속 발전하는 데 집중한다.
+claim: 내 메뉴·콘텐츠·상품을 누가 베껴도 맞서 싸우는 데 힘을 쓰지 않습니다. 기본기를 지키면서 다음 것을 만들어 계속 발전하는 데 집중합니다.
 status: verified
 evidence: consensus
 confidence: 0.4

@@ -13,7 +13,7 @@ sources:
   quote: 라이브 중에 '리액션 라이브' 설정을 허용 안 함으로 조정하면 새로운 리액션은 추가되지 않지만 이미 진행 중인 리액션은 계속됩니다.
   source: YouTube 크리에이터 (한국 공식 채널)
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: '2027-01-27'
 supersedes: null
 superseded_by: null

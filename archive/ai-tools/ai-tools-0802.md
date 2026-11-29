@@ -12,8 +12,13 @@ sources:
   seen: '2026-11-25'
   quote: 내 컴퓨터 안에서만 돌릴 수 있어서 회사 기밀 문서도 밖으로 안 나갑니다.
   source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
+- url: https://www.threads.com/@yun_ja_dong/post/DgSNFwMCY01
+  author: 윤자동 (@yun_ja_dong)
+  seen: '2026-11-29'
+  quote: 내 컴퓨터 안에서 돌릴 수 있어서 회의 내용이 밖으로 나가지 않습니다.
+  source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-11-25'
-last_confirmed: '2026-11-25'
+last_confirmed: '2026-11-29'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -17,8 +17,13 @@ sources:
   seen: '2026-11-24'
   quote: '[보도참고자료] 2027년도 적용 최저임금안 시간급 10,700원'
   source: 최저임금위원회 보도자료
+- url: https://www.youtube.com/watch?v=sCtrlID5ae4
+  author: 노무닥터 김기민 노무사 (@nomudoctor)
+  seen: '2026-11-29'
+  quote: 2027년 최저임금 시급이 1만 700원입니다.
+  source: 노무닥터 김기민 노무사 (@nomudoctor)
 first_seen: '2026-11-23'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: '2027-05-22'
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: 영상·음향 등 센서 정보와 로봇의 상태·행동 데이터를 시간 순서와 일치하도록 최소 사항을 규정한다.
   source: 산업통상부 보도자료
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: '2027-02-26'
 supersedes: null
 superseded_by: null

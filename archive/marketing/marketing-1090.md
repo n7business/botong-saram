@@ -12,8 +12,13 @@ sources:
   seen: '2026-11-28'
   quote: 그달에 가장 바이럴 된 밈을 (지수 라우럴 밈, 니온 앤 비욘 밈, 스윙스 밈 등)변형해서 제목으로 써놓으니까
   source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
+- url: https://www.instagram.com/p/DgMwGNrH-Vh/
+  author: w0rkhardpla2hard
+  seen: '2026-11-29'
+  quote: 저도 모르게 후킹 돼버려서 클릭하고 전문을 다 읽어보게 되더라구요.
+  source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: null
 supersedes: null
 superseded_by: null

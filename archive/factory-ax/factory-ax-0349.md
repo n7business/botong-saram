@@ -13,7 +13,7 @@ sources:
   quote: KS 제정안을 11월 27일부터 60일간 예고고시하고 산업계 의견을 수렴한다고 밝혔다.
   source: 산업통상부 보도자료
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: '2027-02-26'
 supersedes: null
 superseded_by: null

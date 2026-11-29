@@ -13,7 +13,7 @@ sources:
   quote: 순수익이 발생하는 경우 , 순수익의 일정 비율을 창작자 또는 창작자가 지정하는 단체에 지급
   source: 한국저작권위원회
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-29'
 review_by: null
 supersedes: null
 superseded_by: null
