@@ -18,7 +18,7 @@ sources:
   quote: 저도 모르게 후킹 돼버려서 클릭하고 전문을 다 읽어보게 되더라구요.
   source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null

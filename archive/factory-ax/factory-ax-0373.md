@@ -14,7 +14,7 @@ sources:
   quote: 23.47~26.02%의 잠정덤핑방지관세 부과를 재정경제부장관에게 건의하기로 의결하였다.
   source: 산업통상부 보도자료
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: '2027-02-27'
 supersedes: null
 superseded_by: null

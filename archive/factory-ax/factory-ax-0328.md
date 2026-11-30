@@ -13,7 +13,7 @@ sources:
   quote: 생기원이 자원효율등급제와 재생원료 인증제 추진 방안을 발표한다.
   source: 한국생산기술연구원 보도자료
 first_seen: '2026-11-25'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: '2027-02-23'
 supersedes: null
 superseded_by: null

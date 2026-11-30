@@ -13,7 +13,7 @@ sources:
   quote: 2022~2024년 세계 핵심원자재 교역의 약 16%가 한 가지 이상의 수출제한 조치를 적용받았다.
   source: 한국생산기술연구원 보도자료
 first_seen: '2026-11-25'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: '2027-02-23'
 supersedes: null
 superseded_by: null

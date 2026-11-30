@@ -14,7 +14,7 @@ sources:
   quote: 시정 불가·불응 등에 따라 행정조사로 전환하고 결과를 개인정보보호위원회로 통보합니다.
   source: 개인정보보호위원회
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: '2027-05-20'
 supersedes: null
 superseded_by: null

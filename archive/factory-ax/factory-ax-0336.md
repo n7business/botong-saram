@@ -13,7 +13,7 @@ sources:
   quote: 통신판매중개자이며 통신판매의 당사자가 아닙니다. 따라서 상품·거래정보 및 거래에 대하여 책임을 지지 않습니다.
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null

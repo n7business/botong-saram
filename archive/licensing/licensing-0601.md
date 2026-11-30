@@ -18,7 +18,7 @@ sources:
   quote: 생활법령정보를 위조·변조하여 제공하거나 근거자료로 제출하는 행위
   source: 법제처 생활법령정보
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: '2027-05-18'
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: '''모두의창업'' 키워드 알림을 등록해 두면 게시 시점을 놓치지 않습니다.'
   source: 스프링워터 파트너스 예창패 가이드
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null

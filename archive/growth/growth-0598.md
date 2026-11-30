@@ -12,8 +12,13 @@ sources:
   seen: '2026-11-28'
   quote: 통계조사의 원자료(raw data)는 MDIS 마이크로데이터통합서비스
   source: KOSIS 국가통계포털
+- url: https://kosis.kr/civilComplaint/qnaDetail.do?boardIdx=26500
+  author: KOSIS 국가통계포털
+  seen: '2026-11-30'
+  quote: 통계조사의 원자료(raw data)는 MDIS 마이크로데이터통합서비스
+  source: KOSIS 국가통계포털
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: '2027-02-26'
 supersedes: null
 superseded_by: null

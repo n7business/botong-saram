@@ -9,3 +9,5 @@
 ## 출처
 - YouTube 고객센터 (Google) · 2026-11-28 · https://support.google.com/youtube/answer/17427032?hl=ko
   > 원본 스트림의 크리에이터는 원본 스트림과 모든 리액션 스트림의 조회수, 시청 시간, 동시 시청률 측정항목을 합산하여 받게 됩니다.
+- YouTube 크리에이터 (@ytcreatorskorea) · 2026-11-20 · https://www.youtube.com/post/UgkxXNfu7-NfbgipxUcrkAspOYH2TqodQGiR
+  > 모든 리액션 스트림에서 발생한 조회수, 시청 시간, 동시 시청률이 원본 스트림 게시자에게 합산됩니다.

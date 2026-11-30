@@ -23,7 +23,7 @@ sources:
   quote: 2027년 최저임금 시급이 1만 700원입니다.
   source: 노무닥터 김기민 노무사 (@nomudoctor)
 first_seen: '2026-11-23'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: '2027-05-22'
 supersedes: null
 superseded_by: null

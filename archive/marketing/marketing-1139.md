@@ -13,7 +13,7 @@ sources:
   quote: 이제는 가게를 정하고 상권을 방문하기 때문이다.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null

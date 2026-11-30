@@ -13,7 +13,7 @@ sources:
   quote: 외국어번역 법령정보는 공식적 효력이 있는 번역물이 아니므로
   source: 국가법령정보센터
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null

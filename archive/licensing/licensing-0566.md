@@ -13,7 +13,7 @@ sources:
   quote: "법령에 관하여 설명이나 해석을 요구하는 질의민원\t14일 이내"
   source: 국민신문고
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null

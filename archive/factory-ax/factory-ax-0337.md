@@ -13,7 +13,7 @@ sources:
   quote: '#도금공정 중 도금욕 품질 예측을 위한 AI 학습용 데이터셋'
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: '2027-02-26'
 supersedes: null
 superseded_by: null

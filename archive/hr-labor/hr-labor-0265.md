@@ -13,7 +13,7 @@ sources:
   quote: 사고 직후 진료기록과 사고 경위서를 반드시 확보하세요.
   source: 박실로 노무사 블로그
 first_seen: '2026-11-28'
-last_confirmed: '2026-11-28'
+last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
 superseded_by: null
