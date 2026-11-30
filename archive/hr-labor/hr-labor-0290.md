@@ -3,7 +3,7 @@ id: hr-labor-0290
 domain: hr-labor
 claim: 장기요양보험료를 건강보험료의 13.14%로 계산하는 새 방식은 2026년 11월 보험료부터 적용되므로, 2026년 연말정산이나 직원 퇴직정산을
   할 때 2026년 10월 보험료까지는 예전 방식으로 계산해야 하며 1~10월분까지 13.14%로 다시 계산하면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 노인장기요양보험법
   article: 제9조
   effective: 2026-11 보험료분부터
+  revised_note: 2026-05-26 공포 개정이 2026-11-27 시행
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 장기요양보험료
