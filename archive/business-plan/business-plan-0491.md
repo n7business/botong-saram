@@ -4,7 +4,7 @@ domain: business-plan
 claim: 성남시에 살거나 사업장이 있는 예비 여성창업자나 창업 3년 이내 여성창업자는 2026-11-30 18:00까지 이메일(demi129@korea.kr)로
   신청하면 성남시 여성플러스센터 창업지원실에 보증금 50만 원, 월 관리비 5만 원(개방형)이나 7만 원(독립형)으로 입주할 수 있다. 다만 5개
   기업만 뽑는다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-17'
 last_confirmed: '2026-11-17'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

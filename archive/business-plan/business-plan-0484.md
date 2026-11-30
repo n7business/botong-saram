@@ -3,7 +3,7 @@ id: business-plan-0484
 domain: business-plan
 claim: 광양시 아동친화업소 존중 Zone 참여 신청은 시청 방문이나 우편 말고도 이메일(cs020804@korea.kr)로 낼 수 있으므로,
   음식점·카페 사장은 2026-11-30까지 영업시간을 비우지 않고 이메일로 신청하면 된다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 1987-01-01~2009-12-31에 태어났고 수산업 경영 3년 이하인 청년어업인(예정자 포함)은 2026-11-30까지 양양군청
   해양수산과에 방문해 2027년 청년어촌정착지원을 신청할 수 있지만, 양양군에 실제로 살면서 주민등록도 되어 있어야 하고 병역필이나 병역면제자여야
   한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

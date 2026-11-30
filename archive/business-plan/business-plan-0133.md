@@ -3,7 +3,7 @@ id: business-plan-0133
 domain: business-plan
 claim: 의료·헬스케어 분야 예비·초기 창업자는 2026-11-30 23:59까지 부산대학교병원 인큐베이터에 이메일로 신청할 수 있지만, 부산
   서구로 주소를 옮길 수 있어야 하고 1년치 임대료를 선납해야 하므로 이전 가능 여부와 초기 자금부터 확인해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: K-Startup 사업공고(모집중)
 first_seen: '2026-11-05'
 last_confirmed: '2026-11-05'
-review_by: '2027-03-05'
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

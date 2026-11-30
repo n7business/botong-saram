@@ -16,7 +16,7 @@ first_seen: '2026-11-30'
 last_confirmed: '2026-11-30'
 review_by: null
 supersedes: null
-superseded_by: null
+superseded_by: growth-0660
 experiment: null
 law_ref: null
 contributor: null

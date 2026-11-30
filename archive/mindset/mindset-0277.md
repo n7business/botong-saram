@@ -1,8 +1,8 @@
 ---
 id: mindset-0277
 domain: mindset
-claim: 어려운 일이 생기거나 AI에게 일을 시키기 전에는 내 답이나 결론을 먼저 한 줄 적어 두어야 AI 답에 끌려다니지 않는다고 태오(태오의
-  실행비즈니스)는 말한다.
+claim: 일하다 막히거나 AI에게 일을 시키기 전에는 5분 정도 먼저 스스로 생각해 내 답이나 결론을 한 줄 적어 두어야 AI 답에 끌려다니지
+  않는다고 태오(태오의 실행비즈니스)는 말한다.
 status: candidate
 evidence: anecdote
 confidence: 0.55

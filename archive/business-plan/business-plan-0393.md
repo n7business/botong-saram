@@ -3,7 +3,7 @@ id: business-plan-0393
 domain: business-plan
 claim: 충북대학교 글로벌(G)테크벤처센터에 입주하려는 창업기업은 온라인으로 입주신청서류를 올리는 것만으로는 접수가 끝나지 않으므로, 2026-11-30
   18:00 마감 전에 107호 창업보육실에서 팀장 면담까지 마쳐야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

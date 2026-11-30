@@ -4,7 +4,7 @@ domain: business-plan
 claim: 해외로 진출하는 K-콘텐츠 기업·개인은 맞춤형 해외 저작권 바우처로 침해 예방·분쟁 해결 비용을 지원받을 수 있으며 개별대응 기준 총
   상한은 1억원(정부지원금 최대 9,500만원)이지만, 2026-11-30 마감 공고는 수행기관 모집이므로 이 공고로 바우처를 신청하려 해서는 안
   된다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-06'
 last_confirmed: '2026-11-06'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

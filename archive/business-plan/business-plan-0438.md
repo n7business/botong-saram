@@ -3,7 +3,7 @@ id: business-plan-0438
 domain: business-plan
 claim: 전남 광양시에서 아동과 보호자가 함께 이용하는 일반·휴게음식점이나 카페는 2026-11-10~11-30에 아동친화업소 존중 Zone 참여를
   신청하면 참여 현판과 유아의자·아동식기류·아동용 일회용품을 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

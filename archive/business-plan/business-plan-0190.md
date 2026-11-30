@@ -3,7 +3,7 @@ id: business-plan-0190
 domain: business-plan
 claim: 2027년 해외 저작권 바우처 수행기관(2026-11-30 23:59 마감)에 신청하려는 법인은 법인과 대표자 각각의 국세·지방세 체납
   여부를 확인해야 하며, 같은 사업의 참여기업으로 지원을 받고 있으면 제외된다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-06'
 last_confirmed: '2026-11-06'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

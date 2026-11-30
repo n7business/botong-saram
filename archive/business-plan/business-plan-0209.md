@@ -3,7 +3,7 @@ id: business-plan-0209
 domain: business-plan
 claim: 화성시에 일반음식점 영업 신고를 하고 1년 이상 영업한 업소는 2026-11-30까지 후드·덕트·환풍기·화구 청소비를 최대 70만 원까지
   지원받을 수 있지만, 24곳 선착순이고 예산 소진 시 일찍 끝날 수 있으므로 바로 신청해야 한다.
-status: candidate
+status: expired
 evidence: consensus
 confidence: 0.75
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 엠마쌤 (@emmassam)
 first_seen: '2026-11-06'
 last_confirmed: '2026-11-06'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

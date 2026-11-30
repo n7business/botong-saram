@@ -3,7 +3,7 @@ id: business-plan-0533
 domain: business-plan
 claim: 창업 7년 이내(신산업은 10년 이내) 기업은 2026-11-30 17:00까지 온라인으로 신청하면 서울창업허브 창동에 ㎡당 월 5,350원(VAT
   별도, 관리비 없음)으로 2년 동안 입주할 수 있지만, 4개사 안팎만 뽑고 사무실 크기는 직접 고를 수 없으며 4대보험 가입자 수에 맞춰 배정된다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-19'
 last_confirmed: '2026-11-19'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

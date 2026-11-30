@@ -3,7 +3,7 @@ id: business-plan-0357
 domain: business-plan
 claim: 만 40세 미만이고 수산업 경영 3년 이하인 청년어업인(예정자 포함)은 2026-11-13~11-30에 서천군청 수산자원과에 방문해 2027년
   청년어촌정착지원을 신청하면, 경력에 따라 차등 지원금을 받아 수산업 경영비와 어가 가계자금으로 쓸 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

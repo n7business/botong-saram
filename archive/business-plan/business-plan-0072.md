@@ -3,7 +3,7 @@ id: business-plan-0072
 domain: business-plan
 claim: EU에 포장재가 들어가는 제품을 수출하는 중소기업은 중기부 해외규격인증 지원사업에 EU 포장재 규제(PPWR) 대응이 포함돼 인증 비용의
   50~70%를 최대 1억원까지 지원받을 수 있으며 2026-11-30까지 수시 접수한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.75
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-11-03'
 last_confirmed: '2026-11-03'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

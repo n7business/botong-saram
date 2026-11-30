@@ -3,7 +3,7 @@ id: business-plan-0652
 domain: business-plan
 claim: 산업안전 분야에 AI를 도입하려는 제조 중소기업(소상공인·사회적기업 포함)은 2026-11-30까지 이메일로 「AI-RAIL 부스터」에
   신청하면, 진단 결과에 따라 기업당 600만 원 안팎의 컨설팅과 직접지원을 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

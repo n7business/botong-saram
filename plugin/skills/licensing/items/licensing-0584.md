@@ -9,3 +9,5 @@
 ## 출처
 - HIKOREA · 2026-11-28 · https://www.hikorea.go.kr/cvlappl/CvlapplInfoPageR.pt
   > (H2, E9) 고용연수외국인 변동사유발생 통합신고 | 법무부/고용노동부
+- 법무부 출입국·외국인정책본부(하이코리아) · 2026-11-23 · https://www.hikorea.go.kr/guide/G4FIntroR.pt
+  > 고용, 연수 외국인 변동신고

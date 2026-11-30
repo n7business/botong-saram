@@ -4,7 +4,7 @@ domain: business-plan
 claim: 강원 원주 한라대학교 창업보육센터에 입주하려는 예비창업자나 창업 7년 미만 사업자는 2026-11-30 18:00까지 이메일(bic@halla.ac.kr)로
   신청할 수 있지만, 예비창업자는 입주 후 3개월 안에 사업자등록을, 이미 창업한 사업자는 입주 후 1개월 안에 본사·기업부설연구소·연구개발부서
   중 하나를 옮길 수 있어야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -20,7 +20,7 @@ sources:
   source: K-Startup 사업공고(모집중)
 first_seen: '2026-11-15'
 last_confirmed: '2026-11-15'
-review_by: '2027-03-11'
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

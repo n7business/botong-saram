@@ -3,7 +3,7 @@ id: hr-labor-0247
 domain: hr-labor
 claim: 국가기술자격증 불법 대여 자진신고는 2026년 11월 30일까지 한국산업인력공단에 팩스·우편·이메일로 낼 수 있고 형사처벌 때 선처를
   요청받을 수 있지만, 자격취소 처분은 줄어들지 않는다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

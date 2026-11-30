@@ -4,7 +4,7 @@ domain: business-plan
 claim: 고비즈코리아(GobizKOREA) '온라인 수출 플랫폼 수출 계약 대응 지원'은 상시 접수로 약 1,000개사를 뽑아 선정일부터 2026-11-30까지
   무역 전문가가 1:1로 바이어 문의 유효성 검증·협상·계약 서류를 지원하므로, 바이어는 있는데 계약 단계에서 막힌 중소기업은 고비즈코리아 회원가입
   후 온라인으로 바로 신청해야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 엠마쌤 (@emmassam)
 first_seen: '2026-11-03'
 last_confirmed: '2026-11-03'
-review_by: null
+review_by: '2026-11-30'
 supersedes: null
 superseded_by: null
 experiment: null

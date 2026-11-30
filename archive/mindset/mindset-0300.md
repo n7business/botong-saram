@@ -2,7 +2,7 @@
 id: mindset-0300
 domain: mindset
 claim: AI 결과물은 정답이 아닌 초안으로 보고, 그대로 쓰지 말고 내보내기 전에 사람이 직접 검증하고 고쳐야 한다.
-status: verified
+status: merged
 evidence: consensus
 confidence: 0.55
 sources:
@@ -36,5 +36,6 @@ tags:
 - 원칙
 mentions: 3
 verified_by: 독립 2곳 weight 2.0
+merged_into: mindset-0258
 ---
 AI가 써 준 글, 정리한 자료, 만든 결과물은 초안으로 다룹니다. 고객에게 보내거나 게시하기 전에 사장이 직접 읽고 한 번은 고칩니다. AI 답을 그대로 내보내면 틀린 내용이나 내 생각과 다른 표현이 내 이름으로 나가게 됩니다. 1인 사업자 한 사람이 스스로 지키는 원칙입니다.

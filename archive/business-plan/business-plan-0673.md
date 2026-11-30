@@ -3,7 +3,7 @@ id: business-plan-0673
 domain: business-plan
 claim: 중소기업은 2026-11-30까지 상생누리에서 온라인으로 신청하면, 한국건강증진개발원 「기술자료 임치」 지원사업으로 핵심 기술자료·영업비밀을
   맡기는 임치계약 수수료(1년 단위)를 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:
