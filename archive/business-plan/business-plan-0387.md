@@ -1,8 +1,8 @@
 ---
 id: business-plan-0387
 domain: business-plan
-claim: 2027년 예산안에서 예비창업패키지가 따로 편성되지 않고 모두의창업에 흡수됐으므로, 사업자등록 전이면 예비창업패키지 공고를 기다리지 말고
-  모두의창업을, 등록 후 3년 이내면 초기창업패키지를 먼저 검토해야 한다.
+claim: 2027년 예산안에서 예비창업패키지가 모두의창업에 흡수됐으므로, 사업자등록 전이면 예비창업패키지 공고를 기다리지 말고 모두의창업을, 등록
+  후 3년 이내면 초기창업패키지를 먼저 검토하고, 기술개발·투자 연계가 목표라면 TIPS도 함께 검토해야 한다.
 status: candidate
 evidence: consensus
 confidence: 0.65
@@ -13,7 +13,7 @@ sources:
   quote: 사업자등록 전이면 모두의창업, 등록 후 3년 이내면 초기창업패키지
   source: 스프링워터 파트너스 예창패 가이드
 first_seen: '2026-11-12'
-last_confirmed: '2026-11-14'
+last_confirmed: '2026-11-12'
 review_by: null
 supersedes: null
 superseded_by: null

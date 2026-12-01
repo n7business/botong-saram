@@ -4,7 +4,7 @@ domain: business-plan
 claim: 국내에서 의료기기를 개발·제작하고 2년 안에 해외 수출을 계획하는 기업은 2026-12-01까지 이메일(gkdp1224@ktl.re.kr)로
   신청하면, 한국산업기술시험원의 「2026년 의료기기 사업화 촉진 사업」에서 해외 선진 의료기기와 성능·사용성을 비교 평가하는 비용을 최대 1천만
   원까지 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

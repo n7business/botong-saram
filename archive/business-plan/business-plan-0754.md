@@ -4,7 +4,7 @@ domain: business-plan
 claim: 수도권에 있는 예비창업자와 창업자는 서류 없이 2026-12-01 23:59까지 구글폼으로 선착순 신청하면, 12월 2일 18~20시
   한양대 HIT 1층에서 열리는 무료 「AI 창업 인사이트 특강」(연사 신기영 디자이노블 대표)에서 업종별 AI 활용 사례와 사업 기회를 들을 수
   있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.6
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0681
 domain: business-plan
 claim: 콘텐츠 IP·콘텐츠 산업 분야의 예비창업자나 창업 7년 미만 기업은 2026-12-01 14:00까지 온라인으로 신청하면 부천의 서부
   경기문화창조허브에 2027년 1년 동안 1인 좌석으로 입주할 수 있지만, 이용료 1석당 314,000원(12개월분)을 한 번에 내야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-25'
 last_confirmed: '2026-11-25'
-review_by: null
+review_by: '2026-12-01'
 supersedes: null
 superseded_by: null
 experiment: null
