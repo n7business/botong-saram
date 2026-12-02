@@ -12,8 +12,13 @@ sources:
   seen: '2026-11-30'
   quote: 조정서의 내용은 「개인정보 보호법」 제47조 제5항 규정에 따라 “재판상 화해”
   source: 개인정보보호위원회
+- url: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12679
+  author: 개인정보보호위원회
+  seen: '2026-12-03'
+  quote: 분쟁조정위의 결정은 당사자가 수락할 경우 재판상 화해의 효력이 발생한다.
+  source: 개인정보보호위원회
 first_seen: '2026-11-30'
-last_confirmed: '2026-11-30'
+last_confirmed: '2026-12-03'
 review_by: null
 supersedes: null
 superseded_by: null

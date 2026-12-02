@@ -12,8 +12,13 @@ sources:
   seen: '2026-11-30'
   quote: 종합 평가일 신청기업 참석 필수 (접수기간 종료 후 12/11(금) 안내 예정, 불참 시 선정 제외)
   source: 벤처스퀘어 지원사업 아카이브
+- url: https://www.venturesquare.net/announcement/1133470
+  author: 강남구청·(주)오픈놀(강남 넥스트허브)
+  seen: '2026-12-03'
+  quote: ※ 대표자 발표 원칙 (대표자 불참 시 불합격 처리)
+  source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-30'
-last_confirmed: '2026-11-30'
+last_confirmed: '2026-12-03'
 review_by: null
 supersedes: null
 superseded_by: null

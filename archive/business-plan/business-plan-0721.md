@@ -4,7 +4,7 @@ domain: business-plan
 claim: 시흥시 밖에 있는 첨단산업 종사자나 창업가 가운데 AI 관련 인증, AI·로봇 특허나 SW 저작권, AI·로봇 정부·지자체 R&D/실증
   실적이 있는 기업 소속이면 2026-12-02 23:59까지 온라인으로 신청해 「2026년 시흥 R-AI-S-E 워케이션」에 참가할 수 있고,
   숙박과 식사, 거점오피스, 체험 프로그램을 지원받습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-28'
 last_confirmed: '2026-11-28'
-review_by: null
+review_by: '2026-12-02'
 supersedes: null
 superseded_by: null
 experiment: null

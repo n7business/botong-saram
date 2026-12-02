@@ -13,7 +13,7 @@ sources:
   quote: 등록 후 3년 이내면 초기창업패키지 가 기본 검토 대상입니다
   source: 스프링워터 파트너스 예창패 가이드
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-12-03'
 review_by: null
 supersedes: null
 superseded_by: null

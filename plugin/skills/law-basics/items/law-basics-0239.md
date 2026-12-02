@@ -9,3 +9,5 @@
 ## 출처
 - 대한법률구조공단 · 2026-11-11 · https://www.klac.or.kr/legalstruct/outlineOfLitigationStruct.do
   > 공단에 지급해야 하는 변호사 비용은 대법원규칙에서 정한 변호사 비용의 30%정도로 저렴한 금액입니다.
+- 대한법률구조공단 · 2026-11-09 · https://www.klac.or.kr/legalstruct/legalRescueGuide.do
+  > 본인이 변호사비용과 인지대 전부를 부담한 비용은 9.8%에 불과하며

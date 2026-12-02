@@ -3,7 +3,7 @@ id: business-plan-0551
 domain: business-plan
 claim: 위치정보사업자·위치기반서비스사업자와 예비사업자는 2026-12-02 15:00까지 구글폼으로 신청하면 12월 4일 14~17시에 방송미디어통신위원회·한국인터넷진흥원의
   위치정보 보호조치 온라인 교육(Zoom)을 무료로 들을 수 있지만, 정원 500명 선착순이고 100분 이상 듣고 만족도 조사까지 해야 수료로 인정된다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-20'
 last_confirmed: '2026-11-20'
-review_by: null
+review_by: '2026-12-02'
 supersedes: null
 superseded_by: null
 experiment: null
