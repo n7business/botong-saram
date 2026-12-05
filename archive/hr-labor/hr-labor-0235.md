@@ -21,7 +21,7 @@ first_seen: '2026-11-22'
 last_confirmed: '2026-11-25'
 review_by: null
 supersedes: null
-superseded_by: null
+superseded_by: hr-labor-0304
 experiment: null
 law_ref: null
 contributor: null

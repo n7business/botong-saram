@@ -12,8 +12,13 @@ sources:
   seen: '2026-11-30'
   quote: 산업분류, 직업분류, 질병·사인분류는 통계분류포털 > 커뮤니티 > 상담센터
   source: KOSIS 국가통계포털
+- url: https://kosis.kr/civilComplaint/qnaDetail.do?boardIdx=26536
+  author: 국가데이터처 KOSIS 국가통계포털
+  seen: '2026-12-05'
+  quote: 산업분류, 직업분류, 질병·사인분류는 통계분류포털 > 커뮤니티 > 상담센터 를 이용하시기 바랍니다.
+  source: KOSIS 국가통계포털
 first_seen: '2026-11-30'
-last_confirmed: '2026-11-30'
+last_confirmed: '2026-12-05'
 review_by: '2027-02-28'
 supersedes: null
 superseded_by: null

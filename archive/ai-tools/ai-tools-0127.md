@@ -3,7 +3,7 @@ id: ai-tools-0127
 domain: ai-tools
 claim: AI가 한 가지 일을 잘 해냈다고 해서 다른 일도 잘할 거라고 넘겨짚지 말고, 새로 맡기는 일마다 보고서 모양이 아니라 원본 숫자와 맞춰
   보며 믿고 맡길 수 있는지 따로 확인한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

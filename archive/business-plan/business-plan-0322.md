@@ -3,7 +3,7 @@ id: business-plan-0322
 domain: business-plan
 claim: 1987년 이후 출생한 청년 예비·초기 창업자는 2026-12-03 23:59까지 온라인으로 신청하면 12월 10일 관악청년청에서 열리는
   VC 심사역 4인 토크쇼와 소그룹 네트워킹에 무료로 참여해 자기 지표와 다음 단계를 직접 물어볼 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

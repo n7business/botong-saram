@@ -3,7 +3,7 @@ id: ai-tools-0023
 domain: ai-tools
 claim: 서브에이전트가 메인 세션의 높은 추론 강도를 그대로 물려받아 비용이 새는 걸 막으려면 CLAUDE_CODE_SUBAGENT_EFFORT로
   서브에이전트 기본 강도를 따로 낮게 지정한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

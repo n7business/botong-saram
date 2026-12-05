@@ -3,7 +3,7 @@ id: ai-tools-0029
 domain: ai-tools
 claim: 실제 사람 얼굴과 피부가 진짜처럼 보여야 하는 광고는 Seedance 2.5를 우선 쓰고, Flux 3와 Kling 4.0은 피부가 플라스틱처럼
   보이므로 피한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

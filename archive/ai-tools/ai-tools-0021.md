@@ -28,7 +28,7 @@ sources:
   source: Claude Code 릴리스 노트 (CHANGELOG)
 first_seen: '2026-11-03'
 last_confirmed: '2026-11-06'
-review_by: '2026-12-03'
+review_by: '2026-12-06'
 supersedes: null
 superseded_by: null
 experiment: null

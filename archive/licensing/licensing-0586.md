@@ -13,7 +13,7 @@ sources:
   quote: 외국국적동포의 경우는 근로자 본인이 부담함(외국인고용법 시행규칙 제11조)
   source: 고용허가제 EPS
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-12-05'
 review_by: null
 supersedes: null
 superseded_by: null

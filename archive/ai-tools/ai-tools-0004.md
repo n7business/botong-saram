@@ -2,7 +2,7 @@
 id: ai-tools-0004
 domain: ai-tools
 claim: Claude Code가 갑자기 앞 내용을 잊고 반복하거나 둔해지면 모델 탓보다 먼저 CLI 버전을 v2.1.116 이상으로 올린다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.9
 sources:

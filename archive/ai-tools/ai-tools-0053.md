@@ -3,7 +3,7 @@ id: ai-tools-0053
 domain: ai-tools
 claim: 검색 유입에 광고나 클릭을 붙여 버는 블로그·콘텐츠 사업은 AI 검색 개요 때문에 유입이 줄고 있으므로 SNS 등으로 유입 경로를 미리
   다각화한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.5
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0007
 domain: ai-tools
 claim: Homebrew나 WinGet으로 설치한 Claude Code는 자동 업데이트되지 않으므로 주기적으로 직접 업그레이드 명령을 실행해야
   최신 기능과 보안 패치를 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

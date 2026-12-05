@@ -2,7 +2,7 @@
 id: ai-tools-0002
 domain: ai-tools
 claim: 시스템 프롬프트나 CLAUDE.md에 '답변 N단어 이내' 같은 출력 길이 제한을 넣으면 코딩 품질이 측정 가능하게 떨어진다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.85
 sources:

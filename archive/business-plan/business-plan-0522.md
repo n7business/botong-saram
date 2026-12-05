@@ -4,7 +4,7 @@ domain: business-plan
 claim: 만 40세 미만이고 수산업경영 경력이 3년 이하인 청년어업인(예정자 포함)은 2026-12-04까지 안산시청 대부해양본부 해양수산과에
   방문 신청하면, 2027년 청년어촌정착 지원금을 경력에 따라 월 110만 원(1년 이하), 100만 원(2년 이하), 90만 원(3년 이하)씩
   받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

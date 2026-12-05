@@ -3,7 +3,7 @@ id: business-plan-0569
 domain: business-plan
 claim: 수도권에 본사나 전체 사업장이 있고 사업개시일부터 10년차 이하인 기업은 2026-12-04 16:00까지 LH 경기남부지역본부에 방문
   또는 등기우편으로 신청하면 판교제2테크노밸리 LH기업성장센터(F2블록) 임대 호실 42개 중 하나에 5년 단위로 입점할 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

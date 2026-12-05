@@ -3,7 +3,7 @@ id: ai-tools-0012
 domain: ai-tools
 claim: CLAUDE.md나 출력 스타일에 적은 지시는 강제되지 않으므로, 매번 반드시 실행돼야 하는 일(포맷터·린트 등)은 훅(hook)으로
   건다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

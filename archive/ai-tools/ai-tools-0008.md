@@ -3,7 +3,7 @@ id: ai-tools-0008
 domain: ai-tools
 claim: Claude Code를 안정적으로 쓰려면 Homebrew의 stable 채널(claude-code)을 설치하고, 신기능을 바로 쓰려면
   latest 채널(claude-code@latest)을 설치한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

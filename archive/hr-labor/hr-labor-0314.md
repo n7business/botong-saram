@@ -1,0 +1,32 @@
+---
+id: hr-labor-0314
+domain: hr-labor
+claim: 2026년 12월 10일 이후 휴게 없이 퇴근시킬 수 있는 날은 근로시간이 딱 4시간인 날뿐이므로, 마감 정리까지 해서 4시간 반·5시간
+  일하는 알바나 8시간 근무 뒤 4시간 연장근무를 하는 직원에게는 여전히 30분 휴게를 근무 도중에 줘야 한다.
+status: candidate
+evidence: consensus
+confidence: 0.75
+sources:
+- url: https://www.youtube.com/watch?v=YQhkaOeIR0k
+  author: 사업주를 위한 인사노무 직원관리 (@사업주직원관리방법)
+  seen: '2026-12-05'
+  quote: 이번에 바뀐 건 근로 시간이 딱 네 시간인 경우 뿐이에요.
+  source: 사업주를 위한 인사노무 직원관리 (@사업주직원관리방법)
+first_seen: '2026-12-05'
+last_confirmed: '2026-12-05'
+review_by: null
+supersedes: null
+superseded_by: null
+experiment: null
+law_ref:
+  law: 근로기준법
+  article: 제54조
+  effective: '2026-12-10'
+contributor: null
+tags:
+- 휴게시간
+- 법개정
+- 알바
+- 연장근로
+---
+이번 휴게시간 변경은 근로시간이 정확히 4시간인 날에만 적용됩니다. 계약상으로는 4시간이지만 마감 정리 때문에 실제로 4시간 반이나 5시간 일하면 12월 10일 이후에도 30분 휴게를 줘야 합니다. 8시간 근무에 이어 4시간을 더 연장근무하는 경우에도 연장근무 도중에 30분 휴게를 줘야 합니다. 실제 퇴근 시각을 기록해 4시간을 넘긴 날이 있는지 확인하세요.

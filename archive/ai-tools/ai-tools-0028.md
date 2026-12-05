@@ -3,7 +3,7 @@ id: ai-tools-0028
 domain: ai-tools
 claim: 광고 영상에 브랜드명·가격 같은 화면 글자가 들어가면 Kling 3.0은 쓰지 말고, 어떤 모델이든 생성 후 철자와 요청하지 않은 인쇄가
   생겼는지 확인한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

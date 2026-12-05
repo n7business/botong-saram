@@ -3,7 +3,7 @@ id: ai-tools-0019
 domain: ai-tools
 claim: Opus 4.8의 빠른 모드(fast mode)는 2026-10-30 지원 중단, 2026-11-30 제거되며 제거 후엔 일반 Opus
   4.8로 대체되지 않고 오류만 나므로 그 전에 Opus 5.5로 옮긴다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:

@@ -4,7 +4,7 @@ domain: law-basics
 claim: 숙박업소가 대규모 지역축제·공연·체육행사가 열리는 지자체에서 행사계획 발표 뒤 정당한 사유 없이 예약을 취소하면 계약금 환급에 더해 총
   요금의 200%를 배상하도록 하는 소비자분쟁해결기준 개정안이 행정예고됐으므로(2026.11.13~12.3), 행사 특수를 노린 일방적 예약취소·재판매를
   해서는 안 된다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.7
 sources:

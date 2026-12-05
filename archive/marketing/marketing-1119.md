@@ -18,7 +18,7 @@ sources:
   quote: 이 기간이 지나면 계정을 복구할 수 없습니다.
   source: Meta 비즈니스 지원 센터
 first_seen: '2026-11-29'
-last_confirmed: '2026-11-29'
+last_confirmed: '2026-12-05'
 review_by: '2027-01-28'
 supersedes: null
 superseded_by: null

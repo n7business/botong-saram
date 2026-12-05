@@ -2,7 +2,7 @@
 id: ai-tools-0009
 domain: ai-tools
 claim: CLAUDE.md는 200줄 이내로 유지하고, 가끔만 필요한 참고 자료는 스킬이나 .claude/rules/ 파일로 분리한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

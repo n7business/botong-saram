@@ -3,7 +3,7 @@ id: ai-tools-0022
 domain: ai-tools
 claim: 프롬프트에 'ultrathink'라는 단어가 들어가면 그 턴이 가장 높은 추론 강도(xhigh)로 실행돼 시간과 비용이 늘어나므로, 붙여넣은
   글 등에서 의도치 않게 켜지는 걸 막으려면 CLAUDE_CODE_DISABLE_ULTRATHINK=1로 끈다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

@@ -3,7 +3,7 @@ id: marketing-1101
 domain: marketing
 claim: 홈페이지 메뉴나 글 링크를 onClick 같은 자바스크립트 함수로만 만들면 네이버 검색로봇이 연결된 주소를 알 수 없어 안쪽 페이지를
   찾아가지 못하므로, 링크는 <a href="전체 주소"> 같은 표준 방식으로 만들어야 합니다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,5 +27,6 @@ tags:
 - 자바스크립트
 - nofollow
 verified_by: 공식 출처
+merged_into: marketing-1212
 ---
 네이버 검색에 반영되는 내 사이트 문서 수가 적다면 페이지 안의 링크 방식부터 확인하세요. <span onClick="javascript:goto(A)">처럼 링크가 자바스크립트 함수로만 되어 있으면 검색로봇은 정확한 URL을 파악하지 못합니다. 그 뒤에 있는 다른 페이지도 찾아가지 못합니다. <a href="http://www.A.com">처럼 URL이 드러나는 표준 링크를 쓰면 됩니다. 페이지 meta 태그에 nofollow가 들어 있어도 그 페이지 안의 링크는 수집되지 않으니 함께 확인하세요.

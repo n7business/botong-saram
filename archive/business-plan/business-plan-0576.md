@@ -3,7 +3,7 @@ id: business-plan-0576
 domain: business-plan
 claim: 경남 산청군에서 모범음식점·위생등급·안심식당으로 지정돼 운영 중인 일반음식점은 2026-11-16~12-04에 산청군청 환경위생과에 방문·우편·이메일로
   신청해 '우수업소'로 지정되면, 표지판을 받고 일반음식점 시설개선 사업에 우선 선정되며 지원금도 더 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

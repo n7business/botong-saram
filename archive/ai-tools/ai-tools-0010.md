@@ -2,7 +2,7 @@
 id: ai-tools-0010
 domain: ai-tools
 claim: Claude Code가 같은 규칙이나 명령을 두 번 틀리면 채팅에서 매번 고쳐주지 말고 CLAUDE.md에 그 규칙을 적는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

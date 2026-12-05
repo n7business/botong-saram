@@ -3,7 +3,7 @@ id: business-plan-0713
 domain: business-plan
 claim: 경기도 안에 있는 스타트업은 2026-12-03 18:00까지 구글폼으로 신청하면 제출 순서대로 참가가 확정되어, 12월 4일 경기스타트업브릿지에서
   열리는 무료 네트워킹 「스담스담」 13회차에서 노타 채명수 대표에게 빅테크 기업고객 확보 경험을 듣고 질의응답에 참여할 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.65
 sources:

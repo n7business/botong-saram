@@ -2,7 +2,7 @@
 id: ai-tools-0013
 domain: ai-tools
 claim: Claude Code에서 무관한 작업으로 넘어갈 때는 /clear로 대화를 비우고, 같은 작업은 끊지 말고 이어가야 토큰과 캐시를 아낀다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

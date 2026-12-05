@@ -2,7 +2,7 @@
 id: ai-tools-0050
 domain: ai-tools
 claim: 비용이 중요한 에이전트 작업에는 GPT 6.1 테라(중형)를 쓰면 대형 모델 솔보다 에이전트 벤치마크 점수가 높으면서 가격은 훨씬 싸다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

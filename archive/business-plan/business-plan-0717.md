@@ -3,7 +3,7 @@ id: business-plan-0717
 domain: business-plan
 claim: 경남 의령군에서 정상 영업 중인 소상공인은 2026-12-03까지 의령군 경제기업과에 방문하거나 우편으로 신청하면 스마트오더·VR·AR·3D·AI
   같은 디지털기기 구입비를 최대 200만 원까지 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

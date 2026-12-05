@@ -3,7 +3,7 @@ id: ai-tools-0020
 domain: ai-tools
 claim: Claude Code가 작업 폴더 밖 파일을 건드리는 사고를 막으려면 settings.json에 permissions.blockWritesOutsideWorkingDirectories를
   켜서 모든 권한 모드에서 외부 경로 쓰기를 차단한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

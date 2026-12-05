@@ -3,7 +3,7 @@ id: ai-tools-0137
 domain: ai-tools
 claim: 영상 AI 모델을 고를 때는 한 플랫폼에서 한 글자도 고치지 않은 같은 프롬프트·같은 레퍼런스 사진·같은 길이와 화면 비율로 모델마다
   한 번씩만 생성하되, 프롬프트의 각 부분이 검사 항목 하나(글자·제품 일관성·립싱크·물리)를 맡도록 짜고 처음 나온 결과끼리 감점표로 채점한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

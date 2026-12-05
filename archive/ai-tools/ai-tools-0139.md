@@ -3,7 +3,7 @@ id: ai-tools-0139
 domain: ai-tools
 claim: 영상 AI 생성 비용(포인트)은 모델마다 20~160으로 크게 다르고 할인·가격 변동이 잦으므로, 만들기 전에 생성하기 버튼에 표시된
   비용을 반드시 확인한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

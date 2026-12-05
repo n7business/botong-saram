@@ -3,7 +3,7 @@ id: ai-tools-0015
 domain: ai-tools
 claim: Claude Code 추론 강도는 한 단계에 고정하지 말고 구현·기계적 편집은 낮음, 검증·버그 수정은 높음으로 작업 단계마다 바꾸고,
   강도를 올리기 전에 모델이 스스로 검사할 수단(테스트·빌드 스크립트)부터 준다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

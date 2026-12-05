@@ -4,7 +4,7 @@ domain: business-plan
 claim: 바이오 분야 기술을 가진 예비창업자나 창업 7년 미만 기업은 전국 어디에 있든 2026-12-03 17:00까지 온라인으로 신청하면 광교
   바이오허브 랩 스테이션(경기바이오센터 7~8층)에 2027년 2월부터 2년 동안 입주할 수 있고, 관리비는 무상이며 시설 사용료 월 13만 원(부가세
   포함)만 낸다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-25'
 last_confirmed: '2026-11-25'
-review_by: null
+review_by: '2026-12-03'
 supersedes: null
 superseded_by: null
 experiment: null

@@ -2,7 +2,7 @@
 id: ai-tools-0030
 domain: ai-tools
 claim: 물건을 던지고 받거나 날아가 착지하는 물리 동작이 핵심인 광고 장면은 Seedance 2.0이나 Kling 4.0으로 만든다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.5
 sources:

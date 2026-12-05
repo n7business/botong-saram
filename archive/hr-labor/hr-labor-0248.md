@@ -22,8 +22,13 @@ sources:
   seen: '2026-11-29'
   quote: 2027년 최저임금 시급이 1만 700원입니다.
   source: 노무닥터 김기민 노무사 (@nomudoctor)
+- url: https://www.minimumwage.go.kr/customer/news/view.do?bultnCd=MA&bultnId=4738
+  author: 최저임금위원회 사무국
+  seen: '2026-12-05'
+  quote: 2027년도 적용 최저임금안 시간급 10,700원
+  source: 최저임금위원회 보도자료
 first_seen: '2026-11-23'
-last_confirmed: '2026-11-30'
+last_confirmed: '2026-12-05'
 review_by: '2027-05-22'
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: ai-tools-0006
 domain: ai-tools
 claim: AI 응답에 엉뚱한 외국어 문자나 명백한 구문 오류가 섞이면 사용량·시간대 탓이 아닌 인프라 버그일 수 있으므로 같은 대화를 고집하지
   말고 새 대화로 재시도한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

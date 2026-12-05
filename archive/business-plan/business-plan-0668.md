@@ -3,7 +3,7 @@ id: business-plan-0668
 domain: business-plan
 claim: 서울에 있는 뷰티 분야 중소기업은 서류나 평가 없이 2026-12-04 12:00까지 온라인으로 신청하면 무료인 「AMCHAM-SBA
   K-Beauty Forum 2026」(12월 7일, 코엑스 마곡)에 참가할 수 있지만, 선착순이므로 빨리 신청해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

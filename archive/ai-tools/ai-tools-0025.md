@@ -3,7 +3,7 @@ id: ai-tools-0025
 domain: ai-tools
 claim: 2.1.317 이전 Claude Code에서는 입력창의 글자를 지우려고 Ctrl+C를 누르면 돌고 있던 백그라운드 에이전트가 전부 중단되므로,
   구버전에서는 Ctrl+C 대신 다른 방법으로 입력을 지우거나 업데이트한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

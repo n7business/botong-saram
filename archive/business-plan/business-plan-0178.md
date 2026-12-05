@@ -3,7 +3,7 @@ id: business-plan-0178
 domain: business-plan
 claim: 구례군 수출 특화품목을 수출하는 업체와 생산자는 2026-12-04까지 신청하면 수출신고필증상 순중량 ㎏당 190~2,100원을 각각
   정액으로 지원받을 수 있으므로 수출신고필증을 미리 챙겨야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.94
 sources:

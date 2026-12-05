@@ -3,7 +3,7 @@ id: ai-tools-0026
 domain: ai-tools
 claim: 맥·리눅스에서 Claude Code를 무인으로 돌리는 환경(launchd·cron·클라우드 세션)은 2.1.316 이상으로 올려야 하며,
   그 이전 버전은 인증 거부 등으로 스스로 종료될 때 실행 중이던 셸 명령을 남겨 둬 좀비 프로세스가 쌓일 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

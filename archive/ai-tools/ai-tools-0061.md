@@ -3,7 +3,7 @@ id: ai-tools-0061
 domain: ai-tools
 claim: 급여·이체·세무·정부과제 서류 같은 행정 업무를 AI 에이전트에 맡길 때는 OTP 입력·이체 실행·최종 제출·외부 발신 글은 사람 승인
   단계로 고정하고, 막히면 '조회→스크립트→브라우저→화면 조작→사람 호출' 순서로 같은 오류가 두 번 나면 다음 방법으로 넘어가게 규칙을 정한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

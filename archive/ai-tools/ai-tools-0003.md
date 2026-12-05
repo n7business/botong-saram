@@ -2,7 +2,7 @@
 id: ai-tools-0003
 domain: ai-tools
 claim: AI 코드 리뷰를 시킬 때 변경 파일만 주지 말고 연관 저장소·의존 코드까지 맥락으로 주고 최신 모델을 쓰면 놓치던 버그를 잡는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

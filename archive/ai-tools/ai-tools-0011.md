@@ -2,7 +2,7 @@
 id: ai-tools-0011
 domain: ai-tools
 claim: 파일을 수십 개 읽는 조사 작업이나 컨텍스트가 차오를 때는 메인 대화에서 직접 시키지 말고 서브에이전트로 보내 요약만 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

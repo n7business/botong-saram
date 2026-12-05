@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 2026년 10월 말 같은 장면으로 영상 AI 8개를 비교한 결과, 품질이 최우선이면 시덴스 2.5(체크 7개, 생성 비용 160으로
   가장 비쌈)를, 비용 대비 효율을 보면 체크 1개당 비용이 낮은 미니맥스 H3(4)·완(5.8)·클링 4.0(6.5)을 고르고, 플럭스 3 비디오(약
   27)는 피한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

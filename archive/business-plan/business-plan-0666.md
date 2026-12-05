@@ -4,7 +4,7 @@ domain: business-plan
 claim: 씨엔티테크 「초기창업패키지 로켓십 IR 경진대회(4회차·자율 분야)」에는 2023~2026년 초기창업패키지에 선정됐거나 졸업한 기업만
   참가할 수 있고, 2026-12-04 18:00까지 이메일로 신청해야 하며, 법인등기부등본은 공고일(2026-11-20) 이후에 발급한 것이어야
   한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

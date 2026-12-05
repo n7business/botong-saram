@@ -4,7 +4,7 @@ domain: business-plan
 claim: 전남광주 북구에 있는 공공임대주택 상가 청년창업공간은 만 19~35세 예비창업자나 창업 3년 이내 청년창업기업이 2026-12-04 18:00까지
   북구청 방문이나 이메일(espoirbr@korea.kr)로 신청하면 약 15평 개별 사무실을 월세·보증금 없이 2년(1회 2년 연장 가능) 쓸
   수 있지만, 5개사만 뽑고 전기료 같은 사용료는 따로 낸다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

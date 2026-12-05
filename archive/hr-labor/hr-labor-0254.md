@@ -13,7 +13,7 @@ sources:
   quote: 근로자의 자유로운 의사에 따른 동의가 있는 경우라 하더라도 퇴직금 전액을 개인형퇴직연금제도 계정으로 이전하여야
   source: 고용노동부 행정해석(질의회시)
 first_seen: '2026-11-25'
-last_confirmed: '2026-11-25'
+last_confirmed: '2026-12-05'
 review_by: '2027-05-24'
 supersedes: null
 superseded_by: null

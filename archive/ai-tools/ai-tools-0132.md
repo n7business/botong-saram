@@ -3,7 +3,7 @@ id: ai-tools-0132
 domain: ai-tools
 claim: Claude Code는 무료 플랜에서는 쓸 수 없으므로 월 정액 Pro 구독으로 시작하고, 내 업무 흐름에 도움이 된다고 확인되면 그때
   Max로 올린다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:

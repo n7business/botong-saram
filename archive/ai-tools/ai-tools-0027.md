@@ -3,7 +3,7 @@ id: ai-tools-0027
 domain: ai-tools
 claim: AI 영상 모델로 단순한 제품 광고를 만들 때는 비싼 모델부터 쓰지 말고 저렴한 모델로 먼저 뽑는다. 같은 프롬프트 비교에서 26크레딧
   Wan 3.0이 105크레딧 Seedance 2.5와 사실상 같은 점수를 냈다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:
