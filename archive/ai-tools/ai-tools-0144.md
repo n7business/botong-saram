@@ -3,7 +3,7 @@ id: ai-tools-0144
 domain: ai-tools
 claim: 에이전트 모델 비용을 줄이려면 Liner Router 같은 라우팅 API를 검토할 수 있으며, 쿠버네티스 장애 10건 측정에서 비용은
   GPT-6.1 Sol의 28%, 운영 점수는 0.940 대 0.960이었다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

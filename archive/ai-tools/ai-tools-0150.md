@@ -3,7 +3,7 @@ id: ai-tools-0150
 domain: ai-tools
 claim: A2A의 JSON-RPC 오류는 HTTP 200 안에 실려 오므로, 상태 코드만 보는 모니터링 대신 JSON-RPC 오류 코드까지 기록하고
   확인해야 실패를 놓치지 않는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

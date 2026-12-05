@@ -3,7 +3,7 @@ id: ai-tools-0148
 domain: ai-tools
 claim: A2A 공식 SDK의 태스크 저장소 기본값은 파드 메모리라서 재시작하면 맡겨 둔 일의 상태가 사라지므로, 재시작해도 남는 저장소로 바꿔야
   한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

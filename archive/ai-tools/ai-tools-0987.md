@@ -13,7 +13,7 @@ sources:
   quote: 작은 미리보기를 먼저 보고 마음에 드는 것만 끝까지 뽑으면 돼요.
   source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

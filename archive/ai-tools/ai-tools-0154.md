@@ -2,7 +2,7 @@
 id: ai-tools-0154
 domain: ai-tools
 claim: AI 판정 모델을 비교할 때는 정답률 하나로 고르지 말고 비싼 실수(오발송)와 놓침을 따로 세어야 내 업무에 맞는 모델을 고를 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

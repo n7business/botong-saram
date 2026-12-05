@@ -12,7 +12,7 @@ sources:
   quote: 로그인, 인증번호, 결제 같은 단계는 사람한테 넘겨줘서 안심이 됩니다.
   source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

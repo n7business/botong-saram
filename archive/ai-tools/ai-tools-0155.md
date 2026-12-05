@@ -2,7 +2,7 @@
 id: ai-tools-0155
 domain: ai-tools
 claim: AI 판정 모델의 확신도로 사람이 볼 건을 가르려면 시험용 데이터에서 잡은 문턱을 그대로 쓰지 말고 운영 입력으로 다시 재서 정해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

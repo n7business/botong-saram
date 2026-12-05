@@ -18,7 +18,7 @@ sources:
   quote: 파일을 바꾸는 작업은 하기 전에 먼저 물어보고, 결과가 마음에 안 들면 되돌리기 한 번으로 원래대로 돌아가요.
   source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -2,7 +2,7 @@
 id: ai-tools-0149
 domain: ai-tools
 claim: A2A로 오래 걸리는 일을 맡길 때는 폴링 대신 스트리밍이나 푸시로 진행을 확인하면 주고받는 데이터가 크게 줄어든다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

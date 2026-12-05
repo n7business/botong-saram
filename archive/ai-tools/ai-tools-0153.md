@@ -3,7 +3,7 @@ id: ai-tools-0153
 domain: ai-tools
 claim: 선택지가 정해진 반복 판정에는 판정 전용 모델 Jev를 후보로 시험할 만하고, 판정 사유가 필요한 건은 큰 모델이 다시 판정해 설명하는
   방식을 섞어야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

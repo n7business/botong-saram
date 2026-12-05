@@ -3,7 +3,7 @@ id: ai-tools-0145
 domain: ai-tools
 claim: 오래 걸리지 않고 중간 상태 관리도 필요 없는 호출이면 MCP로 충분하고, A2A는 호출할 에이전트가 5군데쯤 되거나 외부 업체가 운영하는
   에이전트일 때 도입을 검토한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

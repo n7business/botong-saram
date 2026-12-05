@@ -2,7 +2,7 @@
 id: ai-tools-0147
 domain: ai-tools
 claim: A2A 확장 에이전트 카드는 SDK 기본 구성에서 인증 없이도 내려가므로, 공개해도 되는 내용만 담아야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

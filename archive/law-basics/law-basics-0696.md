@@ -13,7 +13,7 @@ sources:
   quote: 1천만원 이하 소액이면서, 사안이 명백하고 단순한 사건에 대한 소장 및 가압류신청서 등의 소송서류를 무료로 작성해 드립니다.
   source: 대한법률구조공단
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

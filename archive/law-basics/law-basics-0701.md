@@ -13,7 +13,7 @@ sources:
   quote: "① 노쇼 (예약취소 없이 내방하지 않은 경우)\t1개월"
   source: 대한법률구조공단
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

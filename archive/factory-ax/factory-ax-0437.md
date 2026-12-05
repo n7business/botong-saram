@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-05'
   quote: 로봇의 외장에 새겨진 업체 로고만으로 개발·제조의 주체를 구분할 수 없다.
   source: 헬로티
+- url: https://www.hellot.net/news/article.html?no=116900
+  author: 헬로티 최재규 기자
+  seen: '2026-12-06'
+  quote: 전시장에 걸린 상호 하나만으로는 그 로봇의 이력을 알기 어렵다는 뜻.
+  source: 헬로티
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

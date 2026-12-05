@@ -13,7 +13,7 @@ sources:
   quote: 민원 신청일로부터 7일 이내에 신청건의 처리상태가 처리불가로 변경된 경우
   source: 정부24
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

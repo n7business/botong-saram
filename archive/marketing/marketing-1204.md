@@ -14,7 +14,7 @@ sources:
   quote: 글 본문 중 소제목과 관련 있는 부분을 발췌해 보여드리고
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: '2027-02-03'
 supersedes: null
 superseded_by: null

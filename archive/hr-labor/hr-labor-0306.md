@@ -13,7 +13,7 @@ sources:
   quote: 퇴직금 중도인출사유에 해당되지 않는다고 판단됩니다.
   source: 고용노동부 행정해석(질의회시)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: '2027-06-03'
 supersedes: null
 superseded_by: null

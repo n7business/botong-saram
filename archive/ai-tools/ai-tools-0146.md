@@ -3,7 +3,7 @@ id: ai-tools-0146
 domain: ai-tools
 claim: A2A 에이전트 카드에 인증 방식을 적어도 공식 SDK 기본 구성은 검사하지 않으므로, 인증과 인가는 앱이나 별도 계층에서 직접 걸어야
   한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

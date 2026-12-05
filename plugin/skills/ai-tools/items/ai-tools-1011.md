@@ -1,0 +1,11 @@
+# 기존 프로그램을 AI로 새로 옮길 때는 '원래 프로그램이 하던 대로 정확히 옮기고 동작을 추측하지 말라'는 규칙을 주어야 한다. 그다음 이미 옮긴 코드에서 추측으로 쓴 곳을 찾게 해야 한다.
+
+🏛 공식 발표 · Anthropic Engineering 블로그
+
+AI는 원래 프로그램이 어떻게 동작하는지 확실히 모르면 그럴듯하게 추측해서 채워 넣습니다. Anthropic에서는 에이전트가 원래 동작을 추측한 일이 드러나자 엔지니어가 '원래 동작을 그대로 옮긴다'는 규칙을 만들었습니다. 이 규칙으로 기존 코드를 다시 대조한 에이전트는 추측에 기댄 곳을 7군데 더 찾았습니다. 옮기기 작업을 맡길 때는 이 규칙을 규칙 파일에 적어 두고, 작업이 끝난 뒤 규칙과 대조해 점검하게 하세요.
+
+- 근거 anecdote · 처음 2026-12-06 · 최근 확인 2026-12-06 · 재검토 —
+
+## 출처
+- Anthropic Engineering · 2026-12-06 · https://www.anthropic.com/research/migrating-api-to-rust
+  > an engineer made it a rule to port exactly what Python did.

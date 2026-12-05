@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-05'
   quote: 80곳 이상 직접 수정 요청을 했지만 40개, 20개로 줄었고 최근에는 8개까지 줄었다
   source: 레인 | AI 바이브코딩 (@Vibe_RaiN)
+- url: https://www.anthropic.com/research/migrating-api-to-rust
+  author: Anthropic Engineering
+  seen: '2026-12-06'
+  quote: We didn’t want engineers to have to make the same correction twice
+  source: Anthropic Engineering 블로그
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: '2027-01-04'
 supersedes: null
 superseded_by: null

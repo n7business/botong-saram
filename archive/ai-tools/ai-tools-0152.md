@@ -3,7 +3,7 @@ id: ai-tools-0152
 domain: ai-tools
 claim: 판정 업무에 쓸 AI 모델을 고를 때는 짧은 검증셋으로 끝내지 말고 모델이 운영에서 실제로 읽는 입력으로 한 번 더 시험해야 하며, 한
   실험에서는 이렇게 재자 정답률이 약 10~18%포인트 낮아졌다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

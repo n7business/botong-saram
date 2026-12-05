@@ -13,7 +13,7 @@ sources:
   quote: 중요한 것은 팔로워 숫자보다 내 메시지가 팔로워에게 도달하는 비율이다.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

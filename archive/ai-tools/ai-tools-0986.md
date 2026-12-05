@@ -12,7 +12,7 @@ sources:
   quote: 남의 그림이나 사람 얼굴은 허락 없이 학습시키면 안 돼요.
   source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null

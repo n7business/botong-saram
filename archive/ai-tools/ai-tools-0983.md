@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-05'
   quote: 막막하면 그 링크를 ChatGPT나 클로드에 붙여넣고 "왕초보한테 설치 방법 알려줘" 하면 돼요.
   source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
+- url: https://www.threads.com/@yun_ja_dong/post/DgZ7eZ2CYLs
+  author: 윤자동 (@yun_ja_dong)
+  seen: '2026-12-06'
+  quote: 막막하면 그 링크를 ChatGPT나 클로드에 붙여넣고 "왕초보한테 설치 방법 알려줘" 하면 돼요.
+  source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-06'
 review_by: null
 supersedes: null
 superseded_by: null
