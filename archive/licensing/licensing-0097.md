@@ -3,7 +3,7 @@ id: licensing-0097
 domain: licensing
 claim: 정부24 휴대폰 결제는 법인 명의 휴대폰·법인회원 계정, 미성년자 명의, 선불요금제, 이용 차단 휴대폰으로는 할 수 없고 한도도 통신사
   고객등급에 따라 다르므로, 이에 해당하는 사업자는 카드나 간편결제 등 다른 결제수단을 준비해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.93
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제29조
   effective: '2022-07-12'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 정부24

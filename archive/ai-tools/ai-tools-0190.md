@@ -3,7 +3,7 @@ id: ai-tools-0190
 domain: ai-tools
 claim: AI가 쓴 발표 자료에서 AI 티를 줄이려면 ChatGPT·제미나이·클로드 설정에 em dash와 가운뎃점을 쓰지 말라는 한 줄을 넣어
   둔다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

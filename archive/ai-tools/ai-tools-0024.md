@@ -3,7 +3,7 @@ id: ai-tools-0024
 domain: ai-tools
 claim: Claude Code 2.1.317부터 웹·셸 도구가 계정 이메일을 외부로 보내려 하면 확인을 묻는데, 직접 의도한 경우가 아니면 거절해야
   이메일이 User-Agent나 요청 본문에 실려 외부 서비스에 남는 걸 막는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

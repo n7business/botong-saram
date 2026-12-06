@@ -3,7 +3,7 @@ id: licensing-0161
 domain: licensing
 claim: 정부24 시스템 결제취소는 카드·계좌이체·카카오페이·네이버페이가 결제일부터 90일 이내, 페이코 카드결제가 180일 이내까지만 되고 페이코
   포인트결제는 기간 제한이 없으며 휴대폰 결제는 같은 월·주 안에서만 되므로, 기한이 지나면 별도 계좌 환불을 요청해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제29조
   effective: '2022-07-12'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 정부24

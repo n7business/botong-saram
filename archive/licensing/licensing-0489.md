@@ -3,7 +3,7 @@ id: licensing-0489
 domain: licensing
 claim: 비산먼지발생사업 (변경)신고, 소독업 휴업·재개업·폐업 신고, 자동차관리사업 휴업·재개업·폐업 신고는 정부24 어디서나민원으로 신청할
   수 있지만 결과는 행정기관에 가서 받아야 하므로, 이 업종 사업자는 온라인으로 낸 뒤 가까운 행정기관을 수령처로 정해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-23'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

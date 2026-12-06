@@ -3,7 +3,7 @@ id: business-plan-0912
 domain: business-plan
 claim: 강원 지역의 예비창업자와 초기 창업기업은 2026-12-06 23:59까지 구글폼으로 신청하면 12월 7일 14:00~17:00 상지대학교
   창업보육센터에서 노무사가 진행하는 스타트업 인사노무 기초 교육을 들을 수 있으며, 15명 안팎만 받습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.6
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-06'
 last_confirmed: '2026-12-06'
-review_by: null
+review_by: '2026-12-06'
 supersedes: null
 superseded_by: null
 experiment: null

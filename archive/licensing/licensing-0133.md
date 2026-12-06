@@ -3,7 +3,7 @@ id: licensing-0133
 domain: licensing
 claim: 처리기관이 먼 민원은 어디서나민원 제도로 본인이 지정한 가까운 행정기관에서 결과물을 받을 수 있으므로, 대상 민원이면 처리기관까지 가지
   않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2022-07-12'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

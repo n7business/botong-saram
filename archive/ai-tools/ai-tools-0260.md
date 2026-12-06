@@ -3,7 +3,7 @@ id: ai-tools-0260
 domain: ai-tools
 claim: 코덱스 /review는 그냥 돌리지 말고 기존 기능과의 충돌이나 휴대폰 동작 같은 확인 기준을 직접 적어야, '문제 없음'으로 지나간
   결함까지 찾을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

@@ -3,7 +3,7 @@ id: licensing-0487
 domain: licensing
 claim: 공장등록증명(자가공장·임대공장)은 정부24 어디서나민원으로 신청해 온라인으로 발급받거나 가까운 행정기관에서 받을 수 있으므로, 대출·입찰·지원사업
   서류로 공장등록증명이 필요한 제조업자는 관할 시·군·구청까지 가지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-23'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

@@ -3,7 +3,7 @@ id: licensing-0293
 domain: licensing
 claim: 건설공사기성실적증명, 구인·구직 신청, 가설건축물 존치기간 연장 신고, 건축물 해체공사 완료(멸실) 신고 같은 어디서나민원은 정부24로
   신청할 수 없고 방문 신청·방문 수령만 되므로, 해당 사업자는 가까운 행정기관 창구에 직접 가야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-14'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

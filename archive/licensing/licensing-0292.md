@@ -3,7 +3,7 @@ id: licensing-0292
 domain: licensing
 claim: 공장등록증명, 비산먼지발생사업 (변경)신고, 소독업 휴업·재개업·폐업 신고, 자동차관리사업 휴업·재개업·폐업 신고, 건설업등록증 재발급은
   정부24에서 어디서나민원으로 신청할 수 있으므로, 해당 사업자는 관할 기관까지 가지 않고 가까운 행정기관에서 결과물을 받을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-14'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

@@ -3,7 +3,7 @@ id: business-plan-0332
 domain: business-plan
 claim: 경기창업혁신공간 하남(틔움·키움)에 신청한 기업은 12월 9일 서류평가와 12월 18일 발표평가를 통과해야 입주할 수 있으므로, 이메일
   접수(2026-12-06 18:00 마감) 뒤 두 날짜를 비워 두고 발표를 준비해야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.8
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-10'
 last_confirmed: '2026-11-10'
-review_by: null
+review_by: '2026-12-06'
 supersedes: null
 superseded_by: null
 experiment: null

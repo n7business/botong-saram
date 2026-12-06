@@ -3,7 +3,7 @@ id: licensing-0468
 domain: licensing
 claim: 부가가치세면세사업자수입금액증명, 사업자단위과세 종된사업장 증명, 관세 등 납세증명서, 국세 납부내역증명은 정부24 어디서나민원으로 신청해
   온라인으로 받을 수 있으므로, 학원·병의원 같은 면세사업자나 수입 사업자는 대출·입찰 서류를 떼려고 세무서나 세관에 갈 필요가 없다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: null
   effective: '2026-11-22'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

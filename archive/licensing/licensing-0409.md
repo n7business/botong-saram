@@ -3,7 +3,7 @@ id: licensing-0409
 domain: licensing
 claim: 행정기관과 사법상 계약관계에 있는 자가 사법적 효과를 얻으려고 특정 행위를 요구하는 것은 민원으로 보지 않으므로, 관급공사·납품·임대
   계약을 맺은 사업자는 대금·계약 조건 다툼을 국민신문고 민원으로 해결하려 하지 말고 계약상 절차나 소송·조정 같은 별도 수단을 써야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-11-20'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

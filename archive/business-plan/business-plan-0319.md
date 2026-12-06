@@ -3,7 +3,7 @@ id: business-plan-0319
 domain: business-plan
 claim: 경기 동부권의 예비창업자나 창업 1년 미만 스타트업은 2026-12-06 18:00까지 이메일로 신청하면 경기창업혁신공간 하남 '틔움'
   개방형 좌석을 1년 동안 무료로 쓸 수 있지만, 기간 연장은 없다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

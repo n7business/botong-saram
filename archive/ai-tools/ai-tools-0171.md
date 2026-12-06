@@ -3,7 +3,7 @@ id: ai-tools-0171
 domain: ai-tools
 claim: 리뷰·문의·메일을 쉬지 않고 분류해 GPT 비용이 쌓인다면 입력 100만 토큰당 4센트에 출력이 무료라는 Jev와 GPT-6 Luna(입력
   10센트·출력 50센트)의 비용을 내 처리량으로 비교해 본다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

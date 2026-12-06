@@ -3,7 +3,7 @@ id: law-basics-0659
 domain: law-basics
 claim: 우월한 지위에 있는 공급업자가 대리점과의 합의서에 분쟁이 나면 본사 영업본부 소재지 법원에서만 재판하도록 정하면 공정거래법 제45조 제1항
   제6호 위반이 될 수 있으므로, 관할은 민사소송법에 따르도록 정해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제45조 제1항 제6호
   effective: '2026-12-02'
+  revised_note: 기준일(2021-12-30) 이후 개정 누적, 2027-02-07·09-09 시행예정 있음
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 대리점

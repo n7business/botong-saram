@@ -3,7 +3,7 @@ id: ai-tools-0164
 domain: ai-tools
 claim: Claude Code v2.1.318 이전 버전에서는 메시지를 보낸 직후 친 키가 권한 확인 창의 답으로 처리될 수 있으므로, 업데이트하고
   그전까지는 확인 창을 읽은 뒤에 키를 누른다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

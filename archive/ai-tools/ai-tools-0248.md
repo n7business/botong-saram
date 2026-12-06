@@ -3,7 +3,7 @@ id: ai-tools-0248
 domain: ai-tools
 claim: AI가 찾아 준 통계를 쓸 때는 원문 링크와 쪽수를 받아 그 숫자가 어느 칸에 있는지까지 직접 확인해야, 옆 칸을 잘못 보고 정반대 결론을
   내리는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.85
 sources:

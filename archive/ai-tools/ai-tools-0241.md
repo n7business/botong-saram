@@ -2,7 +2,7 @@
 id: ai-tools-0241
 domain: ai-tools
 claim: 디자인 스킬을 고를 때는 설명만 읽거나 한 번의 결과로 판단하지 말고, 같은 요청을 여러 번 돌린 결과를 나란히 비교해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

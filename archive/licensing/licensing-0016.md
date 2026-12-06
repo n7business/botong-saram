@@ -3,7 +3,7 @@ id: licensing-0016
 domain: licensing
 claim: 사업자등록증명·납세증명 등 480여 종의 민원서류는 정부24 전자문서지갑으로 전자증명서를 발급받아 출력 없이 은행·기관에 바로 제출할
   수 있고, 네이버·카카오·KB국민은행 등 민간앱에서도 90여 종을 신청할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 전자정부법
   article: null
   effective: '2026-11-03'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 전자증명서

@@ -3,7 +3,7 @@ id: licensing-0461
 domain: licensing
 claim: 성명이나 주소 등이 불명확한 사람이 행정기관에 특정한 행위를 요구하는 것은 민원으로 보지 않으므로, 인허가 문제로 국민신문고에 민원을
   내는 사업자는 익명으로 내지 말고 성명·주소·연락처를 정확히 적어야 처리받을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-11-22'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

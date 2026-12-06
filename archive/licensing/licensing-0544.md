@@ -3,7 +3,7 @@ id: licensing-0544
 domain: licensing
 claim: 공인중개사 자격증·중개사무소등록증·분사무소설치신고필증 재교부는 정부24 어디서나민원으로 신청해 온라인발급으로만 받을 수 있으므로, 등록증을
   잃어버리거나 훼손한 중개업자는 관할 시·군·구청에 가지 말고 정부24에서 바로 신청하면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-25'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

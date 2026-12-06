@@ -3,7 +3,7 @@ id: ai-tools-0160
 domain: ai-tools
 claim: claude -p로 예약 작업을 돌린다면 claude auth status로 저장된 claude.ai 로그인의 만료일을 확인하고 표준
   오류 경고까지 로그에 남겨야, 로그인 만료로 작업이 멈추기 전에 대비할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

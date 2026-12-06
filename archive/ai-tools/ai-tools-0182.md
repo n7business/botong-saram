@@ -3,7 +3,7 @@ id: ai-tools-0182
 domain: ai-tools
 claim: Higgsfield Katana로 같은 편집의 영상을 여러 버전 만들 때는 처음부터 다시 만들지 말고 잘 나온 내 영상을 레퍼런스로 주고
   바꿀 사진만 넣어야, 사람과 동작을 유지한 채 옷 같은 요소만 바꿀 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

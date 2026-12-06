@@ -2,7 +2,7 @@
 id: ai-tools-0187
 domain: ai-tools
 claim: Higgsfield 모션 영상은 처음에 720p로 테스트하고 마음에 들 때만 1080p로 뽑아야 크레딧을 아낄 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

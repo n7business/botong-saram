@@ -3,7 +3,7 @@ id: licensing-0488
 domain: licensing
 claim: 건설업등록증(등록수첩) 재발급은 정부24 어디서나민원으로 신청할 수 있지만 결과는 우편으로만 받을 수 있으므로, 등록증을 잃어버린 건설업자는
   온라인으로 신청한 뒤 우편 도착 기간을 감안해 입찰·계약 일정을 잡아야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-23'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

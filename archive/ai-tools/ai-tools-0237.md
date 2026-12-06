@@ -2,7 +2,7 @@
 id: ai-tools-0237
 domain: ai-tools
 claim: 봇 업무가 느리다면 봇이 일한 시간과 사람을 기다린 시간을 나눠 재야, 실제 병목이 어디인지 알 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

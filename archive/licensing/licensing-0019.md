@@ -3,7 +3,7 @@ id: licensing-0019
 domain: licensing
 claim: '중소벤처24에서 발급받은 전자증명서는 종이증명서와 같은 유효기간(예: 주민등록등본 90일)이 지나면 전자문서지갑에서 삭제되므로, 제출
   시점에 맞춰 다시 발급받아야 한다.'
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제12조의2
   effective: '2026-11-03'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 중소벤처24

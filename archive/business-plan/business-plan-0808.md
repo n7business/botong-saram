@@ -3,7 +3,7 @@ id: business-plan-0808
 domain: business-plan
 claim: 한국외대 창업보육센터(용인 글로벌캠퍼스)는 예비창업자와 창업 3년 미만 기업이 2026-12-06 23:59까지 이메일로 신청할 수 있지만,
   보육실이 1개뿐이고 15평에 월 임대료 442,200원과 보증금 330만 원이 들므로 신청 전에 고정비부터 계산해 봐야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-01'
 last_confirmed: '2026-12-01'
-review_by: null
+review_by: '2026-12-06'
 supersedes: null
 superseded_by: null
 experiment: null

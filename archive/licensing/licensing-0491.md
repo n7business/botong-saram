@@ -3,7 +3,7 @@ id: licensing-0491
 domain: licensing
 claim: 국세 납세증명서와 지방세 납세증명서·지방세 납부확인서는 정부24 어디서나민원으로 신청해 온라인으로 받을 수 있으므로, 입찰·대금 수령·대출에
   납세증명이 필요한 사업자는 세무서나 구청에 가지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-23'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

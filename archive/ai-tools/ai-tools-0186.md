@@ -3,7 +3,7 @@ id: ai-tools-0186
 domain: ai-tools
 claim: Higgsfield Genjutsu에서 소품·차림·배경을 바꿔 한 편을 여러 편으로 늘릴 때는 프롬프트 대신 오브젝트 스왑을 쓰고 한
   번에 하나씩만 바꿔야, 결과가 무너졌을 때 원인을 알 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

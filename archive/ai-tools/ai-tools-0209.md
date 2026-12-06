@@ -2,7 +2,7 @@
 id: ai-tools-0209
 domain: ai-tools
 claim: 컴퓨터 유즈 에이전트가 전경에서 키보드로 입력하는 동안에는 사람이 조작을 멈추고, 끝난 뒤 입력된 문자열이 요청과 같은지 확인해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

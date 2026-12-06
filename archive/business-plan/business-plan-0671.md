@@ -3,7 +3,7 @@ id: business-plan-0671
 domain: business-plan
 claim: KICXUP 서울 입주는 설립 7년 미만 창업기업만 2026-12-06 18:00까지 온라인으로 신청할 수 있고, 국세·지방세·4대 보험료를
   체납 중인 기업은 받지 않으며, 신청할 때 주주명부와 4대 사회보험 사업장 가입자 명부도 내야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

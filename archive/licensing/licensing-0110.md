@@ -3,7 +3,7 @@ id: licensing-0110
 domain: licensing
 claim: 외국인등록사항 변경신고에는 여권·외국인등록증·신고서와 변경사항 입증서류가 필요하고 심사 과정에서 서류가 더해지거나 빠질 수 있으므로,
   15일 기한 안에 추가 서류를 낼 여유를 두고 준비해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 출입국관리법 시행령
   article: 제44조제1항
   effective: '2026-10-02'
+  revised_note: 2026-12-01 공포, 2026-12-03 시행 개정
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 외국인고용

@@ -3,7 +3,7 @@ id: licensing-0020
 domain: licensing
 claim: 중소벤처24에서 전자증명서로 발급받은 확인서는 중소벤처24 화면이 아니라 정부24 앱의 전자문서지갑 메뉴에서 본인확인을 거쳐야 열람·제출할
   수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 전자정부법
   article: 제9조
   effective: '2026-11-03'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 중소벤처24

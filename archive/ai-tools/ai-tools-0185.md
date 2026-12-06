@@ -3,7 +3,7 @@ id: ai-tools-0185
 domain: ai-tools
 claim: AI 모션 트랜스퍼의 동작 레퍼런스를 고르기 전에 머리 모양·체형이 캐릭터와 비슷한지, 아주 짧은 컷이 있는지, 바꾸고 싶은 소품이 손에
   들려 있는지 확인해야 크레딧 낭비를 줄일 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

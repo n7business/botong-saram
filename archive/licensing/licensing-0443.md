@@ -3,7 +3,7 @@ id: licensing-0443
 domain: licensing
 claim: 어디서나민원 대상 가운데 정부24로 신청할 수 없는 민원은 방문해서 신청하고 방문해서 받는 방법만 있으므로, 사업자는 가까운 행정기관에
   갈 때 '다른 행정기관 등을 이용한 민원사항 신청서(어디서나민원신청서)'를 미리 작성해 가져가야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-21'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

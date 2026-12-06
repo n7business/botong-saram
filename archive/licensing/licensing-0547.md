@@ -3,7 +3,7 @@ id: licensing-0547
 domain: licensing
 claim: 노인주거·의료·여가·재가복지시설 폐지·휴지 신고는 정부24 어디서나민원으로 신청해 온라인발급이나 가까운 행정기관 방문 수령으로 결과를
   받을 수 있으므로, 시설을 쉬거나 닫으려는 노인복지시설 운영자는 관할 시·군·구청까지 가지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-25'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

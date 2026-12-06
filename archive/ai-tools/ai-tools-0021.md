@@ -3,7 +3,7 @@ id: ai-tools-0021
 domain: ai-tools
 claim: 스크립트에서 claude -p의 종료 코드로 성공 여부를 판단하려면 Claude Code를 2.1.314 이상(디스크 꽉 참 감지는 2.1.317
   이상)으로 올려야 하며, 그 이전 버전은 시작 실패나 저장 실패 시에도 0을 반환한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

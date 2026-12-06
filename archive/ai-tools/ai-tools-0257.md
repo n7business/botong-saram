@@ -3,7 +3,7 @@ id: ai-tools-0257
 domain: ai-tools
 claim: 코덱스의 Approve for me 모드는 검토 AI가 내 부탁을 기준으로 판단해 삭제도 묻지 않고 실행할 수 있으므로, 지우기처럼 되돌리기
   어려운 일은 기본 모드에서 직접 읽고 승인해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

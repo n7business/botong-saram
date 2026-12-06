@@ -3,7 +3,7 @@ id: licensing-0317
 domain: licensing
 claim: 행정기관과 사법상 계약관계에 있는 사업자가 그 계약상 효과를 얻으려고 행정기관에 요구하는 것은 민원으로 보지 않으므로, 관급공사·납품
   대금이나 계약 이행 분쟁은 국민신문고 민원이 아니라 계약상 이의·소송 절차로 다퉈야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조 제2호
   effective: '2026-11-15'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

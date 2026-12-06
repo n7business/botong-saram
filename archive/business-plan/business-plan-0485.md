@@ -3,7 +3,7 @@ id: business-plan-0485
 domain: business-plan
 claim: 서울·경기, 부산, 경남에 사업장이 있는 업력 7년 이내 법인 창업기업은 2026-12-06 23:59까지 구글폼으로 2027년 우리금융그룹
   디노랩 서울·부산·경남 센터에 지원할 수 있지만, 개인사업자는 지원할 수 없다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-11-16'
 last_confirmed: '2026-11-16'
-review_by: null
+review_by: '2026-12-06'
 supersedes: null
 superseded_by: null
 experiment: null

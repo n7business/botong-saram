@@ -3,7 +3,7 @@ id: ai-tools-0240
 domain: ai-tools
 claim: AI로 소개 페이지를 만들 때는 '지어내지 마'라고 지시했더라도 결과의 후기와 숫자를 원본과 한 줄씩 대조해야, 바뀐 사실이 그대로 공개되는
   일을 막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

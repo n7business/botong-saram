@@ -3,7 +3,7 @@ id: licensing-0506
 domain: licensing
 claim: 국민신문고 민원의 7~14일 처리기간에는 토요일·공휴일이 들어가지 않고, 부득이한 사유가 있으면 기관이 그 처리기간만큼 더 연장할 수
   있으므로, 인허가 일정이 급한 사업자는 답변 예정일을 영업일 기준으로 계산하고 연장될 경우까지 감안해 여유를 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제19조(처리기간의 계산)
   effective: '2026-11-24'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

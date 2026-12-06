@@ -2,7 +2,7 @@
 id: ai-tools-0258
 domain: ai-tools
 claim: 코덱스를 Esc로 멈춰도 그 부탁은 대화에 남아 다음 작업 때 실행될 수 있으므로, 정말 안 할 일이면 하지 말라고 분명히 말해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

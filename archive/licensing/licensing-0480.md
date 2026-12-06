@@ -3,7 +3,7 @@ id: licensing-0480
 domain: licensing
 claim: 2019년부터 5년 이상 일한 숙련 외국인근로자는 장기체류 비자로 바꿀 수 있으므로, 오래 일한 E-9 직원을 계속 쓰고 싶은 사업주는
   취업활동기간이 끝나기 전에 숙련기능인력 체류자격 전환을 검토해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 출입국관리법 시행령
   article: null
   effective: '2026-11-23'
+  revised_note: 2026-12-01 공포, 2026-12-03 시행 개정
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 외국인고용

@@ -3,7 +3,7 @@ id: ai-tools-0264
 domain: ai-tools
 claim: Kling 4.0 프레임 모드에서는 콘티 그림과 프롬프트의 구도 표현을 일치시켜야, 글이 그림을 이겨 컷 구도가 달라지는 일을 막을 수
   있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

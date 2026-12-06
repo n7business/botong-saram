@@ -3,7 +3,7 @@ id: ai-tools-0177
 domain: ai-tools
 claim: 카카오톡 MCP(플레이 MCP)는 모든 채팅방을 제어하지 못하고 '나에게 보내기'만 지원하므로, 고객이나 단체방 발송이 아니라 내게 오는
   알림 용도로 설계해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

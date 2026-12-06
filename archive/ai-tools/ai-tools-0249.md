@@ -3,7 +3,7 @@ id: ai-tools-0249
 domain: ai-tools
 claim: AI에게 여러 파일의 합계 계산을 처음 맡길 때는 합계만 받지 말고 행별 포함 여부와 제외 이유를 표시한 파일을 받아 직접 만든 검산표와
   대조해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

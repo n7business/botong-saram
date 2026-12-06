@@ -3,7 +3,7 @@ id: licensing-0129
 domain: licensing
 claim: 정부24 민원의 수수료와 우편료 합계가 3,090원 이상이면 부가수수료가 정액이 아니라 합계의 4%(페이코는 2.6%)이므로, 금액이
   큰 민원은 페이코 결제가 부가수수료를 줄인다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제29조
   effective: '2022-07-12'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 정부24

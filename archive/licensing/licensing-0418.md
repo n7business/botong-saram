@@ -3,7 +3,7 @@ id: licensing-0418
 domain: licensing
 claim: 가설건축물 존치기간 연장 신고와 건축물 해체공사 완료(멸실) 신고는 정부24로는 낼 수 없지만 어디서나민원으로 가까운 행정기관 창구에
   낼 수 있으므로, 현장이 먼 건축·해체 사업자는 관할 시·군·구청까지 가지 않고 근처 기관에 신청서를 내면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-20'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

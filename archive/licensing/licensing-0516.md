@@ -3,7 +3,7 @@ id: licensing-0516
 domain: licensing
 claim: 사업자등록증명, 소득금액증명, 부가가치세과세표준증명, 표준재무제표증명, 휴업사실증명, 폐업사실증명, 모범납세자증명은 정부24 어디서나민원으로
   신청해 온라인으로 받을 수 있으므로, 대출·입찰·지원사업 서류가 필요한 사업자는 세무서에 가지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-24'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

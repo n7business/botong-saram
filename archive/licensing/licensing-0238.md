@@ -3,7 +3,7 @@ id: licensing-0238
 domain: licensing
 claim: 법인지방소득세 신고와 주민세(종업원분) 신고는 어디서나민원 대상이어서 관할 처리기관이 아니라 사업자가 지정한 가까운 행정기관을 찾아가
   신청할 수 있으므로, 창구에서 신고해야 하는 사업자는 먼 관할 기관까지 가지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-12'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

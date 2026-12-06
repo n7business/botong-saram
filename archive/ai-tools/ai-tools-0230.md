@@ -3,7 +3,7 @@ id: ai-tools-0230
 domain: ai-tools
 claim: 광고로 수익을 내는 AI 앱은 유저당 수익을 트래킹으로 확인하고 AI 응답의 토큰 비용과 광고 수익을 비교해 손익분기점을 계산해야 사업이
   되는지 판단할 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

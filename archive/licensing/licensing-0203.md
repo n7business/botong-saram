@@ -3,7 +3,7 @@ id: licensing-0203
 domain: licensing
 claim: 법령·제도·절차가 우리 사업에 어떻게 적용되는지 해석을 듣고 싶으면 국민신문고에 민원(질의)으로 낼 수 있으므로, 인허가 요건이 애매할
   때는 추측으로 진행하지 말고 소관기관에 서면 질의해 답변을 받아 두는 것이 좋다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-11-11'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

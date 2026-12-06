@@ -3,7 +3,7 @@ id: licensing-0469
 domain: licensing
 claim: 건축물 대수선 신고와 외국인 토지취득신고는 정부24 어디서나민원으로 신청할 수 있지만 결과는 행정기관에 가서 받아야 하므로, 신청인은
   온라인으로 낸 뒤 가까운 행정기관을 수령처로 정해 직접 받으러 가야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: null
   effective: '2026-11-22'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

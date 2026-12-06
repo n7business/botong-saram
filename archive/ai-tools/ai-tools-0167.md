@@ -3,7 +3,7 @@ id: ai-tools-0167
 domain: ai-tools
 claim: Claude Code v2.1.317 이전 버전은 검색이 시간 제한에 걸려 일부만 찾고도 전체 결과로 취급할 수 있으므로, 파일이 많은
   폴더를 다룬다면 업데이트하고 '없다'는 답은 직접 확인한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

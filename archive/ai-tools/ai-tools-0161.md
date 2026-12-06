@@ -3,7 +3,7 @@ id: ai-tools-0161
 domain: ai-tools
 claim: Claude Code의 /schedule로 클라우드 예약 작업을 만들 때 요청하지 않은 커넥터가 붙었다는 경고가 뜨면, 안내된 방법으로
   제거해야 예약 작업이 필요 없는 외부 서비스까지 연결된 채 돌지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

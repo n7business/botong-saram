@@ -3,7 +3,7 @@ id: licensing-0340
 domain: licensing
 claim: 어느 기관 소관인지 몰라도 국민신문고에 민원을 내면 가장 알맞은 기관으로 넘어가 처리되므로, 인허가 소관 부처를 몰라 신청을 미루는 사업자는
   먼저 국민신문고에 내면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제16조
   effective: '2026-11-16'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

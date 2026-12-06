@@ -3,7 +3,7 @@ id: ai-tools-0183
 domain: ai-tools
 claim: Higgsfield Katana로 만든 영상의 한 장면만 고칠 때는 다시 만들어 달라고 하지 말고 같은 대화에서 몇 초에 무엇을 어떻게
   보이게 할지 적어야, 시간과 크레딧을 가장 적게 쓴다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

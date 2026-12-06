@@ -3,7 +3,7 @@ id: ai-tools-0166
 domain: ai-tools
 claim: 코드 저장소가 없는 사람도 v2.1.318의 No repository 옵션을 고르면 Anthropic 호스팅 환경에서 저장소 선택 없이
   Claude Code 클라우드 세션을 시작할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.88
 sources:

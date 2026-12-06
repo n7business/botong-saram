@@ -3,7 +3,7 @@ id: licensing-0684
 domain: licensing
 claim: 단기방문(C-3)으로 들어온 외국인은 시장조사·상담·계약 같은 상용활동은 할 수 있지만 돈을 버는 활동은 할 수 없으므로, 해외 거래처
   사람을 C-3로 부른 사업자는 그 사람에게 보수를 받는 일을 맡기면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 출입국관리법 시행령
   article: 제12조(별표 1)
   effective: '2026-12-05'
+  revised_note: 2026-12-01 공포, 2026-12-03 시행 개정
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - C-3

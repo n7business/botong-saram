@@ -3,7 +3,7 @@ id: ai-tools-0210
 domain: ai-tools
 claim: 초소형 폼 판단 모델 CUA-S1-FORMS는 공개 정확도나 높은 확률값만 믿고 한국어 폼에 쓰지 말고, 내 실제 폼으로 먼저 시험해야
   한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

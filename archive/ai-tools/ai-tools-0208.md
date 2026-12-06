@@ -3,7 +3,7 @@ id: ai-tools-0208
 domain: ai-tools
 claim: 컴퓨터 유즈 에이전트에 화면 조작을 맡길 때는 '했습니다'라는 응답을 믿지 말고 실제 결과를 다시 조회해 확인하며, 막히면 메뉴나 접근성
   같은 다른 경로로 시도한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

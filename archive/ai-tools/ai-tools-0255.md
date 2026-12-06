@@ -3,7 +3,7 @@ id: ai-tools-0255
 domain: ai-tools
 claim: AI에게 앱 제작을 맡길 때 스펙과 완료 기준을 코드 작성 전에 정하고 실제 브라우저 자동 테스트까지 갖추면, 비용과 시간은 더 들어도
   겉만 그럴듯한 결과물을 피할 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

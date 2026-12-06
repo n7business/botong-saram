@@ -3,7 +3,7 @@ id: law-basics-0657
 domain: law-basics
 claim: 공급업자가 비밀정보 유출을 확인한다며 대상을 특정하지 않고 대리점이 쓰는 모든 전산·통신장비를 열람할 수 있게 약정하면 공정거래법 제45조
   제1항 제6호의 거래상 지위 남용에 해당할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제45조 제1항 제6호
   effective: '2026-12-02'
+  revised_note: 기준일(2021-12-30) 이후 개정 누적, 2027-02-07·09-09 시행예정 있음
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 대리점

@@ -3,7 +3,7 @@ id: licensing-0155
 domain: licensing
 claim: 행정기관에 처분 등 특정한 행위를 요구하려면 '상담'이 아니라 '민원'으로 신청해야 하며, 상담은 민원 전에 법령·제도·절차를 묻거나
   담당기관을 안내받는 용도이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-11-09'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

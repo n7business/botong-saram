@@ -3,7 +3,7 @@ id: licensing-0471
 domain: licensing
 claim: 하천점용허가기간 연장신청과 홍수관리구역 안 행위허가기간 연장신청은 정부24로는 낼 수 없지만 어디서나민원으로 가까운 행정기관 창구에 낼
   수 있으므로, 하천을 점용해 영업하는 사업자는 관할 관청이 멀면 근처 기관에 어디서나민원신청서를 내면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: null
   effective: '2026-11-22'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

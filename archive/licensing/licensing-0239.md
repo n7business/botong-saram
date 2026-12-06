@@ -3,7 +3,7 @@ id: licensing-0239
 domain: licensing
 claim: 사업자등록증명, 휴업·폐업사실증명, 부가가치세과세표준증명, 표준재무제표증명, 납세증명서는 정부24 어디서나민원으로 신청해 온라인으로 발급받을
   수 있으므로, 입찰·대출 서류가 급한 사업자는 세무서를 방문하지 않고 정부24에서 바로 떼면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-15'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 정부24

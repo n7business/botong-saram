@@ -3,7 +3,7 @@ id: licensing-0470
 domain: licensing
 claim: 수산물가공업 신고확인증 재발급은 정부24 어디서나민원으로 신청해 온라인발급·방문·우편 중 하나로 받을 수 있으므로, 확인증을 잃어버린
   수산물가공업자는 관할 관청에 가지 않고 온라인으로 재발급을 신청하면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: null
   effective: '2026-11-22'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

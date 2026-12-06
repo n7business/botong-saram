@@ -3,7 +3,7 @@ id: licensing-0546
 domain: licensing
 claim: 화재증명원 발급은 정부24 어디서나민원으로 신청해 온라인으로 받을 수 있으므로, 화재 피해를 입은 사업자는 보험금 청구나 세금 감면 서류를
   준비할 때 소방서에 가지 않고 정부24에서 떼면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-11-25'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

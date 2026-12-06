@@ -3,7 +3,7 @@ id: licensing-0256
 domain: licensing
 claim: 국가나 지방자치단체의 행정권한을 위임·위탁받아 행사하는 협회·조합 등 법인·단체도 민원처리법을 적용받는 행정기관에 포함되므로, 인허가·등록
   업무를 위탁받은 협회의 처리에 문제가 있으면 사업자는 그 협회를 상대로도 국민신문고 민원을 낼 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-11-13'
+  revised_note: 2026-06-02 공포 개정 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 민원처리법
