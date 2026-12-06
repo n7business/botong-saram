@@ -12,7 +12,7 @@ sources:
   quote: 통계작성, 과학적 연구, 공익적 기록보존 등을 위한 목적으로 개인정보를 가명처리하여 정보주체의 동의 없이도
   source: 개인정보보호위원회
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-07'
 review_by: '2027-06-04'
 supersedes: null
 superseded_by: null

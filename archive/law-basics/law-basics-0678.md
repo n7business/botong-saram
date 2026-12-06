@@ -13,7 +13,7 @@ sources:
   quote: 개인정보 열람 제한사항 확인 열람결정 통지(허용/제한/연기)
   source: 개인정보보호위원회
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-07'
 review_by: '2027-06-03'
 supersedes: null
 superseded_by: null

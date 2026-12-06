@@ -13,7 +13,7 @@ sources:
   quote: 아이템은 새로 찾는 게 아니라 이미 해온 일에서 꺼내는 거다
   source: 태오의 실행비즈니스 (@teo_daily_business)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null

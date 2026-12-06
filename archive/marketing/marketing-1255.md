@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-06'
   quote: 시작과 끝에 익숙한 징글을 시·청각적으로 보여줌으로써
   source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
+- url: https://www.instagram.com/p/DgcPe_WH8Iu/
+  author: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
+  seen: '2026-12-07'
+  quote: 시작과 끝에 익숙한 징글을 시·청각적으로 보여줌으로써 별도의 설명 없이도 하이마트를 즉각적으로 연상시키는가 하면
+  source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null

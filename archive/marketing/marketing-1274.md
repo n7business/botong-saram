@@ -13,7 +13,7 @@ sources:
   quote: 그냥 복붙해서 여러 곳에 뿌리는 게 한 곳에만 올리는 것보다 낫다.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null

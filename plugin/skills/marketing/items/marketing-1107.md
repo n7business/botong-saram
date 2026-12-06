@@ -4,10 +4,12 @@
 
 빌리쌤은 2단계 인증을 해 두지 않으면 스레드 계정이 날아갈 수 있다고 경고합니다. 스레드는 인스타그램 계정과 연결되어 있습니다. 그러니 인스타그램(Meta 계정 센터)에서 2단계 인증을 켜 두는 것이 기본입니다. 사업용 계정은 팔로워가 곧 자산이니, 인증 앱과 복구 코드도 함께 챙겨 두는 것이 좋습니다.
 
-- 근거 anecdote · 처음 2026-11-28 · 최근 확인 2026-12-05 · 재검토 —
+- 근거 anecdote · 처음 2026-11-28 · 최근 확인 2026-12-07 · 재검토 —
 
 ## 출처
 - 빌리쌤 (@billy___ssam) · 2026-11-28 · https://www.threads.com/@billy___ssam/post/DgM8_kpibOb
   > 2차인증 안해놨다간 계정이 날라갈 수 있어요.
 - 빌리쌤 (@billy___ssam) · 2026-12-05 · https://www.threads.com/@billy___ssam/post/DgfAwyzjAsH
+  > 2차인증 안해놨다간 계정이 날라갈 수 있어요.
+- 빌리쌤 (@billy___ssam) · 2026-12-07 · https://www.threads.com/@billy___ssam/post/Dgm2UkYD3Zi
   > 2차인증 안해놨다간 계정이 날라갈 수 있어요.

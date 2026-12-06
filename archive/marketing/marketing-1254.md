@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-06'
   quote: 밈에 재빠르게 올라타 브랜드의 특성 + 타깃의 일상을 디테일하게 녹아내더니
   source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
+- url: https://www.instagram.com/p/DgXCuuVH0Z6/
+  author: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
+  seen: '2026-12-07'
+  quote: 밈에 재빠르게 올라타 브랜드의 특성 + 타깃의 일상을 디테일하게 녹아내더니
+  source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null

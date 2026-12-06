@@ -13,7 +13,7 @@ sources:
   quote: 야간수당은 통상임금의 50%를 가산하여 지급해야 합니다.
   source: 박실로 노무사 블로그
 first_seen: '2026-11-30'
-last_confirmed: '2026-11-30'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: 한 번 올린 글을 재탕해도 된다. 시간차를 두고 살짝 변형해서 올린다면 더 좋고.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null

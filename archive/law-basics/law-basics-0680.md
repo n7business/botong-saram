@@ -13,7 +13,7 @@ sources:
   quote: '사이트 관리자 : 각 웹사이트에 회원탈퇴 요청 및 회신을 받는다.'
   source: 개인정보보호위원회
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-07'
 review_by: '2027-06-03'
 supersedes: null
 superseded_by: null

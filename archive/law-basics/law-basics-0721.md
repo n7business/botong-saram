@@ -13,7 +13,7 @@ sources:
   quote: 서로 다른 개인정보처리자 간의 가명정보의 결합은 … 지정하는 전문기관에서 수행해야 합니다.
   source: 개인정보보호위원회
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-07'
 review_by: '2027-06-04'
 supersedes: null
 superseded_by: null

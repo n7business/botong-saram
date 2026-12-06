@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-05'
   quote: 정보>공감>재미 순으로 팔로워는 늘어남
   source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/Dgm1qb3jMrJ
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-12-07'
+  quote: 정보>공감>재미 순으로 팔로워는 늘어남
+  source: 빌리쌤 (@billy___ssam)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
 superseded_by: null
@@ -25,5 +30,6 @@ tags:
 - 스레드
 - 콘텐츠유형
 - 팔로워
+mentions: 2
 ---
 빌리쌤은 스레드 팔로워가 정보, 공감, 재미 순으로 늘어난다고 말합니다. 그래서 상대에게 필요한 정보를 쉽게 풀어 주는 글을 중심에 두라고 권합니다. 공감 글을 쓸 때도 막연한 공감이 아니라 '현실 공감'이 되도록 구체적으로 쓰라고 합니다. 이 순서는 한 운영자의 경험에서 나온 것이므로 내 계정의 반응을 보며 조정하는 것이 좋습니다.
