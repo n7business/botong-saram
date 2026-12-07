@@ -3,7 +3,7 @@ id: hr-labor-0335
 domain: hr-labor
 claim: 국민연금 보험료율은 2033년 13%가 될 때까지 해마다 0.5%포인트씩 오르므로, 직원을 쓰는 사업주는 직원 1인당 사업주 부담 연금
   보험료가 매년 월소득의 0.25%포인트씩 늘어난다고 보고 인건비 예산을 짜야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 국민연금법
   article: 제88조
   effective: '2026-01-01'
+  revised_note: 2026-10-20 일부개정 시행(공포 당일). 2027-01-01 등 추가 개정 시행 예정
+  current_effective: '2026-10-20'
 contributor: null
 tags:
 - 국민연금

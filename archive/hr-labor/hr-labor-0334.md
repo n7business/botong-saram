@@ -3,7 +3,7 @@ id: hr-labor-0334
 domain: hr-labor
 claim: 국민연금 보험료율이 2027년 1월부터 9.5%에서 10%로 오르고 사업주와 직원이 절반씩(각 5%) 내므로, 급여 프로그램이나 엑셀로
   직원 연금 보험료를 직접 공제하는 사업주는 2027년 1월 급여부터 근로자 공제율을 5%로 바꿔야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 국민연금법
   article: 제88조
   effective: '2026-01-01'
+  revised_note: 2026-10-20 일부개정 시행(공포 당일). 2027-01-01 등 추가 개정 시행 예정
+  current_effective: '2026-10-20'
 contributor: null
 tags:
 - 국민연금
