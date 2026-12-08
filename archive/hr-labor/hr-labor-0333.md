@@ -27,8 +27,13 @@ sources:
   seen: '2026-12-05'
   quote: 2027년도 적용 최저임금안 시간급 10,700원
   source: 최저임금위원회 보도자료
+- url: https://www.minimumwage.go.kr/customer/news/view.do?bultnId=4738&bultnCd=MA
+  author: 최저임금위원회 사무국
+  seen: '2026-12-08'
+  quote: '[보도참고자료] 2027년도 적용 최저임금안 시간급 10,700원'
+  source: 최저임금위원회 보도자료
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: '2027-05-22'
 supersedes: null
 superseded_by: null

@@ -2,7 +2,7 @@
 id: ai-tools-0288
 domain: ai-tools
 claim: 클로드 코드를 설치한 뒤 `claude`를 찾을 수 없다고 나오면 다시 설치하기 전에 설치 폴더가 PATH에 들어 있는지부터 확인한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

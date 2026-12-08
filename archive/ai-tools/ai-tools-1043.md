@@ -16,7 +16,7 @@ first_seen: '2026-12-07'
 last_confirmed: '2026-12-07'
 review_by: null
 supersedes: null
-superseded_by: null
+superseded_by: ai-tools-1056
 experiment: null
 law_ref: null
 contributor: null

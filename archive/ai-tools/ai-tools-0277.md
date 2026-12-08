@@ -3,7 +3,7 @@ id: ai-tools-0277
 domain: ai-tools
 claim: 문서로 AI 위키를 만드는 일은 여러 문서를 합쳐 답해야 하는 업무에 쓰고, 문서 하나에서 검색으로 찾을 수 있는 업무라면 검색만으로
   시작하는 편이 낫다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

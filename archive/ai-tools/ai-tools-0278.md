@@ -2,7 +2,7 @@
 id: ai-tools-0278
 domain: ai-tools
 claim: AI 지식 위키를 만들어도 검색 도구를 없애지 말고 함께 제공해야 답변 점수가 더 높고 토큰도 절약된다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

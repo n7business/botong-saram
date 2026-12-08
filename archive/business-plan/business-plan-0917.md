@@ -13,7 +13,7 @@ sources:
   quote: 일을 잘하고 빠르게 처리할수록 오히려 받는 돈은 줄어들겠죠.
   source: 퀀텀비 | 중소기업 사업성장 전략가 (@qtum.be)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-08'
 review_by: null
 supersedes: null
 superseded_by: null

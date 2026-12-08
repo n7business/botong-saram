@@ -3,7 +3,7 @@ id: business-plan-0781
 domain: business-plan
 claim: 폐업 청산이나 사업 철수, 회생, 재창업을 고민하는 예비창업자와 창업기업도 「스타트업 찾아가는 법률상담회 in ComeUp 2026」의
   '사업정리·재도전' 분야로 2026-12-07 18:00까지 신청하면 변호사와 1:1 대면 상담을 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0331
 domain: ai-tools
 claim: 대량 서류를 자동 검사할 때는 애매한 건을 자동으로 판정하지 말고 보고서 맨 위에 표시해 사람이 보게 해야, 누락 위험과 확인 시간을
   함께 줄일 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0368
 domain: ai-tools
 claim: GPT 이미지 2.6으로 GIF를 만들 때는 프레임 수만 늘리지 말고 서로 다른 그림 수와 한 장 크기를 함께 확인해야, 숫자만 많고
   작거나 같은 그림이 반복되는 결과를 피할 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

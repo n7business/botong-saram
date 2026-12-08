@@ -3,7 +3,7 @@ id: business-plan-0547
 domain: business-plan
 claim: 전남 고흥군에서 수산업을 시작하려는 만 40세 미만 청년어업인(경력 3년 이하, 예정자 포함)은 2026-12-07까지 주소지의 읍·면사무소에
   직접 가서 2027년 청년어촌정착지원사업을 신청해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.88
 sources:

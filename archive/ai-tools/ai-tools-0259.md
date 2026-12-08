@@ -3,7 +3,7 @@ id: ai-tools-0259
 domain: ai-tools
 claim: AI 코딩 도구에는 기능을 하나씩 맡기고 잘된 상태마다 git 커밋해 두어야, 결과가 잘못되거나 되감기가 일부만 복구될 때도 바로 앞
   세이브 포인트로 돌아갈 수 있다.
-status: verified
+status: stale
 evidence: anecdote
 confidence: 0.7
 sources:

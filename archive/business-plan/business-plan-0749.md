@@ -4,7 +4,7 @@ domain: business-plan
 claim: 예비창업자와 창업기업(신산업 분야는 창업 10년 이내)은 2026-12-07 18:00까지 온라인으로 신청하면, 12월 9일 13~17시
   코엑스 2층 더플라츠에서 열리는 창업진흥원 「스타트업 찾아가는 법률상담회 in ComeUp 2026」에서 계약·지식재산·개인정보·인사노무·투자
   등 9개 분야 변호사와 기업당 45분 이내로 1:1 대면 상담을 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

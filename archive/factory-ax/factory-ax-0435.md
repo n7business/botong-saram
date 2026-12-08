@@ -13,7 +13,7 @@ sources:
   quote: 세계 핵심원자재 교역의 약 16%가 한 가지 이상의 수출제한 조치를 적용받았다.
   source: 한국생산기술연구원 보도자료
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: '2027-03-05'
 supersedes: null
 superseded_by: null

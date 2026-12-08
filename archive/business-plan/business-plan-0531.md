@@ -4,7 +4,7 @@ domain: business-plan
 claim: 만 39세 이하 예비창업자나 2024-01-01 이후 사업자등록을 한 초기창업자는 2026-12-07 23:59까지 온라인으로 신청하면
   서귀포시 STARTUPBAY 9기로 입주해 2027년 한 해 동안 임대료와 관리비 없이 사무실을 쓸 수 있으며, 모집 규모의 30% 이내는 기술·네트워크·전문성이
   있으면 나이와 상관없이 뽑는다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-19'
 last_confirmed: '2026-11-19'
-review_by: null
+review_by: '2026-12-07'
 supersedes: null
 superseded_by: null
 experiment: null

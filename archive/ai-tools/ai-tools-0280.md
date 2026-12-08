@@ -3,7 +3,7 @@ id: ai-tools-0280
 domain: ai-tools
 claim: AI로 계약서 지식을 정리할 때는 여러 에이전트가 표 하나에 동시에 요약하게 하지 말고 계약서마다 한 에이전트가 한 페이지에 조항을 원문
   그대로 옮기게 해야 사실 누락을 줄일 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

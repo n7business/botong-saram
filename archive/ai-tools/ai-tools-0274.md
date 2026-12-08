@@ -3,7 +3,7 @@ id: ai-tools-0274
 domain: ai-tools
 claim: 최신 Claude 모델에는 메모리에 무엇을 적을지 고정 규칙을 주지 말고 메모리의 용도만 알려 줘야, 메모리로 얻는 성능 향상을 잃지
   않는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 전남 장흥군에서 어업·양식업뿐 아니라 수산물 가공·유통업이나 해양레저관광업을 시작하려는 만 18세 이상 40세 미만 청년(경력 3년 이하,
   예정자 포함)도 2026-12-07까지 사업대상지의 읍·면사무소에 방문 신청하면 2027년 청년어촌정착 지원금을 월 110만 원(1년차), 100만
   원(2년차), 90만 원(3년차)씩 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

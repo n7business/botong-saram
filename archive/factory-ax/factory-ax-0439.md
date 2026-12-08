@@ -13,7 +13,7 @@ sources:
   quote: 사업자회원은 제조데이터를 직접 MARKET PLACE에 등록하여 판매할 수 있습니다. (개인회원의 경우 구매만 가능합니다.)
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-08'
 review_by: '2027-03-06'
 supersedes: null
 superseded_by: null

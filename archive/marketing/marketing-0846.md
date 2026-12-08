@@ -1,8 +1,9 @@
 ---
 id: marketing-0846
 domain: marketing
-claim: 홈페이지 메인 페이지가 자바스크립트나 meta refresh로 다른 주소로 넘어가거나 소유 확인용 태그를 frame 태그 안에 넣으면
-  네이버 웹마스터도구의 사이트 소유 확인이 되지 않으므로, HTTP redirect를 쓰고 확인용 태그는 frame 바깥에 넣어야 합니다.
+claim: 홈페이지를 네이버 웹마스터도구에 등록할 때는 www.mysite.com처럼 호스트 단위로 등록해야 하며, 메인 페이지가 자바스크립트나
+  meta refresh로 다른 주소로 넘어가거나 소유 확인용 태그를 frame 태그 안에 넣으면 소유 확인이 되지 않으므로, HTTP redirect를
+  쓰고 확인용 태그는 frame 바깥에 넣어야 합니다.
 status: verified
 evidence: policy
 confidence: 0.9

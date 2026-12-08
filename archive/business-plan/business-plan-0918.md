@@ -13,7 +13,7 @@ sources:
   quote: 고객이 모르는 가치는 제대로 평가받기 어렵습니다.
   source: 퀀텀비 | 중소기업 사업성장 전략가 (@qtum.be)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-08'
 review_by: null
 supersedes: null
 superseded_by: null

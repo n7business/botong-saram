@@ -13,7 +13,7 @@ sources:
   quote: 해 본 게 없으면 자동화할 것도 없어
   source: 태오의 실행비즈니스 (@teo_daily_business)
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: null
 supersedes: null
 superseded_by: null

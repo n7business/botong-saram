@@ -3,7 +3,7 @@ id: ai-tools-0285
 domain: ai-tools
 claim: 클로드 코드 예약 작업은 컴퓨터가 꺼져 있어도 돌아가야 하면 클라우드 예약으로, 내 컴퓨터의 파일과 도구가 필요하면 데스크톱 예약으로
   만든다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

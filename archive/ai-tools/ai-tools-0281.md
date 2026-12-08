@@ -3,7 +3,7 @@ id: ai-tools-0281
 domain: ai-tools
 claim: 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동 업데이트가 되지 않으므로, 업그레이드 명령을 직접 실행해야 최신 기능과
   보안 수정을 받을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:

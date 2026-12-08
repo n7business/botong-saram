@@ -3,7 +3,7 @@ id: ai-tools-0284
 domain: ai-tools
 claim: Claude Agent SDK로 만든 제품에는 'Claude Code'라는 이름이나 이를 흉내 낸 시각 요소를 쓰면 안 되고, 자체 브랜드를
   유지해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:

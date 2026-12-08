@@ -3,7 +3,7 @@ id: ai-tools-0290
 domain: ai-tools
 claim: 클로드 코드 작업을 여러 개 백그라운드로 돌릴 때는 `claude agents`로 에이전트 뷰를 열어야, 대화 기록을 일일이 넘겨 보지
   않고 내 입력이 필요한 세션을 바로 찾을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

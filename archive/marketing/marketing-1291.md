@@ -13,7 +13,7 @@ sources:
   quote: 실제로 진료하는 항목을 최대 30개까지 선택할 수 있습니다.
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: null
 supersedes: null
 superseded_by: null

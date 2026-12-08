@@ -18,7 +18,7 @@ sources:
   quote: 2027년 예비창업패키지는 모두의창업으로 통합되어 별도 모집이 없습니다.
   source: 스프링워터 파트너스 예창패 가이드
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: '2027-04-06'
 supersedes: null
 superseded_by: null

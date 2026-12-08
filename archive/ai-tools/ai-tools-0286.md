@@ -2,7 +2,7 @@
 id: ai-tools-0286
 domain: ai-tools
 claim: 터미널 없이 클로드 코드를 쓰고 싶다면 CLI를 따로 설치할 필요 없이 유료 구독으로 데스크톱 앱의 Code 탭을 쓰면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0287
 domain: ai-tools
 claim: 저장소에 다른 코딩 에이전트용 AGENTS.md가 이미 있다면 클로드 코드가 이를 CLAUDE.md 대신 읽을 수 있으므로, 지시문을
   처음부터 따로 만들지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

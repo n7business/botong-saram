@@ -3,7 +3,7 @@ id: ai-tools-0273
 domain: ai-tools
 claim: AI 에이전트의 메모리에는 화면이나 시스템에서 바로 확인되는 정보를 쌓지 말고, 직접 알아낸 전략·계획·검증된 규칙만 적어야 오래된 기록을
   뒤지느라 작업이 늦어지는 일을 줄일 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

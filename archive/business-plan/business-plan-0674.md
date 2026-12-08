@@ -3,7 +3,7 @@ id: business-plan-0674
 domain: business-plan
 claim: 만 40세 미만이고 수산업 경영(어업·양식업·유통업·가공업 포함) 3년 이하인 청년어업인은 2026-12-07까지 군산시청 어업정책과(7층)에
   직접 찾아가 신청하면, 2027년 청년어촌정착지원 사업으로 월 최대 110만 원의 영어정착 지원금을 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0294
 domain: ai-tools
 claim: AI의 답변이 길어 계획을 끝까지 읽기 어렵다면 답변 방식을 정하는 스타일 파일을 적용해 짧게 받아야, 불필요한 코드가 만들어지기 전
   계획 단계에서 잡기 쉽다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

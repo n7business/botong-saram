@@ -3,7 +3,7 @@ id: ai-tools-0299
 domain: ai-tools
 claim: 새 프로젝트를 시작하면 AI에게 .gitignore부터 만들게 해야 API 키와 시크릿 키가 커밋되어 GitHub에 올라가는 일을 막을
   수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.85
 sources:

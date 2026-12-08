@@ -3,7 +3,7 @@ id: ai-tools-0283
 domain: ai-tools
 claim: Claude Agent SDK로 만든 제품을 남에게 제공할 때는 사전 승인 없이 claude.ai 로그인이나 사용 한도를 쓰게 하면 안
   되며, API 키 인증을 써야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:

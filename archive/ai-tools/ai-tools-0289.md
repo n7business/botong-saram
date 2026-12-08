@@ -3,7 +3,7 @@ id: ai-tools-0289
 domain: ai-tools
 claim: 클로드 코드의 빠른 응답이 꼭 필요한 대화형 작업에만 `/fast`를 켜고, 비용이 더 중요할 때는 꺼 두어야 토큰 비용을 불필요하게
   늘리지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

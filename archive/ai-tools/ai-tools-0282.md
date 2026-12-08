@@ -3,7 +3,7 @@ id: ai-tools-0282
 domain: ai-tools
 claim: Homebrew로 클로드 코드를 설치할 때 큰 결함이 있는 버전을 피하고 싶으면 `claude-code`를, 새 버전을 바로 받고 싶으면
   `claude-code@latest`를 고른다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

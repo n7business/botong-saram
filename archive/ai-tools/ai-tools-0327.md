@@ -3,7 +3,7 @@ id: ai-tools-0327
 domain: ai-tools
 claim: 입력이 같으면 결과도 늘 같아야 하는 일은 AI에게 매번 판단시키지 말고 코드나 규칙으로 고정해야, 돌릴 때마다 결과가 달라지고 비용이
   더 드는 일을 피할 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.85
 sources:

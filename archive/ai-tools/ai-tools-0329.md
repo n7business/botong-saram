@@ -3,7 +3,7 @@ id: ai-tools-0329
 domain: ai-tools
 claim: AI에게는 사람이 되돌릴 수 있는 일까지만 맡겨야 한다. 다른 사람에게 보이거나 되돌리기 어려운 일은 초안까지만 맡기고, 사람이 승인한
   뒤 실행하거나 게시해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.7
 sources:

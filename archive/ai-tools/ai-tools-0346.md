@@ -3,7 +3,7 @@ id: ai-tools-0346
 domain: ai-tools
 claim: AI 상담을 도입할 때는 비용만 보지 말고 단순 반복 문의는 AI에, 감정이 섞이거나 복잡한 문의는 사람에게 나눠 맡겨야 상담 품질이
   떨어지는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

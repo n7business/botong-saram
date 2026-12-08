@@ -2,7 +2,7 @@
 id: ai-tools-0275
 domain: ai-tools
 claim: 구형 AI 모델을 쓸 때는 답하기 전에 메모리를 읽고 자기 가설을 직접 시험하라고 지시해야 메모리 효과를 제대로 얻을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

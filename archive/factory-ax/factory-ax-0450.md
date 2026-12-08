@@ -13,7 +13,7 @@ sources:
   quote: 기존 홈플러스 금리우대 지원받은 대출자도 동일한 금리인하 적용 가능
   source: 중소벤처기업부 사업공고
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: '2027-03-06'
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: business-plan-0789
 domain: business-plan
 claim: 창업 7년 이내이고 대표자가 만 39세 이하인 청년창업기업은 2026-12-07까지 한국도로공사에 도착하도록 등기우편으로 신청해 여주(인천)휴게소
   청년창업매장 입점자로 선정되면, 첫해 임대료 50% 감면과 임대보증금 전액 면제를 받는다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-30'
 last_confirmed: '2026-11-30'
-review_by: null
+review_by: '2026-12-07'
 supersedes: null
 superseded_by: null
 experiment: null

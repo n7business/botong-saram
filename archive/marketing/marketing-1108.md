@@ -37,6 +37,21 @@ sources:
   seen: '2026-12-07'
   quote: 외부 댓글은 최소 30분 동안 10개 이상 남기세요.
   source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/DgFROW_jI-C
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-11-24'
+  quote: 스레드는 초반 30분에서 거이 결정 됩니다.
+  source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/Df6-xIpnRrb
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-11-20'
+  quote: 외부 댓글은 최소 30분 동안 10개 이상 남기세요.
+  source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/Df1xQ1bEjuM
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-11-21'
+  quote: 30분 후 '마크업'으로 다시 한번 2차 활성화 하세요.
+  source: 빌리쌤 (@billy___ssam)
 first_seen: '2026-11-28'
 last_confirmed: '2026-12-07'
 review_by: null
@@ -51,6 +66,6 @@ tags:
 - 댓글
 - 마크업
 - 리포스트
-mentions: 6
+mentions: 9
 ---
 빌리쌤이 권하는 올린 직후 30분 루틴은 이렇습니다. 첫째, 활동량이 많거나 팔로워가 많은 다른 계정 글에 30분 동안 댓글을 10개 넘게 답니다. 둘째, 내 글에 달린 댓글에는 빨리 답글을 달아 대화를 이어 갑니다. 셋째, 내 게시글에 직접 댓글을 남겨 글을 1차로 살립니다. 넷째, 30분이 지나면 마크업으로 한 번 더 띄우고, 내 글의 리포스트를 취소했다가 다시 해서 마무리합니다. 빌리쌤은 이 순서를 매일 하라고 강조하지만, 효과를 수치로 보여 준 것은 아닙니다.

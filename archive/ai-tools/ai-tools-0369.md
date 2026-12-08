@@ -3,7 +3,7 @@ id: ai-tools-0369
 domain: ai-tools
 claim: AI 이미지 도구가 만든 GIF는 채팅 미리보기만 믿지 말고 내려받은 파일을 직접 열어 봐야, 색이 깨지거나 그림이 달라진 파일을 그대로
   쓰는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

@@ -2,7 +2,7 @@
 id: ai-tools-0370
 domain: ai-tools
 claim: 메뉴판처럼 글자가 많은 AI 이미지는 들어갈 문구를 그대로 지정하고 받은 결과를 원문과 대조해야, 틀린 글자나 어긋난 배치를 놓치지 않는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

@@ -18,7 +18,7 @@ sources:
   quote: 가입자가 55세 이후에 퇴직하여 급여를 받는 경우 등 대통령령으로 정하는 사유를 제외하고는
   source: 고용노동부 행정해석(질의회시)
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: null
 supersedes: null
 superseded_by: null

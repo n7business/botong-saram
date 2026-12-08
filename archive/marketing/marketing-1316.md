@@ -13,7 +13,7 @@ sources:
   quote: 한 자리만 남은 상태로 어느 정도 시간이 흐르다 보니 오히려 더 많은 사람에게 모임이 노출되고 있다.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: null
 supersedes: null
 superseded_by: null

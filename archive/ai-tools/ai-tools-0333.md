@@ -3,7 +3,7 @@ id: ai-tools-0333
 domain: ai-tools
 claim: AI가 대부분 처리하는 핵심 업무도 일부는 일부러 직접 해 보고 결과를 승인만 하지 말아야, AI가 못 푸는 순간에 대응할 실력을 유지할
   수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

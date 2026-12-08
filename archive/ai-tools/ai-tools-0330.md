@@ -3,7 +3,7 @@ id: ai-tools-0330
 domain: ai-tools
 claim: AI가 만든 테스트가 전부 통과했다는 보고를 받으면 요구사항별로 수용 조건·테스트·코드가 연결된 추적표부터 확인해야, 아예 구현되지 않은
   기능을 놓치지 않는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

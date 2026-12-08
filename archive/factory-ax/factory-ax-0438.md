@@ -13,7 +13,7 @@ sources:
   quote: 데이터셋을 갖고 있지 않으시다면 KAMP(인공지능 제조 플랫폼) 에서 제공하는 데이터셋으로 이용가능합니다.
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-08'
 review_by: '2027-03-06'
 supersedes: null
 superseded_by: null

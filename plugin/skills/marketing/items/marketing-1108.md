@@ -19,3 +19,9 @@
   > 마크업은 '본 게시글' 조회수를 점핑시켜줘요.
 - 빌리쌤 (@billy___ssam) · 2026-12-07 · https://www.threads.com/@billy___ssam/post/Dgm166oDC8t
   > 외부 댓글은 최소 30분 동안 10개 이상 남기세요.
+- 빌리쌤 (@billy___ssam) · 2026-11-24 · https://www.threads.com/@billy___ssam/post/DgFROW_jI-C
+  > 스레드는 초반 30분에서 거이 결정 됩니다.
+- 빌리쌤 (@billy___ssam) · 2026-11-20 · https://www.threads.com/@billy___ssam/post/Df6-xIpnRrb
+  > 외부 댓글은 최소 30분 동안 10개 이상 남기세요.
+- 빌리쌤 (@billy___ssam) · 2026-11-21 · https://www.threads.com/@billy___ssam/post/Df1xQ1bEjuM
+  > 30분 후 '마크업'으로 다시 한번 2차 활성화 하세요.

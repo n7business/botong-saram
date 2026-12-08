@@ -13,7 +13,7 @@ sources:
   quote: '사업장가입자(사용자부담금): 2026년(95,000원), 2027년(100,000원)'
   source: 4대사회보험 정보연계센터 기관별 공지사항
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-08'
 review_by: '2027-06-05'
 supersedes: null
 superseded_by: null

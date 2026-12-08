@@ -3,7 +3,7 @@ id: ai-tools-0276
 domain: ai-tools
 claim: AI가 남긴 메모는 원본 대화 기록과 대조해 고쳐야, 처음부터 틀렸거나 낡은 메모를 다음 세션에서 그대로 믿고 같은 실패를 반복하는 일을
   막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:
