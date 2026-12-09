@@ -14,7 +14,7 @@ sources:
   quote: 정규직 전환 평가를 앞둔 수습 직원이 상사가 한 '부탁'을 거절할 수 있을까요?
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-09'
 review_by: null
 supersedes: null
 superseded_by: null

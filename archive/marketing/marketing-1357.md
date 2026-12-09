@@ -13,7 +13,7 @@ sources:
   quote: 그렇지 못하면 안 하느니만 못하다.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-09'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 대표자가 40~64세인 서울 거주자이거나 사업자등록 주소지가 서울인 예비·초기창업자는 2026-12-08 18:00까지 이메일로 강동50플러스센터
   공유사무실 입주를 신청할 수 있습니다. 비용은 자유석 월 1만 원, 지정석 월 5만 원, 미디어실 월 10만 원이지만 입주할 때 1년분을 미리
   내야 하고, 계약은 1년이며 연장되지 않습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-03'
 last_confirmed: '2026-12-03'
-review_by: null
+review_by: '2026-12-08'
 supersedes: null
 superseded_by: null
 experiment: null

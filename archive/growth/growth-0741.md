@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-07'
   quote: '"경쟁 제품을 사용하는 유저들의 문제를 해결하자"라는 접근을 했어요. 수요가 검증된 레드오션 시장에서요.'
   source: EO 플래닛
+- url: https://eopla.net/magazines/49942
+  author: 셩PM
+  seen: '2026-12-09'
+  quote: 원래 있던 시장에서 제일 비싸고 제일 느린 부분을 AI가 대체해서
+  source: EO 플래닛
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-09'
 review_by: null
 supersedes: null
 superseded_by: null

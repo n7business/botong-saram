@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-08'
   quote: 개인정보 열람 및 처리정지 요구는 개인정보보호법 제35조 제5항, 제37조 제2항에 의하여 정보주체의 권리가 제한 될 수 있습니다.
   source: 국가법령정보센터
+- url: https://pipc.go.kr/np/default/page.do?mCode=D030010000
+  author: 개인정보보호위원회
+  seen: '2026-12-09'
+  quote: 정정·삭제, 처리정지 청구 제한사항 통지(거절, 타 법령 관련 사항등)
+  source: 개인정보보호위원회
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-09'
 review_by: '2027-06-06'
 supersedes: null
 superseded_by: null

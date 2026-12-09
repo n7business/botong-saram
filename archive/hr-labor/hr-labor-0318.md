@@ -13,7 +13,7 @@ sources:
   quote: 우측에 있는 AI 국민비서 챗봇상담 서비스를 통해
   source: 4대사회보험 정보연계센터 기관별 공지사항
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-09'
 review_by: null
 supersedes: null
 superseded_by: null

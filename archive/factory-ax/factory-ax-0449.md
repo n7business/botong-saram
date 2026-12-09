@@ -13,7 +13,7 @@ sources:
   quote: 홈플러스 피해 중소기업 대상 긴급경영안정자금(일시적경영애로) 금리 변경(연 2.5% 고정금리 적용)
   source: 중소벤처기업부 사업공고
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-09'
 review_by: '2027-03-06'
 supersedes: null
 superseded_by: null

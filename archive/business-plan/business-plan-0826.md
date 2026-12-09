@@ -4,7 +4,7 @@ domain: business-plan
 claim: 만 19~39세 청년은 2026-12-08 14:00까지 온라인으로 신청하면 12월 10일 13~17시 마포청년창업취업지원센터 나루에서
   열리는 무료 「2026 나루 Chat」에서 2027 창업 트렌드 특강과 분야별 현직자·전문가 소수정예 커피챗 멘토링을 받을 수 있으며, 신청자가
   정원을 넘으면 마포구에서 활동하는 청년을 먼저 뽑습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-02'
 last_confirmed: '2026-12-02'
-review_by: null
+review_by: '2026-12-08'
 supersedes: null
 superseded_by: null
 experiment: null

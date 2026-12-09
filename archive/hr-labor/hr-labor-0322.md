@@ -14,7 +14,7 @@ sources:
   quote: 법에 '강제성'이라는 요건은 없습니다.
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-09'
 review_by: null
 supersedes: null
 superseded_by: null

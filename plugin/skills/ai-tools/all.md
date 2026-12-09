@@ -1,5 +1,5 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-08. SKILL.md에는 이 중 일부만 있다.
+빌드 2026-12-09. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
 - ⚠️ 다시 확인 필요 · AI 코딩 도구에는 기능을 하나씩 맡기고 잘된 상태마다 git 커밋해 두어야, 결과가 잘못되거나 되감기가 일부만 복구될 때도 바로 앞 세이브 포인트로 돌아갈 수 있다. — 코드깎는노인 → `items/ai-tools-0259.md`
@@ -105,6 +105,20 @@
 - ⚠️ 다시 확인 필요 · 영상 AI 생성 비용(포인트)은 모델마다 20~160으로 크게 다르고 할인·가격 변동이 잦으므로, 만들기 전에 생성하기 버튼에 표시된 비용을 반드시 확인한다. — 코드깎는노인 → `items/ai-tools-0139.md`
 
 ## 🏛 공식 발표 · 📚 연구·저서
+- 🏛 공식 발표 · 윈도우에서 클로드 코드 설치 명령이 실패하면 PowerShell인지 CMD인지부터 확인하고 그 창에 맞는 명령을 다시 넣어야 한다. '&&' 오류가 나면 PowerShell, 'irm'을 알 수 없다고 나오면 CMD에 있는 것이다. — Claude Code 공식 문서 → `items/ai-tools-1086.md`
+- 🏛 공식 발표 · 클로드 코드를 따로 업데이트할 여유가 없다면 Homebrew·WinGet보다 공식 기본 설치(Native Install)를 골라야 한다. 기본 설치는 백그라운드에서 자동으로 최신 버전을 유지한다. — Claude Code 공식 문서 → `items/ai-tools-1087.md`
+- 🏛 공식 발표 · 텔레그램·디스코드·아이메시지로 들어오는 알림이나 요청을 클로드 코드 세션이 바로 받아 처리하게 하려면 채널(Channels) 기능으로 연결하면 된다. — Claude Code 공식 문서 → `items/ai-tools-1088.md`
+- 🏛 공식 발표 · 서버 로그나 오류 기록을 매번 눈으로 훑지 말고 'tail -200 app.log | claude -p "이상한 점 있으면 알려 줘"'처럼 클로드 코드에 파이프로 넘겨 점검을 맡기면 된다. — Claude Code 공식 문서 → `items/ai-tools-1089.md`
+- 🏛 공식 발표 · 클로드 코드에서 어제 하던 대화를 이어 가려면 새로 처음부터 설명하지 말고 '/resume'으로 이전 대화를 불러오면 된다. 계정을 바꾸거나 다시 로그인할 때는 세션 안에서 '/login'을 입력하면 된다. — Claude Code 공식 문서 → `items/ai-tools-1090.md`
+- 🏛 공식 발표 · 클로드 코드를 처음 배울 때는 유료 강의부터 찾지 말고 Anthropic의 무료 Claude Academy 과정(Claude Code 101 등)으로 시작하면 된다. — Claude Code 공식 문서 → `items/ai-tools-1091.md`
+- 🏛 공식 발표 · 클로드 코드 클라우드 예약 작업은 정해진 시간뿐 아니라 API 호출이나 깃허브 이벤트가 생길 때도 실행되게 할 수 있으므로, '주문이 들어오면'·'PR이 합쳐지면' 같은 조건에 맞춰 돌릴 일은 이것으로 걸어 두면 된다. — Claude Code 공식 문서 → `items/ai-tools-1092.md`
+- 🏛 공식 발표 · '수정 자동 수락(accept edits)' 모드로 예약 실행하는 클로드 코드 자동화에 파일 이동(mv)이 들어 있다면, 2.1.340부터는 설정에 'Bash(mv *)' 같은 허용 규칙을 넣어 두어야 작업이 멈추지 않는다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1093.md`
+- 🏛 공식 발표 · 클로드 코드의 권한 확인 창에서 한글로 입력하거나 붙여 넣은 내용이 사라진 적이 있다면 2.1.339 이상으로 업데이트해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1094.md`
+- 🏛 공식 발표 · 클로드 코드로 반복 예약 작업을 돌리는데 재시작하거나 세션을 이어 간 뒤 실행이 한 번씩 빠졌다면 2.1.339 이상으로 업데이트해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1095.md`
+- 🏛 공식 발표 · 맥에서 클로드 코드의 컴퓨터 사용(computer use) 기능은 macOS 14 이상에서만 되며, macOS 15 이상이면 2.1.340부터 백그라운드로 돌아가 그동안 맥을 계속 쓸 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1096.md`
+- 🏛 공식 발표 · 윈도우에서 클로드 코드를 쓴다면 2.1.340부터 Bash 명령의 백슬래시가 Git Bash와 똑같이 처리되므로, 스킬이나 지시문에 백슬래시를 두 번 연달아 쓴(\\) 명령이 있는지 점검해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1097.md`
+- 🏛 공식 발표 · 클로드 코드에서 쉬었다가 다시 대화하거나 세션을 이어 갈 때 첫 메시지가 두 번 전송돼 사용량이 두 번 차감되는 문제가 있었으므로, 사용량 한도가 빠듯하다면 2.1.339 이상으로 업데이트해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1098.md`
+- 🏛 공식 발표 · 2.1.339부터 클로드 코드는 리모트 컨트롤을 기본으로 켜기 전에 터미널에서 먼저 묻고, 설정에 'disableRemoteControl: true'가 남아 있으면 꺼진 상태로 유지되므로 휴대폰으로 이어 붙이려면 이 줄을 지워야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1099.md`
 - 🏛 공식 발표 · 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, 'brew upgrade claude-code'나 'winget upgrade Anthropic.ClaudeCode'를 정기적으로 실행해야 새 기능과 보안 수정을 받을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1050.md`
 - 🏛 공식 발표 · 업무용 컴퓨터에 Homebrew로 클로드 코드를 설치할 때 안정성이 중요하면 'claude-code@latest' 대신 'claude-code'를 골라야 한다. 이 버전은 보통 일주일쯤 늦게 나오지만 큰 문제가 있는 릴리스는 건너뛴다. — Claude Code 공식 문서 → `items/ai-tools-1051.md`
 - 🏛 공식 발표 · 윈도우 PC에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야 클로드 코드가 Bash 도구를 쓸 수 있다. 설치하지 않으면 PowerShell을 대신 쓴다. — Claude Code 공식 문서 → `items/ai-tools-1052.md`

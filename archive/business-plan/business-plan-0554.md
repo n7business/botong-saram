@@ -4,7 +4,7 @@ domain: business-plan
 claim: 기술집약형 업종의 업력 7년 이내 기업이나 기술 기반 예비창업자는 2026-12-08 18:00까지 이메일(knubi@kongju.ac.kr)로
   국립공주대 창업보육센터 입주를 신청할 수 있지만, 기존 기업은 입주가 확정되면 3개월 안에 본점을 옮겨야 하고 예비창업자는 입주 후 3개월 안에
   사업자등록을 해야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-20'
 last_confirmed: '2026-11-20'
-review_by: null
+review_by: '2026-12-08'
 supersedes: null
 superseded_by: null
 experiment: null

@@ -13,7 +13,7 @@ sources:
   quote: 목적 설정 등 사전준비
   source: 개인정보보호위원회
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-07'
+last_confirmed: '2026-12-09'
 review_by: '2027-06-05'
 supersedes: null
 superseded_by: null

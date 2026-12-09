@@ -1,5 +1,12 @@
 # 보통사람 변경 이력
 
+## 2026-12-09
+- **candidate** 250건: ai-tools-1086 (Claude Code 공식 문서), ai-tools-1087 (Claude Code 공식 문서), ai-tools-1088 (Claude Code 공식 문서), ai-tools-1089 (Claude Code 공식 문서), ai-tools-1090 (Claude Code 공식 문서), ai-tools-1091 (Claude Code 공식 문서), ai-tools-1092 (Claude Code 공식 문서), ai-tools-1093 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1094 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1095 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1096 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1097 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1098 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1099 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1100 (요즘IT)
+- **reconfirmed** 30건: factory-ax-0449 (중소벤처기업부 사업공고), factory-ax-0450 (중소벤처기업부 사업공고), factory-ax-0469 (한국생산기술연구원 보도자료), factory-ax-0434 (한국생산기술연구원 보도자료), factory-ax-0435 (한국생산기술연구원 보도자료), factory-ax-0470 (한국생산기술연구원 보도자료), growth-0741 (EO 플래닛), growth-0756 (태오의 실행비즈니스 (@teo_daily_business)), growth-0757 (태오의 실행비즈니스 (@teo_daily_business)), hr-labor-0334 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0335 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0273 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0290 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0274 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0318 (4대사회보험 정보연계센터 기관별 공지사항)
+- **merged** 66건: marketing-0157 (+1), marketing-0537 (+1), marketing-1009 (+1), marketing-1111 (+1), marketing-1267 (+1), marketing-1348 (+1), marketing-1283 (+1), marketing-1284 (+1), marketing-1282 (+1), marketing-1360 (+1), factory-ax-0497 (+1), factory-ax-0498 (+1), licensing-0777 (+1), licensing-0410 (+1), licensing-0425 (+1)
+- **verified** 94건: ai-tools-1086 (공식 출처), ai-tools-1087 (공식 출처), ai-tools-1088 (공식 출처), ai-tools-1089 (공식 출처), ai-tools-1090 (공식 출처), ai-tools-1091 (공식 출처), ai-tools-1092 (공식 출처), ai-tools-1093 (공식 출처), ai-tools-1094 (공식 출처), ai-tools-1095 (공식 출처), ai-tools-1096 (공식 출처), ai-tools-1097 (공식 출처), ai-tools-1098 (공식 출처), ai-tools-1099 (공식 출처), ai-tools-1104 (실무자 실측(단일 출처))
+- **expired** 4건: business-plan-0554 (마감 2026-12-08 지남), business-plan-0826 (마감 2026-12-08 지남), business-plan-0832 (마감 2026-12-08 지남), metrics-0120 (마감 2026-12-08 지남)
+
 ## 2026-12-08
 - **candidate** 275건: ai-tools-1050 (Claude Code 공식 문서), ai-tools-1051 (Claude Code 공식 문서), ai-tools-1052 (Claude Code 공식 문서), ai-tools-1053 (Claude Code 공식 문서), ai-tools-1054 (Claude Code 공식 문서), ai-tools-1055 (Claude Code 공식 문서), ai-tools-1056 (Claude Code 공식 문서), ai-tools-1057 (Claude Code 공식 문서), ai-tools-1058 (레인 | AI 바이브코딩 (@Vibe_RaiN)), ai-tools-1059 (레인 | AI 바이브코딩 (@Vibe_RaiN)), ai-tools-1060 (레인 | AI 바이브코딩 (@Vibe_RaiN)), ai-tools-1061 (윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)), ai-tools-1062 (윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)), ai-tools-1063 (윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)), ai-tools-1064 (조코딩 JoCoding)
 - **reconfirmed** 41건: ai-tools-1004 (조코딩 JoCoding), business-plan-0881 (K-Startup 사업공고(모집중)), business-plan-0934 (스프링워터 파트너스 예창패 가이드), business-plan-0917 (퀀텀비 | 중소기업 사업성장 전략가 (@qtum.be)), business-plan-0918 (퀀텀비 | 중소기업 사업성장 전략가 (@qtum.be)), factory-ax-0438 (KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례), factory-ax-0439 (KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례), factory-ax-0440 (KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례), factory-ax-0449 (중소벤처기업부 사업공고), factory-ax-0450 (중소벤처기업부 사업공고), factory-ax-0469 (한국생산기술연구원 보도자료), factory-ax-0434 (한국생산기술연구원 보도자료), factory-ax-0435 (한국생산기술연구원 보도자료), factory-ax-0470 (한국생산기술연구원 보도자료), growth-0756 (태오의 실행비즈니스 (@teo_daily_business))
@@ -73,6 +80,3 @@
 
 ## 2026-11-27
 - **expired** 8건: business-plan-0235 (마감 2026-11-26 지남), business-plan-0251 (마감 2026-11-26 지남), business-plan-0300 (마감 2026-11-26 지남), business-plan-0370 (마감 2026-11-26 지남), business-plan-0500 (마감 2026-11-26 지남), business-plan-0587 (마감 2026-11-26 지남), business-plan-0610 (마감 2026-11-26 지남), business-plan-0656 (마감 2026-11-26 지남)
-
-## 2026-11-26
-- **expired** 4건: business-plan-0253 (마감 2026-11-25 지남), business-plan-0296 (마감 2026-11-25 지남), business-plan-0397 (마감 2026-11-25 지남), business-plan-0487 (마감 2026-11-25 지남)

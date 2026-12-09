@@ -3,7 +3,7 @@ id: metrics-0120
 domain: metrics
 claim: 정책자금 대출 실행을 조건으로 수수료·컨설팅 비용 명목의 일정 금액이나 대출금의 일정 비율을 요구받으면 대부업법 위반 등으로 처벌될 수
   있는 행위이므로, 계약·지급하기 전에 불법 브로커 신고센터나 집중신고기간(2026년 11월 11일~12월 8일) 창구에 신고를 검토한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

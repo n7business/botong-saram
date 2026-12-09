@@ -13,3 +13,7 @@
   > 조회수가 급 폭락하면 '계정상태' 확인하세요.
 - 빌리쌤 (@billy___ssam) · 2026-12-07 · https://www.threads.com/@billy___ssam/post/Dgm2Afdj950
   > 조회수가 급 폭락하면 ’계정상태’ 확인하세요.
+- 빌리쌤 (@billy___ssam) · 2026-11-24 · https://www.threads.com/@billy___ssam/post/DgFRHydGvKM
+  > 조회수가 급 폭락하면 ’계정상태’ 확인하세요.
+- 빌리쌤 (@billy___ssam) · 2026-11-21 · https://www.threads.com/@billy___ssam/post/Df1xMQfEo1c
+  > 조회수가 급 폭락하면 '계정상태' 확인하세요.
