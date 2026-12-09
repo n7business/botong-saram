@@ -4,7 +4,7 @@ domain: business-plan
 claim: 해외 진출이나 글로벌 B2B 영업에 관심 있는 중소기업·소상공인·(예비)창업가는 2026-12-09 18:00까지 온라인으로 신청하면
   12월 10일 14~16시 광진경제허브센터에서 열리는 링크드인·AI 활용 B2B 영업 교육을 무료로 들을 수 있으며, 15명 안팎을 선착순으로
   받습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.6
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-05'
 last_confirmed: '2026-12-05'
-review_by: null
+review_by: '2026-12-09'
 supersedes: null
 superseded_by: null
 experiment: null

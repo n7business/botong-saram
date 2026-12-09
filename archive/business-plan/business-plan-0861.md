@@ -3,7 +3,7 @@ id: business-plan-0861
 domain: business-plan
 claim: 전남 나주에서 원예농산물을 2ha 이상 재배하는 농가·농업법인·생산자단체는 2026-12-09까지 사업장 소재지 읍·면·동 행정복지센터에
   방문 신청하면 66㎡(20평) 이상 철골조 저온저장고 설치비를 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

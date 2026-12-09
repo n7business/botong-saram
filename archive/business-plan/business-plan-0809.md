@@ -3,7 +3,7 @@ id: business-plan-0809
 domain: business-plan
 claim: 설립 7년 이내 문화콘텐츠 기업은 2026-12-09 10:00까지 이메일로 대구콘텐츠기업지원센터 4차 입주를 신청할 수 있지만, 입주계약일부터
   30일 안에 본사를 센터로 옮길 수 있어야 하고, 공장등록이 필요한 제조업은 신청할 수 없습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-01'
 last_confirmed: '2026-12-01'
-review_by: null
+review_by: '2026-12-09'
 supersedes: null
 superseded_by: null
 experiment: null

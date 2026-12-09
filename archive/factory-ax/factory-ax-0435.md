@@ -12,8 +12,18 @@ sources:
   seen: '2026-12-05'
   quote: 세계 핵심원자재 교역의 약 16%가 한 가지 이상의 수출제한 조치를 적용받았다.
   source: 한국생산기술연구원 보도자료
+- url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172517/view?mno=&pageIndex=1
+  author: 산업통상부 수출입과
+  seen: '2026-12-10'
+  quote: 한 곳에 기대기보다는 여러 나라와 고르게 교역할 때, 더 안정적
+  source: 산업통상부 보도자료
+- url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172515/view?mno=&pageIndex=1
+  author: 산업통상부 신통상전략과
+  seen: '2026-12-10'
+  quote: 일부 광물의 공급망 다변화·재자원화 공동 목표를 설정
+  source: 산업통상부 보도자료
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-10'
 review_by: '2027-03-05'
 supersedes: null
 superseded_by: null

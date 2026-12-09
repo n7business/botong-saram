@@ -3,7 +3,7 @@ id: ai-tools-0389
 domain: ai-tools
 claim: 클로드 코드가 사소한 결정마다 묻는 게 번거로우면 출력 스타일을 Proactive로 바꾸면 되지만, 권한 확인 창은 그대로 뜨므로 승인
   기준까지 느슨해지는 것은 아니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

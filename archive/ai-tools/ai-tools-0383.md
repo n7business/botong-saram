@@ -3,7 +3,7 @@ id: ai-tools-0383
 domain: ai-tools
 claim: AI로 코드를 많이 만드는 소규모 팀이라도 Anthropic이 자체 버전 관리 시스템으로 옮겼다는 이유로 git을 버리지 말아야 하는데,
   그런 시스템은 초대형 모노레포에서나 의미가 있기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

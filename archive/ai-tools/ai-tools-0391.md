@@ -3,7 +3,7 @@ id: ai-tools-0391
 domain: ai-tools
 claim: AI로 직원 개인의 작업 속도만 높이면 이익이 늘지 않을 수 있으므로, 이익을 바라면 개별 작업 단위가 아니라 업무 흐름 전체를 다시
   설계해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

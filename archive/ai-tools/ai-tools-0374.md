@@ -2,7 +2,7 @@
 id: ai-tools-0374
 domain: ai-tools
 claim: 클로드 코드는 사용자 폴더에서 바로 켜지 말고 작업 폴더를 만들어 들어간 뒤 켜야, 내 파일 전체가 작업 공간이 되는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:

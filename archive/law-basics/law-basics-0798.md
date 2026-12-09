@@ -13,7 +13,7 @@ sources:
   quote: 열람결정 통지(허용/제한/연기) → 열람
   source: 개인정보보호위원회
 first_seen: '2026-12-09'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-10'
 review_by: null
 supersedes: null
 superseded_by: null

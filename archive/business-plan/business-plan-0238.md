@@ -3,7 +3,7 @@ id: business-plan-0238
 domain: business-plan
 claim: 전기·전자, 기계·소재, 바이오·의료 분야 특허기술이 필요한 중소·중견기업은 2026-12-09까지 국가기술은행(NTB)에서 기술나눔을
   신청하면 공공연구기관·대학의 특허기술 106건 가운데 원하는 기술을 무상으로 이전받을 기회를 얻을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.93
 sources:

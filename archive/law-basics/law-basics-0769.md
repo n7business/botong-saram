@@ -18,7 +18,7 @@ sources:
   quote: 정정·삭제, 처리정지 청구 제한사항 통지(거절, 타 법령 관련 사항등)
   source: 개인정보보호위원회
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-10'
 review_by: '2027-06-06'
 supersedes: null
 superseded_by: null

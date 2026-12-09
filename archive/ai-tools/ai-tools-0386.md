@@ -3,7 +3,7 @@ id: ai-tools-0386
 domain: ai-tools
 claim: 클로드 코드 사용료가 어디로 청구되는지 헷갈리면 /status를 실행해 로그인 방식이 구독 계정인지 API 키인지 먼저 확인해야, 엉뚱한
   곳에 요금이 쌓이는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

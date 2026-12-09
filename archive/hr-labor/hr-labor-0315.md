@@ -18,8 +18,13 @@ sources:
   seen: '2026-11-29'
   quote: 요거 시행일은 당장 다음 달입니다.
   source: 노무닥터 김기민 노무사 (@nomudoctor)
+- url: https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20378
+  author: 고용노동부
+  seen: '2026-12-10'
+  quote: 사용자가 근로자의 요청 없이 일방적으로 휴게시간을 부여하지 않는 것은 허용되지 않는다.
+  source: 고용노동부 보도자료
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-05'
+last_confirmed: '2026-12-10'
 review_by: '2027-06-03'
 supersedes: null
 superseded_by: null

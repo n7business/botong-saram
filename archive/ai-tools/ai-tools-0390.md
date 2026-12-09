@@ -3,7 +3,7 @@ id: ai-tools-0390
 domain: ai-tools
 claim: 클로드 코드를 쓰면서 코딩을 직접 익히고 싶다면 출력 스타일을 Learning으로 두어야, AI가 일상적인 구현은 하고 설계 판단이 필요한
   몇 줄은 내가 직접 작성하게 맡겨 준다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

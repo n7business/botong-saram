@@ -14,7 +14,7 @@ sources:
   quote: '"동의 없이 가져간 자료니까 무효"는 생각보다 강한 방어가 아닐 수 있습니다.'
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-10'
 review_by: null
 supersedes: null
 superseded_by: null

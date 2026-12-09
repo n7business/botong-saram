@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-07'
   quote: '사업장가입자(사용자부담금): 2026년(95,000원), 2027년(100,000원)'
   source: 4대사회보험 정보연계센터 기관별 공지사항
+- url: https://www.threads.com/@angela_cpla/post/Dgu-mfFE6TU
+  author: 노무사 박혜리 (@angela_cpla)
+  seen: '2026-12-10'
+  quote: 월급 300만원인 근로자라면 국민연금 +7,500원, 장기요양 +819원
+  source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-10'
 review_by: '2027-06-05'
 supersedes: null
 superseded_by: null

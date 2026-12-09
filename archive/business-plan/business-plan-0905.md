@@ -3,7 +3,7 @@ id: business-plan-0905
 domain: business-plan
 claim: 디자인 창업에 관심 있는 예비·초기 창업가는 2026-12-09 18:00까지 온라인으로 신청하면 12월 10일 16시 서울디자인창업센터에서
   열리는 2027 웰니스 트렌드 세미나를 1인 5,000원에 들을 수 있지만, 무료 교육은 아닙니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.7
 sources:

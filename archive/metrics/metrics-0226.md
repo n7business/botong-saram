@@ -13,7 +13,7 @@ sources:
   quote: 12월 7일(월)부터 30일(수)까지 참여기업 모집
   source: 중소벤처기업부 보도자료
 first_seen: '2026-12-09'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-10'
 review_by: '2027-06-07'
 supersedes: null
 superseded_by: null
