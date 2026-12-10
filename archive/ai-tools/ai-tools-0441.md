@@ -3,7 +3,7 @@ id: ai-tools-0441
 domain: ai-tools
 claim: 한 컴퓨터에서 클로드 코드 세션을 여러 개 동시에 돌린다면 프로그램 이름으로 한꺼번에 종료하는 명령과 git add -A처럼 변경 파일을
   통째로 커밋하는 명령을 훅으로 막아야, 다른 세션의 서버가 꺼지거나 남이 고치던 파일이 내 커밋에 섞이는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

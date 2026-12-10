@@ -13,7 +13,7 @@ sources:
   quote: we found more than 100 weakened assertions.
   source: Anthropic Engineering 블로그
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: null
 supersedes: null
 superseded_by: null

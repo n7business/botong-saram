@@ -3,7 +3,7 @@ id: ai-tools-0420
 domain: ai-tools
 claim: 클로드 코드 2.1.321 이전 버전에는 권한 확인 없이 명령이 실행되거나 MCP 로그인 토큰이 다른 서버로 새는 버그가 있었으므로,
   권한 창과 deny 규칙에 기대어 쓴다면 최신 버전으로 업데이트해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

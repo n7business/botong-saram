@@ -9,3 +9,5 @@
 ## 출처
 - YouTube 고객센터 (Google) · 2026-11-29 · https://support.google.com/youtube/answer/17427032?hl=ko
   > 스트림이 일부 공개인 경우 링크가 있는 모든 사용자가 리액션을 남길 수 있으며
+- YouTube 고객센터 (Google) · 2026-11-22 · https://support.google.com/youtube/answer/17427032
+  > 스트림이 일부 공개인 경우 링크가 있는 모든 사용자가 리액션을 남길 수 있으며

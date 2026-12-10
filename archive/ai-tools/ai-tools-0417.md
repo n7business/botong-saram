@@ -3,7 +3,7 @@ id: ai-tools-0417
 domain: ai-tools
 claim: AI가 남기는 업무 메모에는 규칙만 적지 말고 그 규칙이 맞는지 어떻게 알았는지, 확인된 것인지 아직 추측인지, 빠지기 쉬운 함정까지
   함께 적게 해야 다음 작업에서 틀린 추측을 사실로 믿지 않는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

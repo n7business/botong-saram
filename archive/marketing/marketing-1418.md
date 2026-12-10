@@ -13,7 +13,7 @@ sources:
   quote: 프로필 상단 영상 영역에서는 최근 1주일 이내 등록된 영상을 최신순으로 최대 10개까지 제공합니다.
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: '2027-02-08'
 supersedes: null
 superseded_by: null

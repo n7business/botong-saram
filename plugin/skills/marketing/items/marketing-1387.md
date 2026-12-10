@@ -9,3 +9,5 @@
 ## 출처
 - NAVER Corp. (네이버 서치어드바이저) · 2026-12-09 · https://searchadvisor.naver.com/guide/seo-basic-create
   > 여러 hostname 쓴다고 검색에 노출이 될 가능성이 높아지지 않습니다. 똑같은 내용은 중복 판정을 받습니다.
+- 네이버 서치어드바이저 (NAVER Corp.) · 2026-12-06 · https://searchadvisor.naver.com/guide/seo-basic-intro
+  > 이 경우 검색 노출에 불이익을 받을 수 있으니 유의하세요. 모든 페이지의 제목을 동일하게 표현하지 마세요.

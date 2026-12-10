@@ -18,7 +18,7 @@ sources:
   quote: 월급 300만원인 근로자라면 국민연금 +7,500원, 장기요양 +819원
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-07'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: '2027-06-05'
 supersedes: null
 superseded_by: null

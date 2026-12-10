@@ -3,7 +3,7 @@ id: ai-tools-0364
 domain: ai-tools
 claim: 매 세션 자동으로 불러오는 CLAUDE.md와 메모는 파일당 200줄 이하의 짧은 색인으로 유지하고 세부 규칙은 하위 파일로 내려 링크만
   남겨야, 토큰 낭비와 지시 불이행을 줄일 수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:

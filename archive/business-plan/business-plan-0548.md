@@ -3,7 +3,7 @@ id: business-plan-0548
 domain: business-plan
 claim: 거래처에 기술자료를 넘겨야 하는 중소기업은 2026-11-17~12-10에 이메일(jwjwjw@kead.or.kr)로 한국장애인고용공단
   중소기업 기술자료 임치계약 지원사업을 신청하면, 최대 5년짜리 양자간 임치계약 수수료를 전액 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

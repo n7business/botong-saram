@@ -13,7 +13,7 @@ sources:
   quote: 둘이 절반씩 소유한 집이라면 형의 동의 없이도 내 지분은 팔 수 있어.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: null
 supersedes: null
 superseded_by: null

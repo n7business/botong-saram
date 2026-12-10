@@ -4,7 +4,7 @@ domain: business-plan
 claim: 서울대 재학생이나 졸업·수료 3년 이내 대학(원)생으로 꾸린 예비창업팀이나 창업 3년 이내 기업은 2026-12-10 14:00까지 온라인으로
   2027년 상반기 IBK창공 서울대캠프에 신청하면, 5개월 동안 사무공간·멘토링·컨설팅·IBK 투자 검토를 무료로 받을 수 있다. 다만 2개사
   안팎만 뽑고 선발되면 캠프 사무공간에 반드시 입주해야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-17'
 last_confirmed: '2026-11-17'
-review_by: null
+review_by: '2026-12-10'
 supersedes: null
 superseded_by: null
 experiment: null

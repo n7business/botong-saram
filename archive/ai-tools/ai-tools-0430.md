@@ -3,7 +3,7 @@ id: ai-tools-0430
 domain: ai-tools
 claim: AI로 만든 웹 서비스를 공개하기 전에는 배포 파일에 API 키·토큰·서버 주소가 그대로 남아 있지 않은지 점검해야 하는데, 코드 압축은
   숨기는 장치가 아니고 이제는 AI가 압축된 코드도 대신 읽어 주기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

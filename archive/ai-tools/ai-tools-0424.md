@@ -3,7 +3,7 @@ id: ai-tools-0424
 domain: ai-tools
 claim: claude -p로 자동 작업을 돌릴 때 백그라운드 명령은 10분이 지나면 중지되므로, 그보다 오래 걸리는 수집·빌드 작업은 백그라운드로
   맡기지 말고 따로 실행하거나 단계를 나눠야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:

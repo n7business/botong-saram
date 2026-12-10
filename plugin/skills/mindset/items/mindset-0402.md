@@ -9,3 +9,5 @@
 ## 출처
 - 황민지 (@nana___2.2), 답례품 쇼핑몰 8년차 사장 · 2026-12-10 · https://www.instagram.com/p/Dge8RUoTdnl/
   > 제가 꼭 해야 하는 일과 굳이 제가 안 해도 되는 일을 계속 나누게 돼요.
+- 황민지 (@nana___2.2) · 2026-12-08 · https://www.instagram.com/nana___2.2/reel/Dge8RUoTdnl/
+  > 제가 꼭 해야 하는 일과 굳이 제가 안 해도 되는 일을 계속 나누게 돼요.

@@ -3,7 +3,7 @@ id: ai-tools-0423
 domain: ai-tools
 claim: claude remote-control에 --settings로 설정 파일을 지정해 쓰다가 그 파일을 고쳤다면 claude remote-control을
   다시 시작해야 하는데, 재시작 전까지는 새 세션이 시작되지 않기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

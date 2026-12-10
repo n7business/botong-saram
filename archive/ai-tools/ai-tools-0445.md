@@ -3,7 +3,7 @@ id: ai-tools-0445
 domain: ai-tools
 claim: 젠스파크는 무료 계정이면 Standard 모드라도 작업마다 크레딧이 빠지므로, 가격표만 보지 말고 내가 하려는 작업 하나에 몇 크레딧이
   드는지 무료로 한 번 돌려 확인한 뒤 결제를 정해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

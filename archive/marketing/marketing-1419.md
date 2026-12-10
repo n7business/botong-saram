@@ -13,7 +13,7 @@ sources:
   quote: 여러 출처에 동일한 영상이 업로드된 경우 가장 최근에 등록된 영상이 우선 노출됩니다.
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: '2027-02-08'
 supersedes: null
 superseded_by: null

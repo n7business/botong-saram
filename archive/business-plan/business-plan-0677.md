@@ -3,7 +3,7 @@ id: business-plan-0677
 domain: business-plan
 claim: 어업경영체 등록을 마친 군산시 양식어업인은 2026-12-10까지 군산시청 어업정책과에 방문 신청하면 일반영어자금 대출이자를 지원받을
   수 있지만, 정책자금 대출은 대상이 아니고 어업경영 운영비(운전자금·시설자금)로 빌린 대출만 해당한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 경남 남해군에 실제로 살면서 수산업 경영 기반을 둔 만 18세 이상 40세 미만 청년(1987-01-01~2009-12-31 출생, 예정자
   포함)은 어업·양식업뿐 아니라 수산물 가공·유통업이나 해양레저관광업을 하더라도 2026-11-19~12-10에 남해군청 수산자원과에 방문 신청하면
   2027년 청년어촌정착 지원금을 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

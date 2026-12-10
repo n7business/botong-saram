@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-08'
   quote: 장기간 운용하는 장비는 도입 단계에서 하드웨어 교체 없이 암호체계를 변경할 수 있는지 확인해야
   source: 산업일보
+- url: https://www.kidd.co.kr/news/248446
+  author: 산업일보 임지원 기자
+  seen: '2026-12-11'
+  quote: 신규 장비와 서비스 구매 기준에 공급업체의 PQC 전환 준비 수준과 신뢰 기반 업데이트 가능 여부를 반영해야 한다
+  source: 산업일보
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-11'
 review_by: null
 supersedes: null
 superseded_by: null

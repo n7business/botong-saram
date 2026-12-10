@@ -3,7 +3,7 @@ id: ai-tools-0418
 domain: ai-tools
 claim: 클로드 코드 2.1.321부터 Pro·Max 요금제에서 저장해 둔 Fable 5.1 선택이 자동으로 최신 Fable(5.2)로 바뀌므로,
   업데이트 뒤 결과물 품질이나 비용이 달라졌다면 /model claude-fable-5-1로 이전 모델로 되돌려 비교해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

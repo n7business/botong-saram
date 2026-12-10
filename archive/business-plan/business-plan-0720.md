@@ -3,7 +3,7 @@ id: business-plan-0720
 domain: business-plan
 claim: 거제시에 수산업 경영기반을 두고 실제로 거주하는 1987-01-01~2009-12-31 출생 청년 가운데 수산업 경영 3년 이하이고 병역을
   마쳤거나 면제받은 사람은, 2026-12-10까지 거제시청 어촌발전과에 방문 신청하면 2027년 청년어촌정착지원금을 받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

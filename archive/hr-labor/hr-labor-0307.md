@@ -13,7 +13,7 @@ sources:
   quote: 근로자의 채무를 상계하는 것은 허용되지 않을 것으로 판단됩니다.
   source: 고용노동부 행정해석(질의회시)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-11'
 review_by: '2027-06-03'
 supersedes: null
 superseded_by: null

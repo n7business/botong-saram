@@ -3,7 +3,7 @@ id: ai-tools-0431
 domain: ai-tools
 claim: AI가 코드를 읽고 정리한 동작 규칙은 위치를 정확히 짚었더라도 해석이 뒤집힐 수 있으므로, 원본과 대조하거나 다른 AI에게 다시 대조시켜야
   틀린 규칙을 그대로 쓰는 일을 막을 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

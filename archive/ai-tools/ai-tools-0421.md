@@ -3,7 +3,7 @@ id: ai-tools-0421
 domain: ai-tools
 claim: NAS 공유 폴더나 WSL 폴더 같은 네트워크 경로의 파일을 클로드 코드로 고쳤다면, 2.1.321 이전 버전은 파일 전체를 바꾸거나
   노트북 첫 셀을 지울 수 있었으므로 업데이트하고 그동안 고친 파일을 백업과 대조해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

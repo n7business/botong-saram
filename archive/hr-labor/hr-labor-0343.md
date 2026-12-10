@@ -14,7 +14,7 @@ sources:
   quote: 본인 연간 임금총액의 1천분의 125를 초과하여 부담하는 경우 퇴직금 중간정산이 가능합니다.
   source: 고용노동부 행정해석(질의회시)
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-11'
 review_by: '2027-06-06'
 supersedes: null
 superseded_by: null

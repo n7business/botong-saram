@@ -3,7 +3,7 @@ id: business-plan-0931
 domain: business-plan
 claim: 「모두의 창업 프로젝트」에서 떨어진 재도전자는 1·2차 상관없이 2026-12-10 18:00까지 온라인으로 신청하면, 동국대 BMC창업보육센터의
   IR 고도화 패키지(총 4개 팀)로 IR 컨설팅·피치덱 제작·모의 데모데이를 지원받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-07'
 last_confirmed: '2026-12-07'
-review_by: null
+review_by: '2026-12-10'
 supersedes: null
 superseded_by: null
 experiment: null

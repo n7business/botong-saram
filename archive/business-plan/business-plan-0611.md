@@ -4,7 +4,7 @@ domain: business-plan
 claim: 자기 아이템이 시장에서 통할지 확신이 없는 창업자나 아직 시작하지 못한 예비창업자는 2026-12-10 12:00까지 구글폼으로 신청하면,
   별도 평가 없이 같은 날 13:00부터 DDM 청년창업센터 유니콘(서울 동대문구)에서 열리는 「2026 DDM Startup Home Coming」에
   참석해 창업가들의 성장 사례와 2027년 창업 준비 팁을 들을 수 있다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-22'
 last_confirmed: '2026-11-22'
-review_by: null
+review_by: '2026-12-10'
 supersedes: null
 superseded_by: null
 experiment: null

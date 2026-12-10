@@ -18,7 +18,7 @@ sources:
   quote: 아닌 건 법을 이유로 거절하셔야 됩니다.
   source: 사업주를 위한 인사노무 직원관리 (@사업주직원관리방법)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: '2027-06-06'
 supersedes: null
 superseded_by: null

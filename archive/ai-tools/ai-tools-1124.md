@@ -13,7 +13,7 @@ sources:
   quote: Verification, not generation, had become the bottleneck.
   source: Anthropic Engineering 블로그
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: '2027-01-05'
 supersedes: null
 superseded_by: null

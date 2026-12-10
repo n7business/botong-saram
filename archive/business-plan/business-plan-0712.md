@@ -4,7 +4,7 @@ domain: business-plan
 claim: 투자나 대기업 협업에 관심 있는 기업은 서류 없이 2026-12-10 00:00까지 온라인으로 선착순 신청하면, 12월 11일 호서대
   아산캠퍼스에서 열리는 「2026 충청 스타트업 벤처포럼」 3회차에서 LG전자·카카오모빌리티·현대건설 등 대·중견기업, 투자사와 1:1 밋업을 할
   수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.7
 sources:

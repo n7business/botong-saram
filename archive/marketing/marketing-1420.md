@@ -13,7 +13,7 @@ sources:
   quote: 해당 영상의 노출 제외를 원하시는 경우, 고객센터를 통해 문의해 주세요.
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-11'
 review_by: '2027-02-08'
 supersedes: null
 superseded_by: null

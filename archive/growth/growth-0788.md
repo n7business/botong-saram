@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-08'
   quote: 오픈 전에는 실제 운영 환경에서 제 카드로 결제하고 환불까지 진행했죠.
   source: 토스페이먼츠피드
+- url: https://disquiet.io/products/32fd3a12-061a-47c3-b893-ca0cd0e49745
+  author: 라드랩
+  seen: '2026-12-11'
+  quote: 실 키로 바꾼 직후 소액을 결제하고 바로 취소해 보면
+  source: 디스콰이엇
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-11'
 review_by: null
 supersedes: null
 superseded_by: null

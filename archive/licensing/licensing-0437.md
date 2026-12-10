@@ -3,7 +3,7 @@ id: licensing-0437
 domain: licensing
 claim: 국민신문고에 낸 민원은 처리기관을 잘못 골랐더라도 알맞은 기관으로 이송되어 처리되므로, 어느 부처·지자체 소관인지 모르는 인허가 문제가
   있는 사업자는 담당기관을 찾느라 시간을 보내지 말고 일단 국민신문고에 제출하면 된다.
-status: stale
+status: verified
 evidence: policy
 confidence: 0.8
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 국민신문고
 first_seen: '2026-11-21'
 last_confirmed: '2026-11-21'
-review_by: '2027-05-20'
+review_by: '2027-06-08'
 supersedes: null
 superseded_by: null
 experiment: null

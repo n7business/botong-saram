@@ -3,7 +3,7 @@ id: ai-tools-0422
 domain: ai-tools
 claim: 클로드 코드 자동 모드나 권한 우회 모드에서는 클로드가 만든 mod가 묻지 않고 켜지고 mod의 도구 호출도 권한 창을 띄우지 않으므로,
   꼭 막아야 할 작업은 ask 규칙이 아니라 deny 규칙으로 걸어 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
