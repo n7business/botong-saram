@@ -11,11 +11,6 @@ sources:
   seen: '2026-11-03'
   quote: 대부분의 메머드급 사업이 1분기에 공고됩니다.
   source: 넥스트유니콘 인사이트(메이크덱)
-- url: https://www.swp.io.kr/guide/yebi-changup-package.html
-  author: 스프링워터 파트너스
-  seen: '2026-11-03'
-  quote: 매년 연초에 공고가 나오고 상반기에 접수·평가가 진행되는 흐름이 일반적
-  source: 스프링워터 파트너스 예창패 가이드
 first_seen: '2026-11-03'
 last_confirmed: '2026-11-03'
 review_by: null

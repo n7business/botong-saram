@@ -7,11 +7,6 @@ status: candidate
 evidence: consensus
 confidence: 0.7
 sources:
-- url: https://www.swp.io.kr/guide/yebi-changup-package.html
-  author: 스프링워터 파트너스
-  seen: '2026-11-07'
-  quote: 출처 없는 시장 수치는 신뢰를 떨어뜨립니다.
-  source: 스프링워터 파트너스 예창패 가이드
 - url: https://www.youtube.com/watch?v=UpCqyUmW76k
   author: 창업주일. 창업주가 하는 일
   seen: '2026-11-07'

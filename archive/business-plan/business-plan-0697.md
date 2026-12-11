@@ -12,11 +12,6 @@ sources:
   seen: '2026-11-25'
   quote: 기존의 재원을 새로운 창업 지원 프로그램으로 재분배하고 있다.
   source: 창업주일. 창업주가 하는 일 (@창업주일)
-- url: https://www.swp.io.kr/guide/yebi-changup-package.html
-  author: 스프링워터 파트너스
-  seen: '2026-11-18'
-  quote: 2027년 예산안에서는 이 사업이 별도 편성되지 않고 모두의창업에 흡수 됩니다.
-  source: 스프링워터 파트너스 예창패 가이드
 first_seen: '2026-11-25'
 last_confirmed: '2026-11-25'
 review_by: null

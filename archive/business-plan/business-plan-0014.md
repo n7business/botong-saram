@@ -7,11 +7,6 @@ status: candidate
 evidence: consensus
 confidence: 0.6
 sources:
-- url: https://www.swp.io.kr/guide/yebi-changup-package.html
-  author: 스프링워터 파트너스
-  seen: '2026-11-03'
-  quote: 2026년부터는 시장 인터뷰·파일럿 테스트 데이터가 큰 가산점
-  source: 스프링워터 파트너스 예창패 가이드
 - url: https://www.youtube.com/watch?v=XzrSSuLSCqM
   author: 민썸 MinSsum
   seen: '2026-11-03'

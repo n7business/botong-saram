@@ -863,13 +863,6 @@ business-plan:
   weight: 0.6
   cadence: 주 1~2회
   why: 2026 예창패 자격·단계별 탈락 기준(60→70점) 변화 등 공고 해석 글을 꾸준히 발행. 2026-11-03 메인 접속·인사이트 메뉴 확인, 개별 글은 403으로 본문 미확인. 컨설팅 판매 연계라 0.6.
-- name: 스프링워터 파트너스 예창패 가이드
-  type: blog
-  url: https://www.swp.io.kr/guide/yebi-changup-package.html
-  author: 스프링워터 파트너스(액셀러레이터)
-  weight: 0.5
-  cadence: 수시 갱신(최종 2026-11-02)
-  why: 예창패 2027 지원금·자격·일정을 한 페이지로 유지보수. 2026-11-03 접속 확인. '서류 합격률 100%' 등 자사 홍보 수치라 0.5.
 - name: 하이아웃풋클럽 블로그
   type: blog
   url: https://blog.highoutputclub.com/
