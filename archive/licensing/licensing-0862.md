@@ -18,8 +18,13 @@ sources:
   seen: '2026-12-12'
   quote: 자료의 출처를 표기하지 않거나 법제처 이외의 기관으로 명기하여 제공하는 행위
   source: 법제처 생활법령정보
+- url: https://www.easylaw.go.kr/CSP/csp0/introPolicy/getCopyright.do
+  author: 법제처
+  seen: '2026-12-13'
+  quote: 자료의 출처를 표기하지 않거나 법제처 이외의 기관으로 명기하여 제공하는 행위
+  source: 법제처 생활법령정보
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: '2027-06-10'
 supersedes: null
 superseded_by: null

@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-12'
   quote: (외감법 적용 34,456개 기업)와는 조사대상에 차이가 있음
   source: 한국은행 기업경영분석
+- url: https://www.bok.or.kr/portal/bbs/P0000599/view.do?menuNo=200455&nttId=11065774
+  author: 한국은행 기업통계팀
+  seen: '2026-12-13'
+  quote: 우리나라 비금융 영리법인기업 전체를 대상으로 작성한 통계로
+  source: 한국은행 기업경영분석
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: '2027-06-10'
 supersedes: null
 superseded_by: null

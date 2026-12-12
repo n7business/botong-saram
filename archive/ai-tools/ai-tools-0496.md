@@ -3,7 +3,7 @@ id: ai-tools-0496
 domain: ai-tools
 claim: 힉스필드 Genjutsu 영상은 1개에 50~100크레딧 이상(프로모션 적용 시 약 6달러)이 드므로, 결제 전에 가입 시 무료로 주는
   Genjutsu 1회와 AI 인플루언서 5명으로 먼저 결과를 확인해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

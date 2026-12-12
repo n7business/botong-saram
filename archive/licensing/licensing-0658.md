@@ -3,7 +3,7 @@ id: licensing-0658
 domain: licensing
 claim: 행정권한을 위임·위탁받아 행사하는 협회·조합 같은 법인·단체나 개인도 민원처리법을 적용받으므로, 위탁받은 업종협회·조합의 인증·등록 업무
   처리에 불만이 있는 사업자는 민간단체라고 포기하지 말고 국민신문고 민원으로 처리를 요구할 수 있다.
-status: stale
+status: verified
 evidence: policy
 confidence: 0.75
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 국민신문고
 first_seen: '2026-12-05'
 last_confirmed: '2026-12-05'
-review_by: '2027-05-18'
+review_by: '2027-06-09'
 supersedes: null
 superseded_by: null
 experiment: null

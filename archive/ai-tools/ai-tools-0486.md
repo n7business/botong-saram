@@ -3,7 +3,7 @@ id: ai-tools-0486
 domain: ai-tools
 claim: 클로드 코드 설치 명령은 내려받는 동안 진행 상황을 보여 주지 않으므로 멈춘 줄 알고 끊지 말고, 끝나면 새 터미널 창을 열어 claude
   --version으로 버전 번호가 나오는지 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

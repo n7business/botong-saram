@@ -3,7 +3,7 @@ id: growth-0913
 domain: growth
 claim: '중소벤처기업부 통계 페이지의 지도 그래픽과 표 수치가 서로 다를 수 있으므로(2023년 대전 중소기업 수: 지도 20.1만 개, 표
   21.1만 개), 사업계획서에 지역별 수치를 옮길 때는 지도 말고 표나 엑셀 내려받기 값을 써야 합니다.'
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:
@@ -16,7 +16,7 @@ first_seen: '2026-12-12'
 last_confirmed: '2026-12-12'
 review_by: '2027-03-12'
 supersedes: null
-superseded_by: null
+superseded_by: growth-0926
 experiment: null
 law_ref: null
 contributor: null

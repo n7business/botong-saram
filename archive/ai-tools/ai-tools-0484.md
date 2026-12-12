@@ -3,7 +3,7 @@ id: ai-tools-0484
 domain: ai-tools
 claim: AI가 만든 문서 정리 위키는 한두 번 만들어 보고 쓸모를 판단하지 말고, 여러 번에 걸쳐 내용을 보태고 고치고 정리하게 해야 하는데,
   처음 위키는 신입 직원 수준이라 이것만으로는 답을 잘 찾지 못하기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

@@ -13,7 +13,7 @@ sources:
   quote: 통신 데이터의 손실이 있을 경우에 대하여도 당 제조플랫폼은 책임을 부담하지 아니합니다.
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-12-09'
-last_confirmed: '2026-12-09'
+last_confirmed: '2026-12-13'
 review_by: '2027-03-09'
 supersedes: null
 superseded_by: null

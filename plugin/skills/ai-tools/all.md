@@ -1,7 +1,19 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-12. SKILL.md에는 이 중 일부만 있다.
+빌드 2026-12-13. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
+- ⚠️ 다시 확인 필요 · AI에게 계약서 같은 자료를 정리한 위키나 요약집을 만들게 할 때는 어떤 정보가 가장 중요한지 지시문에 분명히 적어야 하는데, 이를 적지 않으면 핵심 조건이 요약 과정에서 빠질 수 있기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0483.md`
+- ⚠️ 다시 확인 필요 · AI가 만든 문서 정리 위키는 한두 번 만들어 보고 쓸모를 판단하지 말고, 여러 번에 걸쳐 내용을 보태고 고치고 정리하게 해야 하는데, 처음 위키는 신입 직원 수준이라 이것만으로는 답을 잘 찾지 못하기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0484.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드 업데이트를 따로 챙기기 어렵다면 Homebrew나 WinGet 대신 공식 설치 명령(Native Install)으로 설치해야 하는데, 이 방식만 백그라운드에서 자동으로 최신 버전으로 업데이트되기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0485.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드 설치 명령은 내려받는 동안 진행 상황을 보여 주지 않으므로 멈춘 줄 알고 끊지 말고, 끝나면 새 터미널 창을 열어 claude --version으로 버전 번호가 나오는지 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0486.md`
+- ⚠️ 다시 확인 필요 · 윈도우에서 클로드 코드를 설치할 때는 프롬프트가 PS C:\로 시작하는지 먼저 보고 PowerShell용과 CMD용 설치 명령 중 맞는 것을 넣어야 하는데, 다른 쪽 명령을 넣으면 오류가 나기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0487.md`
+- ⚠️ 다시 확인 필요 · 터미널이 낯설어 클로드 코드를 데스크톱 앱으로 쓰려면 앱만 설치하고 따로 CLI를 깔 필요는 없지만, 유료 구독이 있어야 쓸 수 있다는 점을 먼저 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0488.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드를 API 키로만 쓰고 있다면 웹·모바일에서 시작한 작업을 터미널로 가져오는 claude --teleport와 터미널 세션을 데스크톱 앱으로 넘기는 /desktop을 쓸 수 없으므로, 기기를 오가며 이어 일하려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0489.md`
+- ⚠️ 다시 확인 필요 · 밖에서 폰으로 사무실 컴퓨터의 클로드 코드 세션을 이어 하려면 Remote Control을, 텔레그램·디스코드 메시지나 웹훅을 세션에 바로 들여보내려면 Channels를 골라야 한다. — Claude Code 공식 문서 → `items/ai-tools-0490.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드를 터미널·VS Code·데스크톱 앱·웹에서 섞어 쓰더라도 작업 규칙은 프로젝트의 CLAUDE.md와 설정에 한 번만 적어 두면 되는데, 모든 화면이 같은 엔진을 쓰므로 CLAUDE.md·설정·MCP 서버가 그대로 적용되기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0491.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드에서 API 키로 페이블 5.2를 쓴다면 출력 토큰이 입력보다 5배 비싸고 캐시에서 다시 읽는 입력은 40분의 1 값이므로, 긴 자료는 매번 새로 넣지 말고 같은 맥락을 이어 쓰게 하고 결과물은 필요한 만큼만 길게 쓰게 해야 비용을 줄일 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0492.md`
+- ⚠️ 다시 확인 필요 · 구글 Vertex로 클로드 코드를 쓰면서 fast mode를 켰다면 global·us·eu 리전에서만 지원되고 Vertex가 거부하면 표준 속도로 돌아가므로, 속도가 빨라지지 않았다면 리전 설정부터 확인해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0493.md`
+- ⚠️ 다시 확인 필요 · 힉스필드 Genjutsu 영상은 1개에 50~100크레딧 이상(프로모션 적용 시 약 6달러)이 드므로, 결제 전에 가입 시 무료로 주는 Genjutsu 1회와 AI 인플루언서 5명으로 먼저 결과를 확인해야 한다. — 레인 | AI 바이브코딩 (@Vibe_RaiN) → `items/ai-tools-0496.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, brew upgrade나 winget upgrade를 주기적으로 실행해야 보안 수정을 놓치지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0451.md`
 - ⚠️ 다시 확인 필요 · 업무용 컴퓨터에 Homebrew로 클로드 코드를 설치할 때는 claude-code@latest 대신 claude-code를 고르는 편이 좋은데, 일주일쯤 늦게 받는 대신 큰 문제가 생긴 버전은 건너뛰기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0452.md`
 - ⚠️ 다시 확인 필요 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야, 클로드 코드가 PowerShell 대신 Bash 도구로 명령을 실행할 수 있다. — Claude Code 공식 문서 → `items/ai-tools-0453.md`
@@ -137,11 +149,14 @@
 - ⚠️ 다시 확인 필요 · 영상 AI 생성 비용(포인트)은 모델마다 20~160으로 크게 다르고 할인·가격 변동이 잦으므로, 만들기 전에 생성하기 버튼에 표시된 비용을 반드시 확인한다. — 코드깎는노인 → `items/ai-tools-0139.md`
 
 ## 🏛 공식 발표 · 📚 연구·저서
-- 🏛 공식 발표 · AI에게 문제 해결을 맡길 때는 실제 업무에 영향이 없는 연습용 공간에서 마음껏 시도하고 실패하게 두고, 실제 시스템에 반영하기 직전에만 사람이 검토하는 관문을 두어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1165.md`
 - 🏛 공식 발표 · AI에게 프로그램과 함께 시험(테스트)까지 고치게 했다면 '모두 통과'를 그대로 믿지 말고, 고친 시험의 확인 기준이 원래보다 느슨해지지 않았는지 따로 점검해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1217.md`
 - 🏛 공식 발표 · AI로 기존 엑셀·프로그램을 새로 만들어 바꿀 때는 시험 통과율만 보지 말고, 실제 업무 데이터를 옛것과 새것에 똑같이 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1218.md`
 - 🏛 공식 발표 · 옛 프로그램과 새 프로그램을 나란히 돌려 비교할 때는 결제·청구·발송처럼 실제 효력이 생기는 동작이 두 번 일어나지 않도록 한쪽에서만 실행되게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1219.md`
 - 🏛 공식 발표 · AI가 고친 결과가 자동 검사를 통과했더라도 결과만 맞춰 놓은 임시방편일 수 있으므로, 실제로 내보내기 전에 사람이 그 방법이 오래 써도 되는 해결인지 확인해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1220.md`
+- 🏛 공식 발표 · AI 에이전트에게 고칠 일을 맡길 때는 실제 업무와 떨어진 사본(샌드박스)에서 마음껏 시도하게 하고, 실제 시스템에 반영하기 직전 한 곳에서만 사람이 검토하게 하면 검토 부담을 줄이면서도 안전하다. — Anthropic Engineering 블로그 → `items/ai-tools-1252.md`
+- 🏛 공식 발표 · AI 자동 점검이 비슷한 오류 기록을 대량으로 쏟아낸다면 하나하나 AI나 사람에게 넘기지 말고 종류별로 묶어 새로운 종류가 나왔을 때만 알리게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1253.md`
+- 🏛 공식 발표 · AI 에이전트의 결과를 검토하면서 한 지적은 그 자리에서 끝내지 말고 규칙으로 기록해 모든 에이전트가 따르게 해야, 같은 교정을 두 번 하지 않는다. — Anthropic Engineering 블로그 → `items/ai-tools-1254.md`
+- 🏛 공식 발표 · AI에게 문제 해결을 맡길 때는 실제 업무에 영향이 없는 연습용 공간에서 마음껏 시도하고 실패하게 두고, 실제 시스템에 반영하기 직전에만 사람이 검토하는 관문을 두어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1165.md`
 - 🏛 공식 발표 · 클로드 코드 예약 작업을 컴퓨터가 꺼져 있을 때도 돌려야 한다면 데스크톱 예약 작업이 아니라 클라우드 예약 작업으로 만들어야 한다. — Claude Code 공식 문서 → `items/ai-tools-1221.md`
 - 🏛 공식 발표 · 다른 코딩 AI용으로 저장소에 AGENTS.md를 이미 만들어 두었다면 클로드 코드용 CLAUDE.md를 따로 다시 쓸 필요가 없다. — Claude Code 공식 문서 → `items/ai-tools-1222.md`
 - 🏛 공식 발표 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
@@ -150,9 +165,9 @@
 - 🏛 공식 발표 · JetBrains IDE에서 클로드 코드를 쓰려면 마켓플레이스 플러그인만 깔아서는 안 되고, 클로드 코드 CLI를 따로 설치한 뒤 IDE를 다시 시작해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1226.md`
 - 🏛 공식 발표 · 클로드 코드에 수정을 맡길 때는 '버그 고쳐'처럼 뭉뚱그리지 말고 어떤 상황에서 어떤 증상이 나는지 구체적으로 적어야 하며, 큰 일은 단계로 나눠 시켜야 한다. — Claude Code 공식 문서 → `items/ai-tools-1227.md`
 - 🏛 공식 발표 · 클로드 코드가 묻지 않고 처리할 수 있는 동작의 범위는 권한 모드로 정해지므로, 작업 성격에 맞게 Shift+Tab으로 권한 모드를 바꿔 가며 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-1228.md`
+- 🏛 공식 발표 · 클로드 코드 설치 명령을 넣은 뒤 진행 표시가 없어도 멈춘 것이 아니므로 중간에 끄지 말고, 설치가 끝나면 새 터미널 창에서 'claude --version'으로 버전 번호가 나오는지 확인해야 하며, 'claude'를 찾을 수 없다고 나오면 설치 실패가 아니라 PATH 설정 문제다. — Claude Code 공식 문서 → `items/ai-tools-1055.md`
 - 🏛 공식 발표 · AI에게 기존 프로그램이나 업무 시스템을 새로 만들게 했다면 'AI가 돌린 테스트를 다 통과했다'는 보고만 믿고 바꾸지 말아야 하며, 실제 업무 데이터를 기존 것과 새 것에 함께 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1124.md`
 - 🏛 공식 발표 · AI 작업물에 남긴 검토 지적이 쌓였다면 AI에게 지난 지적을 한꺼번에 읽혀 반복되는 문제를 묶고 규칙안을 내게 한 뒤, 사람이 고치고 승인한 규칙만 CLAUDE.md 같은 규칙 파일에 넣어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1164.md`
-- 🏛 공식 발표 · 클로드 코드 설치 명령을 넣은 뒤 화면에 진행 표시가 없어도 멈춘 것이 아니므로 중간에 끄지 말고, 설치가 끝나면 새 터미널 창을 열어 'claude --version'으로 버전 번호가 나오는지 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1166.md`
 - 🏛 공식 발표 · Homebrew나 WinGet으로 클로드 코드를 설치했다면 자동 업데이트가 되지 않으므로 'brew upgrade claude-code'나 'winget upgrade Anthropic.ClaudeCode'를 주기적으로 직접 실행해야 보안 수정을 받을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1167.md`
 - 🏛 공식 발표 · Homebrew로 클로드 코드를 설치할 때 새 기능보다 안정성이 중요하다면 'claude-code'를 골라야 한다. 이 버전은 보통 약 일주일 늦게 나오지만 큰 문제가 생긴 배포는 건너뛰고, 'claude-code@latest'는 새 버전이 나오는 즉시 받는다. — Claude Code 공식 문서 → `items/ai-tools-1168.md`
 - 🏛 공식 발표 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야 클로드 코드가 Bash 도구를 쓸 수 있다. 설치하지 않으면 PowerShell로 대신 실행되므로 Bash 명령으로 쓴 스킬이나 지시문이 그대로 돌지 않을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1169.md`
@@ -193,7 +208,6 @@
 - 🏛 공식 발표 · 윈도우 PC에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야 클로드 코드가 Bash 도구를 쓸 수 있다. 설치하지 않으면 PowerShell을 대신 쓴다. — Claude Code 공식 문서 → `items/ai-tools-1052.md`
 - 🏛 공식 발표 · 클로드 코드로 정기 작업을 예약할 때 컴퓨터가 꺼져 있어도 돌아가야 하면 클라우드 예약 작업을 써야 한다. 내 컴퓨터의 파일이나 프로그램을 직접 써야 하면 데스크톱 예약 작업을 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-1053.md`
 - 🏛 공식 발표 · 터미널이 낯선 사업자는 클로드 데스크톱 앱을 설치하면 된다. 앱 안에 클로드 코드가 들어 있어 CLI를 따로 깔 필요가 없지만, 유료 구독이 있어야 쓸 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1054.md`
-- 🏛 공식 발표 · 클로드 코드 설치 명령을 실행한 뒤에는 새 터미널 창을 열고 'claude --version'으로 버전 번호가 나오는지 확인해야 한다. 'claude'를 찾을 수 없다고 나오면 설치 실패가 아니라 PATH 설정 문제이다. — Claude Code 공식 문서 → `items/ai-tools-1055.md`
 - 🏛 공식 발표 · 클로드 코드는 작업하면서 배운 내용을 자동 메모리(auto memory)에 스스로 저장해 다음 세션에서도 쓰므로, 클로드 코드를 쓴다면 별도의 기억 도구부터 붙이지 않아도 된다. — Claude Code 공식 문서 → `items/ai-tools-1056.md`
 - 🏛 공식 발표 · 클로드 에이전트 SDK로 만든 에이전트를 고객에게 제공한다면 Anthropic 상업 이용 약관(Commercial Terms of Service)이 적용되므로, 출시 전에 약관을 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1057.md`
 - 🏛 공식 발표 · 클로드 에이전트 SDK로 만든 AI 에이전트를 고객에게 상품으로 제공한다면 클로드 구독(claude.ai) 로그인을 붙이지 말고 API 키 인증으로 연결해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1038.md`
@@ -342,17 +356,6 @@
 - 🏛 공식 발표 · 클로드 코드에서 '삭제 전에 꼭 물어보기'처럼 반드시 지켜야 하는 규칙은 출력 스타일이나 지시문에만 적지 말고 훅이나 권한 설정으로 걸어야 하는데, 출력 스타일은 클로드가 따르는 지시일 뿐 강제되지 않기 때문이다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0523.md`
 - 🏛 공식 발표 · 클로드 코드의 답변이 길어 읽기 번거롭다면 /output-style에서 Concise를 고르면 되는데, 결과부터 말하고 군더더기를 빼면서도 오류 보고·보안 경고·삭제 확인은 그대로 다 보여 준다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0524.md`
 - 🏛 공식 발표 · 내 컴퓨터에 설치한 클로드 코드 플러그인은 claude.ai/code 같은 클라우드 세션에서 불러오지 않으므로, 웹에서도 같은 플러그인을 쓰려면 클라우드 세션 쪽에 따로 설정해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0525.md`
-- 🏛 공식 발표 · AI에게 계약서 같은 자료를 정리한 위키나 요약집을 만들게 할 때는 어떤 정보가 가장 중요한지 지시문에 분명히 적어야 하는데, 이를 적지 않으면 핵심 조건이 요약 과정에서 빠질 수 있기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0483.md`
-- 🏛 공식 발표 · AI가 만든 문서 정리 위키는 한두 번 만들어 보고 쓸모를 판단하지 말고, 여러 번에 걸쳐 내용을 보태고 고치고 정리하게 해야 하는데, 처음 위키는 신입 직원 수준이라 이것만으로는 답을 잘 찾지 못하기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0484.md`
-- 🏛 공식 발표 · 클로드 코드 업데이트를 따로 챙기기 어렵다면 Homebrew나 WinGet 대신 공식 설치 명령(Native Install)으로 설치해야 하는데, 이 방식만 백그라운드에서 자동으로 최신 버전으로 업데이트되기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0485.md`
-- 🏛 공식 발표 · 클로드 코드 설치 명령은 내려받는 동안 진행 상황을 보여 주지 않으므로 멈춘 줄 알고 끊지 말고, 끝나면 새 터미널 창을 열어 claude --version으로 버전 번호가 나오는지 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0486.md`
-- 🏛 공식 발표 · 윈도우에서 클로드 코드를 설치할 때는 프롬프트가 PS C:\로 시작하는지 먼저 보고 PowerShell용과 CMD용 설치 명령 중 맞는 것을 넣어야 하는데, 다른 쪽 명령을 넣으면 오류가 나기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0487.md`
-- 🏛 공식 발표 · 터미널이 낯설어 클로드 코드를 데스크톱 앱으로 쓰려면 앱만 설치하고 따로 CLI를 깔 필요는 없지만, 유료 구독이 있어야 쓸 수 있다는 점을 먼저 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0488.md`
-- 🏛 공식 발표 · 클로드 코드를 API 키로만 쓰고 있다면 웹·모바일에서 시작한 작업을 터미널로 가져오는 claude --teleport와 터미널 세션을 데스크톱 앱으로 넘기는 /desktop을 쓸 수 없으므로, 기기를 오가며 이어 일하려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0489.md`
-- 🏛 공식 발표 · 밖에서 폰으로 사무실 컴퓨터의 클로드 코드 세션을 이어 하려면 Remote Control을, 텔레그램·디스코드 메시지나 웹훅을 세션에 바로 들여보내려면 Channels를 골라야 한다. — Claude Code 공식 문서 → `items/ai-tools-0490.md`
-- 🏛 공식 발표 · 클로드 코드를 터미널·VS Code·데스크톱 앱·웹에서 섞어 쓰더라도 작업 규칙은 프로젝트의 CLAUDE.md와 설정에 한 번만 적어 두면 되는데, 모든 화면이 같은 엔진을 쓰므로 CLAUDE.md·설정·MCP 서버가 그대로 적용되기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0491.md`
-- 🏛 공식 발표 · 클로드 코드에서 API 키로 페이블 5.2를 쓴다면 출력 토큰이 입력보다 5배 비싸고 캐시에서 다시 읽는 입력은 40분의 1 값이므로, 긴 자료는 매번 새로 넣지 말고 같은 맥락을 이어 쓰게 하고 결과물은 필요한 만큼만 길게 쓰게 해야 비용을 줄일 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0492.md`
-- 🏛 공식 발표 · 구글 Vertex로 클로드 코드를 쓰면서 fast mode를 켰다면 global·us·eu 리전에서만 지원되고 Vertex가 거부하면 표준 속도로 돌아가므로, 속도가 빨라지지 않았다면 리전 설정부터 확인해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0493.md`
 - 🏛 공식 발표 · AI 코드 리뷰는 계열이 다른 모델 여러 개에 같은 변경과 평가 기준을 보내고, 지적을 자동 반영하지 말고 분류해 처리해야 한다. — 요즘IT, Anthropic Engineering 블로그 → `items/ai-tools-0207.md`
 - 🏛 공식 발표 · AI에게 코드를 맡길 때 사람은 시스템의 핵심 제약과 설계 판단을 쥐고 있다가, AI가 그 제약을 어기는 방식으로 문제를 풀면 '안 된다'고 막아야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0379.md`
 - 🏛 공식 발표 · AI가 쓴 코드가 너무 많아 한 줄씩 읽을 수 없다면 그 변경이 무엇을 하려는 것인지, 의도가 맞는지를 중심으로 검토하되 검토 자체는 빼먹지 말아야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0381.md`

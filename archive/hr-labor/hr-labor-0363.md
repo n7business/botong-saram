@@ -13,7 +13,7 @@ sources:
   quote: 국민연금 증명서 개인종 6종* 발급 가능(전국 5,815대 운영)
   source: 4대사회보험 정보연계센터 기관별 공지사항
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: null
 supersedes: null
 superseded_by: null

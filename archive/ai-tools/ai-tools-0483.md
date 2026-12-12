@@ -3,7 +3,7 @@ id: ai-tools-0483
 domain: ai-tools
 claim: AI에게 계약서 같은 자료를 정리한 위키나 요약집을 만들게 할 때는 어떤 정보가 가장 중요한지 지시문에 분명히 적어야 하는데, 이를 적지
   않으면 핵심 조건이 요약 과정에서 빠질 수 있기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

@@ -3,7 +3,7 @@ id: licensing-0460
 domain: licensing
 claim: 행정심판, 국세심판, 감사원 심사청구, 노동위원회 판정·조정, 특허심판, 환경분쟁 조정은 민원처리법이 아니라 각 개별법을 따르므로, 처분에
   불복하려는 사업자는 국민신문고 민원을 넣었다고 불복 절차를 밟은 것으로 보면 안 되고 해당 법의 청구 절차와 기한을 따로 지켜야 한다.
-status: stale
+status: verified
 evidence: policy
 confidence: 0.8
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 국민신문고
 first_seen: '2026-11-22'
 last_confirmed: '2026-11-22'
-review_by: '2027-05-18'
+review_by: '2027-06-09'
 supersedes: null
 superseded_by: null
 experiment: null

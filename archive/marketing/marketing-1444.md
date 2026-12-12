@@ -18,7 +18,7 @@ sources:
   quote: 다시 60일 동안 도메인이 차단됩니다.
   source: Meta 비즈니스 지원 센터
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: '2027-02-09'
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: 계속 사용의 경우는 약관변경에 대한 동의로 간주됩니다.
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: '2027-03-12'
 supersedes: null
 superseded_by: null

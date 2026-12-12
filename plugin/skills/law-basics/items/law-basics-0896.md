@@ -1,4 +1,4 @@
-# 개인정보보호위원회의 무료 개인정보 보호 기술지원은 2027년 2월 28일까지 신청서(hwpx·pdf 둘 다)와 개인정보 수집·이용·제공 동의서를 전자우편 pipctech@korea.kr로 보내 신청해야 하며, 비용은 들지 않는다.
+# 개인정보 보호 기술적 조치가 어려운 중소기업은 2026년 12월 11일부터 2027년 2월 28일까지 신청서(hwpx·pdf)와 개인정보 수집·이용·제공 동의서를 pipctech@korea.kr로 보내 개인정보보호위원회 무료 기술지원을 신청하면, 협력기관 전문가에게 우선 조치사항과 실행 방법을 안내받을 수 있다.
 
 🏛 공식 발표 · 개인정보보호위원회
 
@@ -9,3 +9,5 @@
 ## 출처
 - 개인정보보호위원회 · 2026-12-12 · https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12714
   > 이번 기술지원 신청 및 지원에 따른 신청기관의 비용 부담은 없으며
+- 개인정보보호위원회 · 2026-12-11 · https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12702
+  > 전자우편(pipctech@korea.kr)으로 신청할 수 있다

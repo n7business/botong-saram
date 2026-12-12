@@ -3,7 +3,7 @@ id: ai-tools-0488
 domain: ai-tools
 claim: 터미널이 낯설어 클로드 코드를 데스크톱 앱으로 쓰려면 앱만 설치하고 따로 CLI를 깔 필요는 없지만, 유료 구독이 있어야 쓸 수 있다는
   점을 먼저 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0489
 domain: ai-tools
 claim: 클로드 코드를 API 키로만 쓰고 있다면 웹·모바일에서 시작한 작업을 터미널로 가져오는 claude --teleport와 터미널 세션을
   데스크톱 앱으로 넘기는 /desktop을 쓸 수 없으므로, 기기를 오가며 이어 일하려면 claude.ai 구독으로 로그인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-08'
   quote: AI가 만든 작업은 실행 전에 사람이 검토하고 외부에서 받은 파일은 주의해서 다루는 운영 절차도 뒤따라야 한다.
   source: 헬로티
+- url: https://www.kidd.co.kr/news/248466
+  author: 임지원 기자(포티넷 2027 사이버보안 전망)
+  seen: '2026-12-13'
+  quote: 문서나 이메일, 웹페이지 등에 포함된 악성 지시를 AI 에이전트가 정상적인 업무 명령으로 인식할 경우
+  source: 산업일보
 first_seen: '2026-12-08'
-last_confirmed: '2026-12-08'
+last_confirmed: '2026-12-13'
 review_by: null
 supersedes: null
 superseded_by: null

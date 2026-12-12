@@ -3,7 +3,7 @@ id: ai-tools-0490
 domain: ai-tools
 claim: 밖에서 폰으로 사무실 컴퓨터의 클로드 코드 세션을 이어 하려면 Remote Control을, 텔레그램·디스코드 메시지나 웹훅을 세션에
   바로 들여보내려면 Channels를 골라야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0487
 domain: ai-tools
 claim: 윈도우에서 클로드 코드를 설치할 때는 프롬프트가 PS C:\로 시작하는지 먼저 보고 PowerShell용과 CMD용 설치 명령 중 맞는
   것을 넣어야 하는데, 다른 쪽 명령을 넣으면 오류가 나기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

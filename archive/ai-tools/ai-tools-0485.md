@@ -3,7 +3,7 @@ id: ai-tools-0485
 domain: ai-tools
 claim: 클로드 코드 업데이트를 따로 챙기기 어렵다면 Homebrew나 WinGet 대신 공식 설치 명령(Native Install)으로 설치해야
   하는데, 이 방식만 백그라운드에서 자동으로 최신 버전으로 업데이트되기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

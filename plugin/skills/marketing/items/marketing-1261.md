@@ -1,4 +1,4 @@
-# www가 붙은 주소와 붙지 않은 주소처럼 같은 내용이 여러 주소로 열리면 대표 주소 하나를 정해 나머지를 301 redirect로 보내고, 그게 어려우면 각 페이지에 rel="canonical"로 대표 주소를 적어야 합니다.
+# 같은 내용이 www 유무 등 여러 주소나 사이트로 열리면 중복 판정을 받을 수 있으므로, 대표 주소 하나를 정해 나머지를 301 redirect로 보내고, 그게 어려우면 각 페이지에 rel="canonical"로 대표 주소를 적어야 합니다.
 
 🏛 공식 발표 · 네이버 서치어드바이저 가이드 (SEO 공식)
 
@@ -9,3 +9,5 @@
 ## 출처
 - 네이버 서치어드바이저 (NAVER Corp.) · 2026-12-06 · https://searchadvisor.naver.com/guide/seo-basic-create
   > 여러 hostname 쓴다고 검색에 노출이 될 가능성이 높아지지 않습니다. 똑같은 내용은 중복 판정을 받습니다.
+- 네이버 서치어드바이저 (NAVER Corp.) · 2026-12-06 · https://searchadvisor.naver.com/guide/seo-basic-intro
+  > 이 경우 검색 노출에 불이익을 받을 수 있으니 유의하세요. 모든 페이지의 제목을 동일하게 표현하지 마세요.

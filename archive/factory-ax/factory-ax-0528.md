@@ -18,7 +18,7 @@ sources:
   quote: 그 삭제를 요구할 수 없습니다.
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -14,7 +14,7 @@ sources:
     of inputs matched on production traffic
   source: Anthropic Engineering 블로그
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: '2027-01-11'
 supersedes: null
 superseded_by: null

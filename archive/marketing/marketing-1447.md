@@ -18,7 +18,7 @@ sources:
   quote: 복구 코드 저장을 포함한 다양한 방법을 설정합니다.
   source: Meta 비즈니스 지원 센터
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-13'
 review_by: '2027-02-09'
 supersedes: null
 superseded_by: null

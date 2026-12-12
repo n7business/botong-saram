@@ -3,7 +3,7 @@ id: ai-tools-0493
 domain: ai-tools
 claim: 구글 Vertex로 클로드 코드를 쓰면서 fast mode를 켰다면 global·us·eu 리전에서만 지원되고 Vertex가 거부하면
   표준 속도로 돌아가므로, 속도가 빨라지지 않았다면 리전 설정부터 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:

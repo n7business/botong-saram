@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-12'
   quote: 퇴직한 근로자 근로계약서 버리지 말고 3년은 보관 하세요
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
+- url: https://www.threads.com/@angela_cpla/post/Dg0Cn7Tk22c
+  author: 노무사 박혜리 (@angela_cpla)
+  seen: '2026-12-13'
+  quote: 퇴직한 근로자 근로계약서 버리지 말고 3년은 보관 하세요
+  source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-13'
 review_by: null
 supersedes: null
 superseded_by: null

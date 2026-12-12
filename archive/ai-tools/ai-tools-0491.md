@@ -3,7 +3,7 @@ id: ai-tools-0491
 domain: ai-tools
 claim: 클로드 코드를 터미널·VS Code·데스크톱 앱·웹에서 섞어 쓰더라도 작업 규칙은 프로젝트의 CLAUDE.md와 설정에 한 번만 적어
   두면 되는데, 모든 화면이 같은 엔진을 쓰므로 CLAUDE.md·설정·MCP 서버가 그대로 적용되기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

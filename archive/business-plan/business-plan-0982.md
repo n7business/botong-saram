@@ -19,7 +19,10 @@ review_by: '2027-04-07'
 supersedes: null
 superseded_by: null
 experiment: null
-law_ref: null
+law_ref:
+  law: 중소기업창업 지원법
+  article: null
+  effective: '2026-12-11'
 contributor: null
 tags:
 - 스타트업코리아특별비자
@@ -27,5 +30,6 @@ tags:
 - 발표평가
 - 비자추천
 verified_by: 공식 출처
+mentions: 1
 ---
 중기부는 스타트업의 사업성과 혁신성을 평가한 뒤 특별비자 추천서를 발급합니다. 심사는 요건검토, 발표평가, 심사위원회 순서로 진행됩니다. 신청은 2027-12-31 23:59까지 수시로 온라인으로 받습니다. 공동대표가 있다면 K-Scouter가 발급한 공동대표 확인서가 필요할 수 있습니다. 접수 문의는 글로벌스타트업센터(startup.korea.visa@gmail.com)로 하면 됩니다.
