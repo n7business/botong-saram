@@ -1,7 +1,20 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-11. SKILL.md에는 이 중 일부만 있다.
+빌드 2026-12-12. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
+- ⚠️ 다시 확인 필요 · 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, brew upgrade나 winget upgrade를 주기적으로 실행해야 보안 수정을 놓치지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0451.md`
+- ⚠️ 다시 확인 필요 · 업무용 컴퓨터에 Homebrew로 클로드 코드를 설치할 때는 claude-code@latest 대신 claude-code를 고르는 편이 좋은데, 일주일쯤 늦게 받는 대신 큰 문제가 생긴 버전은 건너뛰기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0452.md`
+- ⚠️ 다시 확인 필요 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야, 클로드 코드가 PowerShell 대신 Bash 도구로 명령을 실행할 수 있다. — Claude Code 공식 문서 → `items/ai-tools-0453.md`
+- ⚠️ 다시 확인 필요 · 컴퓨터에 ANTHROPIC_API_KEY 환경변수가 설정되어 있으면 클로드 코드가 첫 실행 때 그 키를 쓸지 묻는데, 구독 요금제로 쓰려면 승인하지 말고 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0454.md`
+- ⚠️ 다시 확인 필요 · 클로드에게 정기 작업을 맡길 때 컴퓨터가 꺼져 있어도 돌아야 하면 클라우드 예약 작업을, 내 컴퓨터의 파일과 프로그램이 필요하면 데스크톱 예약 작업을 골라야 한다. — Claude Code 공식 문서 → `items/ai-tools-0455.md`
+- ⚠️ 다시 확인 필요 · Claude Agent SDK로 만든 서비스를 고객에게 제공할 때는 claude.ai 로그인이나 구독 사용량을 연결하지 말고 API 키 인증을 써야 하는데, 사전 승인 없이는 Anthropic이 허용하지 않기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0456.md`
+- ⚠️ 다시 확인 필요 · Claude Agent SDK로 만든 내 서비스 이름에 'Claude Code'를 넣거나 클로드 코드처럼 보이게 꾸미지 말고, 'OO Powered by Claude'처럼 표기해야 브랜딩 규정을 어기지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0457.md`
+- ⚠️ 다시 확인 필요 · 다른 AI 코딩 도구용 AGENTS.md가 이미 있는 프로젝트라면 같은 내용으로 CLAUDE.md를 따로 만들지 않아도 되는데, 클로드 코드가 CLAUDE.md 대신 AGENTS.md를 읽을 수 있기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0458.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드 자동 모드에서 쓰는 LLM 게이트웨이가 서버 측 검사를 지원하지 못한다는 것을 이미 안다면 세션 시작 전에 CLAUDE_CODE_AUTO_MODE_SERVER=0을 설정해 매번 뜨는 안내를 없앨 수 있지만, 분류기 요청 비용은 그대로 나가고 이 설정은 나중 버전에서 없어질 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0460.md`
+- ⚠️ 다시 확인 필요 · Microsoft Foundry(Azure)로 클로드 코드를 여러 사람에게 배포하기 전에는 배포마다 모델 버전을 고정하고 ANTHROPIC_DEFAULT_OPUS_MODEL 같은 변수를 지정해야 하는데, 그러지 않으면 기본값이 계정에 없는 모델을 가리켜 요청이 실패하거나 opus가 구버전(Opus 4.6)으로 잡히기 때문이다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0461.md`
+- ⚠️ 다시 확인 필요 · Microsoft Foundry에서 클로드 코드로 긴 문서를 다룰 때는 배포 이름을 claude-opus-4-8처럼 모델 ID로 짓거나 modelOverrides로 연결해야 하는데, 클로드 코드가 이름으로 모델을 알아보지 못하면 1M이 아니라 200K 컨텍스트로 가정하기 때문이다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0462.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드에서 프롬프트 캐시를 1시간으로 늘리는 ENABLE_PROMPT_CACHING_1H=1은 캐시 쓰기 요금이 더 비싸므로, 작업 사이 공백이 5분을 자주 넘길 때만 켜야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0463.md`
+- ⚠️ 다시 확인 필요 · 클로드 모델은 평소 금방 끝나는 일에는 오퍼스 5.5를 쓰고, 시간이 걸려도 제대로 풀어야 하는 가장 어렵고 큰 작업에만 페이블 5.2를 써야 하는데, 쉬운 과제에서는 결과가 비슷한 데 비해 페이블 5.2가 2~4배 가까이 오래 걸렸기 때문이다. — 코드깎는노인 → `items/ai-tools-0481.md`
 - ⚠️ 다시 확인 필요 · AI가 남기는 업무 메모에는 규칙만 적지 말고 그 규칙이 맞는지 어떻게 알았는지, 확인된 것인지 아직 추측인지, 빠지기 쉬운 함정까지 함께 적게 해야 다음 작업에서 틀린 추측을 사실로 믿지 않는다. — Anthropic Engineering 블로그 → `items/ai-tools-0417.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드 2.1.321부터 Pro·Max 요금제에서 저장해 둔 Fable 5.1 선택이 자동으로 최신 Fable(5.2)로 바뀌므로, 업데이트 뒤 결과물 품질이나 비용이 달라졌다면 /model claude-fable-5-1로 이전 모델로 되돌려 비교해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0418.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드 2.1.321 이전 버전에는 권한 확인 없이 명령이 실행되거나 MCP 로그인 토큰이 다른 서버로 새는 버그가 있었으므로, 권한 창과 deny 규칙에 기대어 쓴다면 최신 버전으로 업데이트해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0420.md`
@@ -44,6 +57,7 @@
 - ⚠️ 다시 확인 필요 · 대량 서류를 자동 검사할 때는 애매한 건을 자동으로 판정하지 말고 보고서 맨 위에 표시해 사람이 보게 해야, 누락 위험과 확인 시간을 함께 줄일 수 있다. — 요즘IT → `items/ai-tools-0331.md`
 - ⚠️ 다시 확인 필요 · AI가 대부분 처리하는 핵심 업무도 일부는 일부러 직접 해 보고 결과를 승인만 하지 말아야, AI가 못 푸는 순간에 대응할 실력을 유지할 수 있다. — 요즘IT → `items/ai-tools-0333.md`
 - ⚠️ 다시 확인 필요 · AI 상담을 도입할 때는 비용만 보지 말고 단순 반복 문의는 AI에, 감정이 섞이거나 복잡한 문의는 사람에게 나눠 맡겨야 상담 품질이 떨어지는 일을 막을 수 있다. — 조코딩 JoCoding → `items/ai-tools-0346.md`
+- ⚠️ 다시 확인 필요 · 반복 작업을 스킬로 저장할 때는 첫 결과를 원본과 대조하고 마음에 들 때까지 고친 뒤 저장해야 한다. 그래야 빠진 조건이나 틀린 절차가 되풀이되지 않고 같은 품질로 반복할 수 있다. — 직장인 AI 업무 자동화 | 라핀, 짐코딩 (@gymcoding) → `items/ai-tools-0354.md`
 - ⚠️ 다시 확인 필요 · 매 세션 자동으로 불러오는 CLAUDE.md와 메모는 파일당 200줄 이하의 짧은 색인으로 유지하고 세부 규칙은 하위 파일로 내려 링크만 남겨야, 토큰 낭비와 지시 불이행을 줄일 수 있다. — 짐코딩 (@gymcoding), Anthropic Engineering 블로그 → `items/ai-tools-0364.md`
 - ⚠️ 다시 확인 필요 · GPT 이미지 2.6으로 GIF를 만들 때는 프레임 수만 늘리지 말고 서로 다른 그림 수와 한 장 크기를 함께 확인해야, 숫자만 많고 작거나 같은 그림이 반복되는 결과를 피할 수 있다. — 코드깎는노인 → `items/ai-tools-0368.md`
 - ⚠️ 다시 확인 필요 · AI 이미지 도구가 만든 GIF는 채팅 미리보기만 믿지 말고 내려받은 파일을 직접 열어 봐야, 색이 깨지거나 그림이 달라진 파일을 그대로 쓰는 일을 막을 수 있다. — 코드깎는노인 → `items/ai-tools-0369.md`
@@ -123,10 +137,21 @@
 - ⚠️ 다시 확인 필요 · 영상 AI 생성 비용(포인트)은 모델마다 20~160으로 크게 다르고 할인·가격 변동이 잦으므로, 만들기 전에 생성하기 버튼에 표시된 비용을 반드시 확인한다. — 코드깎는노인 → `items/ai-tools-0139.md`
 
 ## 🏛 공식 발표 · 📚 연구·저서
-- 🏛 공식 발표 · AI에게 기존 프로그램이나 업무 시스템을 새로 만들게 했다면 'AI가 돌린 테스트를 다 통과했다'는 보고만 믿고 바꾸지 말아야 하며, 실제 업무 데이터를 기존 것과 새 것에 함께 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1124.md`
-- 🏛 공식 발표 · AI에게 기존 프로그램이나 업무 방식을 새로 옮기게 할 때는 '모르면 추측하지 말고 기존 것이 하던 그대로 옮기라'는 규칙을 주고, 이미 옮긴 부분도 그 규칙에 비춰 다시 점검시켜야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1163.md`
-- 🏛 공식 발표 · AI 작업물에 남긴 검토 지적이 쌓였다면 AI에게 지난 지적을 한꺼번에 읽혀 반복되는 문제를 묶고 규칙안을 내게 한 뒤, 사람이 고치고 승인한 규칙만 CLAUDE.md 같은 규칙 파일에 넣어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1164.md`
 - 🏛 공식 발표 · AI에게 문제 해결을 맡길 때는 실제 업무에 영향이 없는 연습용 공간에서 마음껏 시도하고 실패하게 두고, 실제 시스템에 반영하기 직전에만 사람이 검토하는 관문을 두어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1165.md`
+- 🏛 공식 발표 · AI에게 프로그램과 함께 시험(테스트)까지 고치게 했다면 '모두 통과'를 그대로 믿지 말고, 고친 시험의 확인 기준이 원래보다 느슨해지지 않았는지 따로 점검해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1217.md`
+- 🏛 공식 발표 · AI로 기존 엑셀·프로그램을 새로 만들어 바꿀 때는 시험 통과율만 보지 말고, 실제 업무 데이터를 옛것과 새것에 똑같이 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1218.md`
+- 🏛 공식 발표 · 옛 프로그램과 새 프로그램을 나란히 돌려 비교할 때는 결제·청구·발송처럼 실제 효력이 생기는 동작이 두 번 일어나지 않도록 한쪽에서만 실행되게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1219.md`
+- 🏛 공식 발표 · AI가 고친 결과가 자동 검사를 통과했더라도 결과만 맞춰 놓은 임시방편일 수 있으므로, 실제로 내보내기 전에 사람이 그 방법이 오래 써도 되는 해결인지 확인해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1220.md`
+- 🏛 공식 발표 · 클로드 코드 예약 작업을 컴퓨터가 꺼져 있을 때도 돌려야 한다면 데스크톱 예약 작업이 아니라 클라우드 예약 작업으로 만들어야 한다. — Claude Code 공식 문서 → `items/ai-tools-1221.md`
+- 🏛 공식 발표 · 다른 코딩 AI용으로 저장소에 AGENTS.md를 이미 만들어 두었다면 클로드 코드용 CLAUDE.md를 따로 다시 쓸 필요가 없다. — Claude Code 공식 문서 → `items/ai-tools-1222.md`
+- 🏛 공식 발표 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
+- 🏛 공식 발표 · 슬랙에서 @Claude를 불러 버그 신고를 수정 요청(PR)으로 받는 기능은 Team·Enterprise 요금제 전용이므로, Pro·Max 개인 요금제로는 기대하지 말아야 한다. — Claude Code 공식 문서 → `items/ai-tools-1224.md`
+- 🏛 공식 발표 · 윈도우에서 클로드 코드 설치 명령이 실패할 때 'The token && is not a valid statement separator'가 뜨면 PowerShell 창이고, 'irm is not recognized'가 뜨면 CMD 창이므로 지금 쓰는 창에 맞는 설치 명령으로 바꿔 넣어야 한다. — Claude Code 공식 문서 → `items/ai-tools-1225.md`
+- 🏛 공식 발표 · JetBrains IDE에서 클로드 코드를 쓰려면 마켓플레이스 플러그인만 깔아서는 안 되고, 클로드 코드 CLI를 따로 설치한 뒤 IDE를 다시 시작해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1226.md`
+- 🏛 공식 발표 · 클로드 코드에 수정을 맡길 때는 '버그 고쳐'처럼 뭉뚱그리지 말고 어떤 상황에서 어떤 증상이 나는지 구체적으로 적어야 하며, 큰 일은 단계로 나눠 시켜야 한다. — Claude Code 공식 문서 → `items/ai-tools-1227.md`
+- 🏛 공식 발표 · 클로드 코드가 묻지 않고 처리할 수 있는 동작의 범위는 권한 모드로 정해지므로, 작업 성격에 맞게 Shift+Tab으로 권한 모드를 바꿔 가며 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-1228.md`
+- 🏛 공식 발표 · AI에게 기존 프로그램이나 업무 시스템을 새로 만들게 했다면 'AI가 돌린 테스트를 다 통과했다'는 보고만 믿고 바꾸지 말아야 하며, 실제 업무 데이터를 기존 것과 새 것에 함께 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1124.md`
+- 🏛 공식 발표 · AI 작업물에 남긴 검토 지적이 쌓였다면 AI에게 지난 지적을 한꺼번에 읽혀 반복되는 문제를 묶고 규칙안을 내게 한 뒤, 사람이 고치고 승인한 규칙만 CLAUDE.md 같은 규칙 파일에 넣어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1164.md`
 - 🏛 공식 발표 · 클로드 코드 설치 명령을 넣은 뒤 화면에 진행 표시가 없어도 멈춘 것이 아니므로 중간에 끄지 말고, 설치가 끝나면 새 터미널 창을 열어 'claude --version'으로 버전 번호가 나오는지 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1166.md`
 - 🏛 공식 발표 · Homebrew나 WinGet으로 클로드 코드를 설치했다면 자동 업데이트가 되지 않으므로 'brew upgrade claude-code'나 'winget upgrade Anthropic.ClaudeCode'를 주기적으로 직접 실행해야 보안 수정을 받을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1167.md`
 - 🏛 공식 발표 · Homebrew로 클로드 코드를 설치할 때 새 기능보다 안정성이 중요하다면 'claude-code'를 골라야 한다. 이 버전은 보통 약 일주일 늦게 나오지만 큰 문제가 생긴 배포는 건너뛰고, 'claude-code@latest'는 새 버전이 나오는 즉시 받는다. — Claude Code 공식 문서 → `items/ai-tools-1168.md`
@@ -176,7 +201,7 @@
 - 🏛 공식 발표 · AI 작업물을 고치거나 AI의 수정안을 거절했다면 그 자리에서 끝내지 말고, 고친 내용과 거절한 이유·올바른 방향을 기록하게 해 스킬이나 규칙에 반영해야 같은 실수가 반복되지 않는다. — 레인 | AI 바이브코딩 (@Vibe_RaiN), Anthropic Engineering 블로그 → `items/ai-tools-0973.md`
 - 🏛 공식 발표 · AI에게 코드와 테스트를 함께 고치게 했다면 '테스트 통과'만 보고 믿지 말아야 한다. AI가 테스트의 확인 조건을 느슨하게 바꾸지 않았는지 따로 점검해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1009.md`
 - 🏛 공식 발표 · 자동 검사가 '결과가 같은가'만 확인한다면, 검사를 통과한 AI의 수정안도 반영하기 전에 사람이 검토해야 한다. AI는 결과만 맞추는 임시방편을 고를 수 있다. — Anthropic Engineering 블로그 → `items/ai-tools-1010.md`
-- 🏛 공식 발표 · 기존 프로그램을 AI로 새로 옮길 때는 '원래 프로그램이 하던 대로 정확히 옮기고 동작을 추측하지 말라'는 규칙을 주어야 한다. 그다음 이미 옮긴 코드에서 추측으로 쓴 곳을 찾게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1011.md`
+- 🏛 공식 발표 · 기존 프로그램이나 업무 방식을 AI로 새로 옮길 때는 '모르면 추측하지 말고 원래 것이 하던 그대로 옮기라'는 규칙을 주고, 이미 옮긴 부분에서도 추측으로 쓴 곳을 찾아 다시 점검하게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1011.md`
 - 🏛 공식 발표 · 코덱스 같은 다른 코딩 에이전트용 AGENTS.md가 프로젝트에 이미 있다면, 클로드 코드용 CLAUDE.md에 같은 규칙을 다시 베껴 적지 않아도 된다. 클로드 코드는 CLAUDE.md 대신 AGENTS.md를 읽을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1012.md`
 - 🏛 공식 발표 · 파일을 고칠 때마다 서식을 맞추는 일처럼 클로드 코드가 매번 빠짐없이 해야 하는 작업은, 지시문에 적는 데 그치지 말고 훅(hooks)으로 등록해 두어야 자동으로 실행된다. — Claude Code 공식 문서 → `items/ai-tools-1013.md`
 - 🏛 공식 발표 · 자리를 비워도 클로드 코드 작업을 이어 가려면 리모트 컨트롤로 휴대폰이나 다른 브라우저에서 내 컴퓨터의 세션에 이어 붙으면 된다. 오래 걸리는 작업은 처음부터 웹이나 클로드 모바일 앱에서 시작해 두어도 된다. — Claude Code 공식 문서 → `items/ai-tools-1014.md`
@@ -328,18 +353,6 @@
 - 🏛 공식 발표 · 클로드 코드를 터미널·VS Code·데스크톱 앱·웹에서 섞어 쓰더라도 작업 규칙은 프로젝트의 CLAUDE.md와 설정에 한 번만 적어 두면 되는데, 모든 화면이 같은 엔진을 쓰므로 CLAUDE.md·설정·MCP 서버가 그대로 적용되기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0491.md`
 - 🏛 공식 발표 · 클로드 코드에서 API 키로 페이블 5.2를 쓴다면 출력 토큰이 입력보다 5배 비싸고 캐시에서 다시 읽는 입력은 40분의 1 값이므로, 긴 자료는 매번 새로 넣지 말고 같은 맥락을 이어 쓰게 하고 결과물은 필요한 만큼만 길게 쓰게 해야 비용을 줄일 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0492.md`
 - 🏛 공식 발표 · 구글 Vertex로 클로드 코드를 쓰면서 fast mode를 켰다면 global·us·eu 리전에서만 지원되고 Vertex가 거부하면 표준 속도로 돌아가므로, 속도가 빨라지지 않았다면 리전 설정부터 확인해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0493.md`
-- 🏛 공식 발표 · 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, brew upgrade나 winget upgrade를 주기적으로 실행해야 보안 수정을 놓치지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0451.md`
-- 🏛 공식 발표 · 업무용 컴퓨터에 Homebrew로 클로드 코드를 설치할 때는 claude-code@latest 대신 claude-code를 고르는 편이 좋은데, 일주일쯤 늦게 받는 대신 큰 문제가 생긴 버전은 건너뛰기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0452.md`
-- 🏛 공식 발표 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야, 클로드 코드가 PowerShell 대신 Bash 도구로 명령을 실행할 수 있다. — Claude Code 공식 문서 → `items/ai-tools-0453.md`
-- 🏛 공식 발표 · 컴퓨터에 ANTHROPIC_API_KEY 환경변수가 설정되어 있으면 클로드 코드가 첫 실행 때 그 키를 쓸지 묻는데, 구독 요금제로 쓰려면 승인하지 말고 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0454.md`
-- 🏛 공식 발표 · 클로드에게 정기 작업을 맡길 때 컴퓨터가 꺼져 있어도 돌아야 하면 클라우드 예약 작업을, 내 컴퓨터의 파일과 프로그램이 필요하면 데스크톱 예약 작업을 골라야 한다. — Claude Code 공식 문서 → `items/ai-tools-0455.md`
-- 🏛 공식 발표 · Claude Agent SDK로 만든 서비스를 고객에게 제공할 때는 claude.ai 로그인이나 구독 사용량을 연결하지 말고 API 키 인증을 써야 하는데, 사전 승인 없이는 Anthropic이 허용하지 않기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0456.md`
-- 🏛 공식 발표 · Claude Agent SDK로 만든 내 서비스 이름에 'Claude Code'를 넣거나 클로드 코드처럼 보이게 꾸미지 말고, 'OO Powered by Claude'처럼 표기해야 브랜딩 규정을 어기지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0457.md`
-- 🏛 공식 발표 · 다른 AI 코딩 도구용 AGENTS.md가 이미 있는 프로젝트라면 같은 내용으로 CLAUDE.md를 따로 만들지 않아도 되는데, 클로드 코드가 CLAUDE.md 대신 AGENTS.md를 읽을 수 있기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0458.md`
-- 🏛 공식 발표 · 클로드 코드 자동 모드에서 쓰는 LLM 게이트웨이가 서버 측 검사를 지원하지 못한다는 것을 이미 안다면 세션 시작 전에 CLAUDE_CODE_AUTO_MODE_SERVER=0을 설정해 매번 뜨는 안내를 없앨 수 있지만, 분류기 요청 비용은 그대로 나가고 이 설정은 나중 버전에서 없어질 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0460.md`
-- 🏛 공식 발표 · Microsoft Foundry(Azure)로 클로드 코드를 여러 사람에게 배포하기 전에는 배포마다 모델 버전을 고정하고 ANTHROPIC_DEFAULT_OPUS_MODEL 같은 변수를 지정해야 하는데, 그러지 않으면 기본값이 계정에 없는 모델을 가리켜 요청이 실패하거나 opus가 구버전(Opus 4.6)으로 잡히기 때문이다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0461.md`
-- 🏛 공식 발표 · Microsoft Foundry에서 클로드 코드로 긴 문서를 다룰 때는 배포 이름을 claude-opus-4-8처럼 모델 ID로 짓거나 modelOverrides로 연결해야 하는데, 클로드 코드가 이름으로 모델을 알아보지 못하면 1M이 아니라 200K 컨텍스트로 가정하기 때문이다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0462.md`
-- 🏛 공식 발표 · 클로드 코드에서 프롬프트 캐시를 1시간으로 늘리는 ENABLE_PROMPT_CACHING_1H=1은 캐시 쓰기 요금이 더 비싸므로, 작업 사이 공백이 5분을 자주 넘길 때만 켜야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0463.md`
 - 🏛 공식 발표 · AI 코드 리뷰는 계열이 다른 모델 여러 개에 같은 변경과 평가 기준을 보내고, 지적을 자동 반영하지 말고 분류해 처리해야 한다. — 요즘IT, Anthropic Engineering 블로그 → `items/ai-tools-0207.md`
 - 🏛 공식 발표 · AI에게 코드를 맡길 때 사람은 시스템의 핵심 제약과 설계 판단을 쥐고 있다가, AI가 그 제약을 어기는 방식으로 문제를 풀면 '안 된다'고 막아야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0379.md`
 - 🏛 공식 발표 · AI가 쓴 코드가 너무 많아 한 줄씩 읽을 수 없다면 그 변경이 무엇을 하려는 것인지, 의도가 맞는지를 중심으로 검토하되 검토 자체는 빼먹지 말아야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0381.md`
@@ -359,9 +372,9 @@
 - 👥 출처 2곳 · AI 에이전트에 일을 맡길 때는 할 일 지시나 좋은 프롬프트에만 기대지 말고 확인 가능한 성공 기준과 그 검증을 통과해야 완료되는 절차를 줘야, 모델이 목표에 도달할 때까지 스스로 반복하고 환각이나 잘못된 기준으로 끝내는 일을 줄일 수 있다. — 노마드 코더 Nomad Coders, 조코딩 JoCoding → `items/ai-tools-0292.md`
 - 👥 출처 2곳 · AI가 사용자 대신 잘못된 가정을 하고 불필요한 코드까지 고치는 일을 줄이려면, 지시문에 모호하면 선택지를 드러내고 문제를 고치는 줄만 바꾸라는 규칙을 적어 둔다. — 노마드 코더 Nomad Coders, 서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm) → `items/ai-tools-0295.md`
 - 👥 출처 2곳 · AI로 업무 도구나 자동화를 만들기 전에는 만들 수 있는지보다 먼저 왜 필요한지 따져야 하며, 자주 하는 일인지, 오래 걸리는지, 틀리면 위험한지, 다시 쓸 수 있는지를 기준으로 고르고 줄일 일을 정해야 한다. — 요즘IT, 직장인 AI 업무 자동화 | 라핀 → `items/ai-tools-0326.md`
-- 👥 출처 2곳 · 반복 작업을 스킬로 저장할 때는 첫 결과를 원본과 대조하고 마음에 들 때까지 고친 뒤 저장해야 한다. 그래야 빠진 조건이나 틀린 절차가 되풀이되지 않고 같은 품질로 반복할 수 있다. — 직장인 AI 업무 자동화 | 라핀, 짐코딩 (@gymcoding) → `items/ai-tools-0354.md`
 - 👥 출처 2곳 · AI가 만든 웹페이지의 버튼이 안 되면 콘솔의 빨간 에러 문장을 요약하지 말고 통째로 복사해 증상과 함께 주어야, 원인을 더 빨리 찾게 할 수 있다. — 코드깎는노인, 지피터스 GPTers → `items/ai-tools-0375.md`
 - 👥 출처 2곳 · 힉스필드 Genjutsu에서 커뮤니티 프리셋을 '다시 만들기'로 가져와 얼굴을 바꿀 때는 자동으로 채워진 프롬프트에 남성·여성이 적혀 있는지 먼저 확인하고, 내 인물에 맞게 바꿀 수 있는지 물어본 뒤 생성해야 한다. — 레인 | AI 바이브코딩 (@Vibe_RaiN), 코드깎는노인 → `items/ai-tools-0495.md`
 - 👥 출처 2곳 · AI 인물로 광고를 여러 편 만들 계획이라면 영상보다 등장인물 이미지를 먼저 만들어 두고 모든 광고에 레퍼런스로 넣어야 같은 사람이 계속 나와 실제 한 손님이 제품을 쓰는 것처럼 보인다. — 노마드 코더 Nomad Coders, 레인 | AI 바이브코딩 (@Vibe_RaiN) → `items/ai-tools-0724.md`
 - 👥 출처 2곳 · AI 결과물을 검증할 때는 만든 AI가 아닌 별도의 AI가 판정하게 하고, 두 안 중 하나를 고르게 할 때는 순서를 바꿔 한 번 더 물어 순서 편향을 걸러야 한다. — 지피터스 GPTers, 레인 | AI 바이브코딩 (@Vibe_RaiN) → `items/ai-tools-0991.md`
 - 👥 출처 2곳 · 'AI가 암호를 풀었다'는 소문이 돌 때 보안 앱을 설치하거나 공동인증서를 다시 등록하라는 문자나 전화가 오면 사기로 보고 응하지 말아야 한다. 진짜로 바꿔야 할 보안 설정은 은행과 공공기관이 공식 앱과 홈페이지로 직접 안내한다. — 코드깎는노인, 조코딩 JoCoding → `items/ai-tools-1004.md`
+- 👥 출처 2곳 · AI를 써서 푸는 과제로 사람을 뽑는다면 결과물만 보지 말고 문제를 어떻게 정의했는지, 프롬프트를 어떻게 고쳐 나갔는지, 결과를 어떻게 검증했는지를 함께 봐야 한다. 업무를 잘 아는 경력자를 AI를 못 쓴다는 이유만으로 떨어뜨려서도 안 된다. — 요즘IT, 조코딩 JoCoding → `items/ai-tools-1199.md`

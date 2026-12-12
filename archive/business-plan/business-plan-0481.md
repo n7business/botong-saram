@@ -3,7 +3,7 @@ id: business-plan-0481
 domain: business-plan
 claim: 한국에서 창업하거나 한국 시장에 들어오려는 외국인 예비창업자·업력 7년 미만 외국 스타트업은 2026-12-11 17:00까지 SVC
   Seoul 글로벌 멤버십을 신청하면 월 20만원에 서울 마포 공유오피스와 컨설팅 바우처를 이용할 수 있지만, 10개사 안팎만 받는다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0824
 domain: business-plan
 claim: 성남시에 사는 만 19~39세 청년 2~5명 팀은 2026-12-11 18:00까지 이메일로 신청해 선발되면 중원유스센터 1층 어썸카페를
   임대료와 관리비 없이 운영할 수 있습니다. 판매 수익은 100% 팀이 가져가고, 사업화 자금 300만 원과 멘토링도 받습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-02'
 last_confirmed: '2026-12-02'
-review_by: null
+review_by: '2026-12-11'
 supersedes: null
 superseded_by: null
 experiment: null

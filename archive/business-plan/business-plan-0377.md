@@ -3,7 +3,7 @@ id: business-plan-0377
 domain: business-plan
 claim: 삼척시에 주민등록을 둔 만 18~49세 예비창업자나 2025-11-11 이후 창업한 사업자는 2026-12-11까지 삼척형 청년 스타트업
   창업 지원사업에 신청하면 창업 간접비 1,000만원을 받을 수 있지만, 예비창업자는 사업기간 안에 본인 명의로 사업자등록을 해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

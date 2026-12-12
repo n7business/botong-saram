@@ -3,7 +3,7 @@ id: business-plan-0146
 domain: business-plan
 claim: 전문분야 실무 10년 이상 또는 연구개발 5년 이상 경력자나 세무사·노무사·경영지도사 등 전문가는 2026-12-11 18:00까지 창업진흥원
   신산업 분야·시장전문가 예비위원에 신청할 수 있지만, 수당 통장은 본인 개인명의만 인정되므로 사업자통장이 아닌 개인 통장 사본을 준비해야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-05'
 last_confirmed: '2026-11-05'
-review_by: null
+review_by: '2026-12-11'
 supersedes: null
 superseded_by: null
 experiment: null

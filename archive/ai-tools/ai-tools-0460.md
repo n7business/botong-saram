@@ -3,7 +3,7 @@ id: ai-tools-0460
 domain: ai-tools
 claim: 클로드 코드 자동 모드에서 쓰는 LLM 게이트웨이가 서버 측 검사를 지원하지 못한다는 것을 이미 안다면 세션 시작 전에 CLAUDE_CODE_AUTO_MODE_SERVER=0을
   설정해 매번 뜨는 안내를 없앨 수 있지만, 분류기 요청 비용은 그대로 나가고 이 설정은 나중 버전에서 없어질 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

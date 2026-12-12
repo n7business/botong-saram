@@ -3,7 +3,7 @@ id: ai-tools-0456
 domain: ai-tools
 claim: Claude Agent SDK로 만든 서비스를 고객에게 제공할 때는 claude.ai 로그인이나 구독 사용량을 연결하지 말고 API 키
   인증을 써야 하는데, 사전 승인 없이는 Anthropic이 허용하지 않기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

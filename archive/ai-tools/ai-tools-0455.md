@@ -3,7 +3,7 @@ id: ai-tools-0455
 domain: ai-tools
 claim: 클로드에게 정기 작업을 맡길 때 컴퓨터가 꺼져 있어도 돌아야 하면 클라우드 예약 작업을, 내 컴퓨터의 파일과 프로그램이 필요하면 데스크톱
   예약 작업을 골라야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

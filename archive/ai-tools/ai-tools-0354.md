@@ -3,7 +3,7 @@ id: ai-tools-0354
 domain: ai-tools
 claim: 반복 작업을 스킬로 저장할 때는 첫 결과를 원본과 대조하고 마음에 들 때까지 고친 뒤 저장해야 한다. 그래야 빠진 조건이나 틀린 절차가
   되풀이되지 않고 같은 품질로 반복할 수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:

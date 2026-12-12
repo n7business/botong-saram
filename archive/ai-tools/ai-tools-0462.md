@@ -3,7 +3,7 @@ id: ai-tools-0462
 domain: ai-tools
 claim: Microsoft Foundry에서 클로드 코드로 긴 문서를 다룰 때는 배포 이름을 claude-opus-4-8처럼 모델 ID로 짓거나
   modelOverrides로 연결해야 하는데, 클로드 코드가 이름으로 모델을 알아보지 못하면 1M이 아니라 200K 컨텍스트로 가정하기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

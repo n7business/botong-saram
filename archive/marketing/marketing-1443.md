@@ -13,7 +13,7 @@ sources:
   quote: 3개월 정도 상담 데이터를 축적한 뒤 만족도 높은 AI 상담원을 구축했다.
   source: 캡선생 김용석 (@kap_writing)
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-12'
 review_by: null
 supersedes: null
 superseded_by: null

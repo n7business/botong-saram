@@ -3,7 +3,7 @@ id: business-plan-0806
 domain: business-plan
 claim: 만 19~39세 청년이 2026-12-11 18:00까지 「2027년 DDM 청년창업센터 유니콘」 입주를 신청하려면 구글폼 온라인 신청과
   이메일 서식 제출을 둘 다 마쳐야 하고, 둘 중 하나만 내면 접수가 완료되지 않습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-01'
 last_confirmed: '2026-12-01'
-review_by: null
+review_by: '2026-12-11'
 supersedes: null
 superseded_by: null
 experiment: null

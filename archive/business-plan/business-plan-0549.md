@@ -3,7 +3,7 @@ id: business-plan-0549
 domain: business-plan
 claim: 부산 남구에서 어업경영정보를 등록한 어업인이나 어업법인은 2026-11-16~12-11에 남구청 일자리경제과(5층)를 찾아가 2027년
   수산자원보호 직불제를 신청하면, 2톤 이하 어선은 1척당 150만 원을 정액으로 받고 2톤을 넘는 어선은 톤수에 따라 차등 지급받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.88
 sources:

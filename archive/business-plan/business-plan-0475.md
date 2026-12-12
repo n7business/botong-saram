@@ -3,7 +3,7 @@ id: business-plan-0475
 domain: business-plan
 claim: 창업진흥원 신산업 분야·시장전문가 예비위원단에는 전문자격사나 학사·석사 경력자뿐 아니라 박사학위 소지자, 5급 이상 공무원 경력자, 조교수
   이상 대학교수, 연구개발 경력 5년 이상인 사람도 2026-12-11 18:00까지 신청할 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.7
 sources:

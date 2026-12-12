@@ -3,7 +3,7 @@ id: ai-tools-0452
 domain: ai-tools
 claim: 업무용 컴퓨터에 Homebrew로 클로드 코드를 설치할 때는 claude-code@latest 대신 claude-code를 고르는 편이
   좋은데, 일주일쯤 늦게 받는 대신 큰 문제가 생긴 버전은 건너뛰기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

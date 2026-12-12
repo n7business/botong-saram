@@ -3,7 +3,7 @@ id: business-plan-0455
 domain: business-plan
 claim: 창업진흥원 신산업 분야·시장전문가 예비위원단은 전문자격이 없어도 학사학위 소지자가 전문분야 경력 7년 이상(석사는 5년 이상)이면 2026-12-11
   18:00까지 신청할 수 있지만, 지원사업 참여제한을 받았거나 받고 있는 사람과 현직 중기부·전문기관 임직원은 신청할 수 없다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

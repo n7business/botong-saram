@@ -9,3 +9,5 @@
 ## 출처
 - 퀀텀비 (@qtum.be) · 2026-12-09 · https://www.instagram.com/p/DgjZnJVBwq-/
   > 일한 시간이 아니라 해결한 문제에 가격을 매겨보세요.
+- 퀀텀비 | 중소기업 사업성장 전략가 (@qtum.be) · 2026-12-06 · https://www.instagram.com/qtum.be/reel/DgjZnJVBwq-/
+  > 일을 잘하고 빠르게 처리할수록 오히려 받는 돈은 줄어들겠죠.

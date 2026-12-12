@@ -13,7 +13,7 @@ sources:
   quote: 알고리즘은 수없이 바뀌었지만 사람이 읽고 싶은 글의 본질은 바뀌지 않지
   source: 커리어노마드 (@careernomad_)
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: null
 supersedes: null
 superseded_by: null

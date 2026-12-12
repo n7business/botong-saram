@@ -3,7 +3,7 @@ id: business-plan-0719
 domain: business-plan
 claim: 충북경제자유구역 입주기업이나 오송에 있는 바이오헬스 중견·중소기업이 CES 2027 참가 지원(항공권 편도 250만 원 기준)을 받으려면,
   2026-12-11까지 원본 서류를 우편이나 방문으로 내고 사본도 이메일로 보내야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

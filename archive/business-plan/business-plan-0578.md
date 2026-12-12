@@ -3,7 +3,7 @@ id: business-plan-0578
 domain: business-plan
 claim: 경남 창녕군에 사는 만 18세 이상 40세 미만 귀어인 가운데 어업경력이 3년 이하인 신규 어업창업(예정)자는 2026-11-20~12-11에
   수산 부서가 아니라 창녕군 농업정책과(농업기술센터 2층)에 직접 가서 2027년 청년어업인 영어 정착지원을 신청해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

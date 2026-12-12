@@ -3,7 +3,7 @@ id: growth-0877
 domain: growth
 claim: 소상공인시장진흥공단이 저작재산권을 모두 가진 소상공인365 콘텐츠는 허락 없이 홍보물·사업계획서에 쓸 수 있지만 출처를 구체적으로 적어야
   하고, 소상공인24 '오늘의 뉴스'는 무단으로 복제·배포하면 법적 조치를 받을 수 있습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -16,7 +16,7 @@ first_seen: '2026-12-11'
 last_confirmed: '2026-12-11'
 review_by: '2027-03-11'
 supersedes: null
-superseded_by: null
+superseded_by: growth-0897
 experiment: null
 law_ref:
   law: 저작권법

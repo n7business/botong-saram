@@ -3,7 +3,7 @@ id: business-plan-0811
 domain: business-plan
 claim: 의료·헬스케어 분야에서 업력 10년 이내인 중소기업은 2026-12-11 17:00까지 이메일로 부산대학교병원 「기술닥터」를 신청하면
   기술 문제에 대한 전문가 컨설팅 비용을 최대 150만 원까지 지원받을 수 있지만, 부가세와 한도를 넘는 금액은 기업이 내야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-01'
 last_confirmed: '2026-12-01'
-review_by: null
+review_by: '2026-12-11'
 supersedes: null
 superseded_by: null
 experiment: null

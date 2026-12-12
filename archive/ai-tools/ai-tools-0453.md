@@ -3,7 +3,7 @@ id: ai-tools-0453
 domain: ai-tools
 claim: 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야, 클로드 코드가 PowerShell 대신 Bash
   도구로 명령을 실행할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0678
 domain: business-plan
 claim: 업력 3~5년 창업기업은 국내외 투자를 한 번이라도 받았으면 울산창조경제혁신센터 「2026년 3차 포텐셜씨드 경작형 프로그램」에 신청할
   수 없고, 투자를 받은 적이 없어야 2026-12-11 16:00까지 온라인으로 신청할 수 있다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-25'
 last_confirmed: '2026-11-25'
-review_by: null
+review_by: '2026-12-11'
 supersedes: null
 superseded_by: null
 experiment: null

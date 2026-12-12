@@ -3,7 +3,7 @@ id: business-plan-0921
 domain: business-plan
 claim: 창업진흥원 「SVC Seoul 멤버십(확장형)」은 무료가 아니라 월 35만 원을 내야 하고 최소 3개월은 가입해야 하므로, 2026-12-11
   17:00 마감 전에 최소 105만 원이 드는 고정비로 계산해 보고 신청해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

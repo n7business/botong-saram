@@ -13,7 +13,7 @@ sources:
   quote: 국민연금 고유업무 국민연금공단 웹EDI(사업자)
   source: 4대사회보험 정보연계센터 기관별 공지사항
 first_seen: '2026-12-10'
-last_confirmed: '2026-12-10'
+last_confirmed: '2026-12-12'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: business-plan-0550
 domain: business-plan
 claim: 수산자원보호 직불금은 신청만 한다고 받는 돈이 아니므로, 부산 영도구 어업인은 2026-12-11까지 영도구 해양수산과에 방문 신청할
   때 기본의무와 2개 이상의 선택의무 이행세부계획서를 함께 내고, 선정된 뒤에도 그 의무를 실제로 지켜야 지급받는다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.87
 sources:

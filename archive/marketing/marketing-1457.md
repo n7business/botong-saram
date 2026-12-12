@@ -13,7 +13,7 @@ sources:
   quote: 실시간 예약 검색은 네이버 예약이 가능한 실외 골프장을 대상으로 제공됩니다
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: '2027-02-09'
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: 최신콘텐츠 자동 노출 설정이 ‘미노출’로 되어 있는 경우에는 최근영상이 제공되지 않습니다.
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: '2027-02-09'
 supersedes: null
 superseded_by: null

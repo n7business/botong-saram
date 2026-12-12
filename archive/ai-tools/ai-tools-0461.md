@@ -4,7 +4,7 @@ domain: ai-tools
 claim: Microsoft Foundry(Azure)로 클로드 코드를 여러 사람에게 배포하기 전에는 배포마다 모델 버전을 고정하고 ANTHROPIC_DEFAULT_OPUS_MODEL
   같은 변수를 지정해야 하는데, 그러지 않으면 기본값이 계정에 없는 모델을 가리켜 요청이 실패하거나 opus가 구버전(Opus 4.6)으로 잡히기
   때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

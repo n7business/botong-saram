@@ -3,7 +3,7 @@ id: business-plan-0791
 domain: business-plan
 claim: 양천공공오에는 공고일(2026-11-26) 기준으로 사업자등록을 마쳤고 계약 후 2개월 안에 본점 주소를 이곳으로 옮길 수 있는 기업만
   2026-12-11 18:00까지 이메일로 신청할 수 있으며, 본점 주소이전 확약서와 국민연금 사업장 가입자 명부까지 내야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-30'
 last_confirmed: '2026-11-30'
-review_by: null
+review_by: '2026-12-11'
 supersedes: null
 superseded_by: null
 experiment: null

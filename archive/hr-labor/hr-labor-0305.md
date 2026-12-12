@@ -13,7 +13,7 @@ sources:
   quote: 퇴직금 전액을 IRP계정으로이전하는 방식으로 지급해야 합니다.
   source: 고용노동부 행정해석(질의회시)
 first_seen: '2026-12-05'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: '2027-06-03'
 supersedes: null
 superseded_by: null

@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-11'
   quote: 정책을 위반했거나 의심스럽다고 확인되는 도메인은 60일 동안 차단되고
   source: Meta 비즈니스 지원 센터
+- url: https://www.facebook.com/business/help/733029810936140
+  author: Meta 비즈니스 지원 센터
+  seen: '2026-12-12'
+  quote: 다시 60일 동안 도메인이 차단됩니다.
+  source: Meta 비즈니스 지원 센터
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: '2027-02-09'
 supersedes: null
 superseded_by: null

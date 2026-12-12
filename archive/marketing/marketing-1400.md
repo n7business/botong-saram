@@ -2,7 +2,7 @@
 id: marketing-1400
 domain: marketing
 claim: 스레드 게시글의 오타는 올린 뒤 15분 안에만 고칠 수 있으므로, 게시 직후 바로 확인해야 한다는 것이 빌리쌤의 팁이다.
-status: candidate
+status: merged
 evidence: anecdote
 confidence: 0.6
 sources:
@@ -23,5 +23,6 @@ tags:
 - threads
 - 게시글수정
 - 운영팁
+merged_into: marketing-1215
 ---
 빌리쌤에 따르면 스레드 글은 올린 뒤 15분 안에만 수정할 수 있습니다. 가격·영업시간·전화번호처럼 틀리면 손님이 헷갈리는 정보가 들어간 글은 올리자마자 다시 읽어 보세요. 15분이 지나면 고칠 수 없어서 글을 지우거나 댓글로 정정해야 합니다.

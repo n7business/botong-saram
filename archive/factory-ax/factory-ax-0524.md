@@ -14,7 +14,7 @@ sources:
   quote: 포장재와 차량의 재생원료 사용이 단계적으로 의무화 된다.
   source: 한국생산기술연구원 보도자료
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: ai-tools-0454
 domain: ai-tools
 claim: 컴퓨터에 ANTHROPIC_API_KEY 환경변수가 설정되어 있으면 클로드 코드가 첫 실행 때 그 키를 쓸지 묻는데, 구독 요금제로 쓰려면
   승인하지 말고 로그인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

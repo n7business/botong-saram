@@ -9,3 +9,5 @@
 ## 출처
 - 퀀텀비 (@qtum.be) · 2026-12-09 · https://www.instagram.com/p/DgjZnJVBwq-/
   > 고객이 모르는 가치는 제대로 평가받기 어렵습니다.
+- 퀀텀비 | 중소기업 사업성장 전략가 (@qtum.be) · 2026-12-06 · https://www.instagram.com/qtum.be/reel/DgjZnJVBwq-/
+  > 고객이 모르는 가치는 제대로 평가받기 어렵습니다.

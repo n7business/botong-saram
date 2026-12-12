@@ -12,7 +12,7 @@ sources:
   quote: KOSIS 통계정보를 별도의 가공절차 없이 유료로 판매하는 행위는 금지됩니다.
   source: KOSIS 국가통계포털
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: '2027-03-11'
 supersedes: null
 superseded_by: null

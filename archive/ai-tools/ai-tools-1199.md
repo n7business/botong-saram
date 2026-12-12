@@ -17,8 +17,13 @@ sources:
   seen: '2026-12-11'
   quote: 평가도 결과물만이 아니라 문제를 어떻게 정의하고, AI를 어떻게 활용하고, 결과를 어떻게 검증했는지까지 함께 봤습니다.
   source: 요즘IT
+- url: https://www.youtube.com/watch?v=TjPl2P_8OQ4
+  author: 조코딩 JoCoding
+  seen: '2026-12-12'
+  quote: 그래서 타오는 결과물보다 그 과정을 봐야 한다고 말합니다.
+  source: 조코딩 JoCoding
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: null
 supersedes: null
 superseded_by: null

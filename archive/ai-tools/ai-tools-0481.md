@@ -3,7 +3,7 @@ id: ai-tools-0481
 domain: ai-tools
 claim: 클로드 모델은 평소 금방 끝나는 일에는 오퍼스 5.5를 쓰고, 시간이 걸려도 제대로 풀어야 하는 가장 어렵고 큰 작업에만 페이블 5.2를
   써야 하는데, 쉬운 과제에서는 결과가 비슷한 데 비해 페이블 5.2가 2~4배 가까이 오래 걸렸기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

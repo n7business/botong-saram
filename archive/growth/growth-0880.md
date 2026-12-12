@@ -13,7 +13,7 @@ sources:
   quote: 사람들이 뭘 궁금해하는지 보이더라 그걸로 첫 상품을 만들고 첫해 수익 700만원 달성했어
   source: 태오의 실행비즈니스 (@teo_daily_business)
 first_seen: '2026-12-11'
-last_confirmed: '2026-12-11'
+last_confirmed: '2026-12-12'
 review_by: null
 supersedes: null
 superseded_by: null

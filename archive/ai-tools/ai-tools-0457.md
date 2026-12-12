@@ -3,7 +3,7 @@ id: ai-tools-0457
 domain: ai-tools
 claim: Claude Agent SDK로 만든 내 서비스 이름에 'Claude Code'를 넣거나 클로드 코드처럼 보이게 꾸미지 말고, 'OO
   Powered by Claude'처럼 표기해야 브랜딩 규정을 어기지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

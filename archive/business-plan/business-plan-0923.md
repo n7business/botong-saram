@@ -4,7 +4,7 @@ domain: business-plan
 claim: 자기 분야에서 10년 이상 실무 경험이 있거나 세무사·노무사·경영지도사 같은 자격을 가진 사장은 2026-12-11 18:00까지 온라인으로
   창업진흥원 「신산업 분야 및 시장전문가 예비위원단」에 신청해 창업지원사업 평가위원이 될 수 있으며, 수당은 사업자통장이 아닌 본인 개인명의 통장으로만
   받습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

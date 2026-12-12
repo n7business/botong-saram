@@ -3,7 +3,7 @@ id: business-plan-0956
 domain: business-plan
 claim: 중소기업 재직자가 정부 지원 계약학과인 광운대 일반대학원 AI미디어솔루션학과 2027년 봄학기 석사과정에 지원하려면, 2026-12-11까지
   방문이나 우편으로만 원서를 낼 수 있으므로 원서를 내기 전에 학과 사무실에 먼저 문의해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.7
 sources:

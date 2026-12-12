@@ -3,7 +3,7 @@ id: ai-tools-0463
 domain: ai-tools
 claim: 클로드 코드에서 프롬프트 캐시를 1시간으로 늘리는 ENABLE_PROMPT_CACHING_1H=1은 캐시 쓰기 요금이 더 비싸므로, 작업
   사이 공백이 5분을 자주 넘길 때만 켜야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:

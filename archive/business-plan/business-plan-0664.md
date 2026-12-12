@@ -3,7 +3,7 @@ id: business-plan-0664
 domain: business-plan
 claim: SVC Seoul 확장형 멤버십에 예비창업자가 신청하려면 2026년 예비창업패키지(사내벤처 포함)나 재도전성공패키지 협약을 맺은 사람이어야
   하며, 창업기업은 업력 7년 이내(신산업 분야는 10년 이내)여야 2026-12-11 17:00까지 온라인으로 신청할 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
