@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-12'
   quote: 의사결정 권한과 책임이 불분명하면 업무 처리 과정에 병목이 생겨 AI의 활용 범위와 성과가 제한될 수 있다
   source: 산업일보
+- url: https://www.kidd.co.kr/news/248467
+  author: 산업일보 김대은 기자(삼일PwC경영연구원 보고서 인용)
+  seen: '2026-12-14'
+  quote: 사람과 AI 간 역할을 정립하고 AI 거버넌스(Governance)와 내부통제 체계를 갖춰야
+  source: 산업일보
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-14'
 review_by: null
 supersedes: null
 superseded_by: null

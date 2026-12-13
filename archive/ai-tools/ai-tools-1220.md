@@ -14,7 +14,7 @@ sources:
     way to produce them.
   source: Anthropic Engineering 블로그
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-13'
+last_confirmed: '2026-12-14'
 review_by: null
 supersedes: null
 superseded_by: null

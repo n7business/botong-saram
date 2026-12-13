@@ -3,7 +3,7 @@ id: marketing-1464
 domain: marketing
 claim: 홈페이지가 네이버 검색에 안 나오거나 정보가 바뀌지 않는다면 서버 방화벽이 네이버 검색로봇(User-Agent 'Yeti')을 막고 있지
   않은지 확인해야 하며, 네이버 로봇이 맞는지는 IP를 역 DNS로 조회해 .naver.com으로 끝나는지로 가릴 수 있습니다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,5 +27,6 @@ tags:
 - Yeti
 - 홈페이지
 verified_by: 공식 출처
+merged_into: marketing-1563
 ---
 악성 접근을 막으려고 설정한 방화벽이나 보안 플러그인이 네이버 검색로봇까지 막는 경우가 있습니다. 네이버 검색로봇의 이름(User-Agent)은 Yeti이니 방화벽 허용 목록에 넣어 두세요. 접근 기록의 IP가 진짜 네이버 로봇인지 의심되면 그 IP를 역 DNS로 조회해 .naver.com으로 끝나는지 봅니다. 그 도메인을 다시 조회해 원래 IP와 같은지도 확인하세요. 로봇의 IP는 예고 없이 바뀌므로 IP를 고정으로 허용하거나 차단하는 방식은 피해야 합니다.

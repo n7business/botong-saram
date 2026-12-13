@@ -20,7 +20,10 @@ review_by: '2027-04-05'
 supersedes: null
 superseded_by: null
 experiment: null
-law_ref: null
+law_ref:
+  law: 국적법
+  article: 제7조
+  effective: '2026-12-12'
 contributor: null
 tags:
 - 특별귀화

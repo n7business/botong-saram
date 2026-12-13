@@ -166,11 +166,13 @@
 ## 🏛 공식 발표 · 📚 연구·저서
 - 🏛 공식 발표 · AI에게 프로그램과 함께 시험(테스트)까지 고치게 했다면 '모두 통과'를 그대로 믿지 말고, 고친 시험의 확인 기준이 원래보다 느슨해지지 않았는지 따로 점검해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1217.md`
 - 🏛 공식 발표 · AI로 기존 엑셀·프로그램을 새로 만들어 바꿀 때는 시험 통과율만 보지 말고, 실제 업무 데이터를 옛것과 새것에 똑같이 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1218.md`
-- 🏛 공식 발표 · 옛 프로그램과 새 프로그램을 나란히 돌려 비교할 때는 결제·청구·발송처럼 실제 효력이 생기는 동작이 두 번 일어나지 않도록 한쪽에서만 실행되게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1219.md`
 - 🏛 공식 발표 · AI가 고친 결과가 자동 검사를 통과했더라도 결과만 맞춰 놓은 임시방편일 수 있으므로, 실제로 내보내기 전에 사람이 그 방법이 오래 써도 되는 해결인지 확인해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1220.md`
-- 🏛 공식 발표 · AI 에이전트에게 고칠 일을 맡길 때는 실제 업무와 떨어진 사본(샌드박스)에서 마음껏 시도하게 하고, 실제 시스템에 반영하기 직전 한 곳에서만 사람이 검토하게 하면 검토 부담을 줄이면서도 안전하다. — Anthropic Engineering 블로그 → `items/ai-tools-1252.md`
 - 🏛 공식 발표 · AI 자동 점검이 비슷한 오류 기록을 대량으로 쏟아낸다면 하나하나 AI나 사람에게 넘기지 말고 종류별로 묶어 새로운 종류가 나왔을 때만 알리게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1253.md`
-- 🏛 공식 발표 · AI 에이전트의 결과를 검토하면서 한 지적은 그 자리에서 끝내지 말고 규칙으로 기록해 모든 에이전트가 따르게 해야, 같은 교정을 두 번 하지 않는다. — Anthropic Engineering 블로그 → `items/ai-tools-1254.md`
+- 🏛 공식 발표 · AI로 옛 엑셀·프로그램을 새것으로 옮기게 할 때는 '옛것이 하던 그대로 옮기고, 모르는 동작은 추측하지 말라'는 규칙을 처음부터 줘야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1267.md`
+- 🏛 공식 발표 · AI 결과물을 검토하며 남긴 의견은 그 자리에서 끝내지 말고 모아서 반복되는 문제끼리 묶어 규칙 후보로 만든 뒤, 사람이 고치고 승인한 것만 CLAUDE.md 같은 공용 규칙 파일에 넣어 모든 에이전트가 따르게 해야 같은 교정을 두 번 하지 않는다. — Anthropic Engineering 블로그 → `items/ai-tools-1268.md`
+- 🏛 공식 발표 · 고객 데이터가 걸린 옛것·새것 비교를 AI에게 맡길 때는 고객 원문을 넘기지 말고, 어느 단계에서 몇 번째 글자부터 달라졌는지, 길이가 얼마나 다른지 같은 '차이의 모양'만 기록해 넘겨도 원인을 찾을 수 있다. — Anthropic Engineering 블로그 → `items/ai-tools-1269.md`
+- 🏛 공식 발표 · 옛 프로그램과 새 프로그램을 나란히 돌려 비교할 때는 결제·청구·발송처럼 실제 효력이 생기는 동작이 두 번 일어나지 않도록 한쪽에서만 실행되게 해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1219.md`
+- 🏛 공식 발표 · AI 에이전트에게 고칠 일을 맡길 때는 실제 업무와 떨어진 사본(샌드박스)에서 마음껏 시도하게 하고, 실제 시스템에 반영하기 직전 한 곳에서만 사람이 검토하게 하면 검토 부담을 줄이면서도 안전하다. — Anthropic Engineering 블로그 → `items/ai-tools-1252.md`
 - 🏛 공식 발표 · AI에게 문제 해결을 맡길 때는 실제 업무에 영향이 없는 연습용 공간에서 마음껏 시도하고 실패하게 두고, 실제 시스템에 반영하기 직전에만 사람이 검토하는 관문을 두어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1165.md`
 - 🏛 공식 발표 · 클로드 코드 예약 작업을 컴퓨터가 꺼져 있을 때도 돌려야 한다면 데스크톱 예약 작업이 아니라 클라우드 예약 작업으로 만들어야 한다. — Claude Code 공식 문서 → `items/ai-tools-1221.md`
 - 🏛 공식 발표 · 다른 코딩 AI용으로 저장소에 AGENTS.md를 이미 만들어 두었다면 클로드 코드용 CLAUDE.md를 따로 다시 쓸 필요가 없다. — Claude Code 공식 문서 → `items/ai-tools-1222.md`
@@ -183,7 +185,6 @@
 - 🏛 공식 발표 · 클로드 코드 설치 명령을 넣은 뒤 진행 표시가 없어도 멈춘 것이 아니므로 중간에 끄지 말고, 설치가 끝나면 새 터미널 창에서 'claude --version'으로 버전 번호가 나오는지 확인해야 하며, 'claude'를 찾을 수 없다고 나오면 설치 실패가 아니라 PATH 설정 문제다. — Claude Code 공식 문서 → `items/ai-tools-1055.md`
 - 🏛 공식 발표 · AI에게 기존 프로그램이나 업무 시스템을 새로 만들게 했다면 'AI가 돌린 테스트를 다 통과했다'는 보고만 믿고 바꾸지 말아야 하며, 실제 업무 데이터를 기존 것과 새 것에 함께 넣어 결과가 같은지 비교한 뒤에 바꿔야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1124.md`
 - 🏛 공식 발표 · AI 작업물에 남긴 검토 지적이 쌓였다면 AI에게 지난 지적을 한꺼번에 읽혀 반복되는 문제를 묶고 규칙안을 내게 한 뒤, 사람이 고치고 승인한 규칙만 CLAUDE.md 같은 규칙 파일에 넣어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1164.md`
-- 🏛 공식 발표 · Homebrew나 WinGet으로 클로드 코드를 설치했다면 자동 업데이트가 되지 않으므로 'brew upgrade claude-code'나 'winget upgrade Anthropic.ClaudeCode'를 주기적으로 직접 실행해야 보안 수정을 받을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1167.md`
 - 🏛 공식 발표 · Homebrew로 클로드 코드를 설치할 때 새 기능보다 안정성이 중요하다면 'claude-code'를 골라야 한다. 이 버전은 보통 약 일주일 늦게 나오지만 큰 문제가 생긴 배포는 건너뛰고, 'claude-code@latest'는 새 버전이 나오는 즉시 받는다. — Claude Code 공식 문서 → `items/ai-tools-1168.md`
 - 🏛 공식 발표 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야 클로드 코드가 Bash 도구를 쓸 수 있다. 설치하지 않으면 PowerShell로 대신 실행되므로 Bash 명령으로 쓴 스킬이나 지시문이 그대로 돌지 않을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1169.md`
 - 🏛 공식 발표 · 클로드 데스크톱 앱의 Code 탭은 claude.ai 계정으로 로그인했을 때 유료 구독이 있어야 쓸 수 있으므로, 무료 계정이라면 데스크톱 앱에서 클로드 코드를 쓸 수 있다고 기대하지 말아야 한다. — Claude Code 공식 문서 → `items/ai-tools-1170.md`

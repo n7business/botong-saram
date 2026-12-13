@@ -13,7 +13,7 @@ sources:
   quote: 2027년도 로봇활용 제조혁신 지원사업 공고
   source: 중소벤처기업부 사업공고
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-13'
+last_confirmed: '2026-12-14'
 review_by: '2027-01-21'
 supersedes: null
 superseded_by: null

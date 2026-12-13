@@ -1,9 +1,8 @@
 ---
 id: business-plan-0803
 domain: business-plan
-claim: 외국인 창업자는 2027-12-31 23:59까지 수시로 「스타트업 코리아 특별비자」 추천을 온라인으로 신청할 수 있지만, 요건 검토·발표평가·심사위원회를
-  거쳐 받는 것은 비자가 아니라 중기부 추천서이고 비자는 이를 근거로 따로 나오므로, 추천서 발급과 비자 발급을 별개 단계로 보고 일정을 잡아야
-  합니다.
+claim: 스타트업 코리아 특별비자 추천은 외국인 대표뿐 아니라 그 (예비)창업기업도 「중소기업창업 지원법」의 창업기업 요건을 갖춰야 하고, 요건검토·발표평가·심사위원회를
+  거쳐 받는 것은 비자가 아니라 중소벤처기업부 추천서이므로, 추천서 발급과 비자 발급을 별개 단계로 보고 일정을 잡아야 합니다.
 status: verified
 evidence: policy
 confidence: 0.85
@@ -19,7 +18,10 @@ review_by: '2027-03-30'
 supersedes: null
 superseded_by: null
 experiment: null
-law_ref: null
+law_ref:
+  law: 중소기업창업 지원법
+  article: null
+  effective: '2026-11-21'
 contributor: null
 tags:
 - 스타트업코리아특별비자
