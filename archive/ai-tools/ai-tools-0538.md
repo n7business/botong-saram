@@ -3,7 +3,7 @@ id: ai-tools-0538
 domain: ai-tools
 claim: 힉스필드 Seedance 2.5로 장면을 여러 개 만들 때는 720p로 생성해야 하는데, 화자 계정에서 15초 영상 기준 720p는 105크레딧,
   1080p는 240크레딧으로 두 배 넘게 들었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

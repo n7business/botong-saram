@@ -3,7 +3,7 @@ id: law-basics-0647
 domain: law-basics
 claim: 친환경을 내세우는 광고는 기획 단계에서 공정위·기후부 「환경성 표시·광고 가이드라인」의 유형별 자율점검표로 대상·범위·비교기준·입증자료를
   먼저 점검해야 하며, 가이드라인을 지켰다고 해서 법 위반이 아니라고 확정되지는 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 표시·광고의 공정화에 관한 법률 / 환경기술 및 환경산업 지원법
   article: 제5조(표시·광고 내용의 실증 등)
   effective: '2026-12-01'
+  revised_note: 환경기술 및 환경산업 지원법이 2026-12-10 개정 시행됨(시행규칙도 12-10)
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 그린워싱

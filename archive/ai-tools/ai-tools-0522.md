@@ -3,7 +3,7 @@ id: ai-tools-0522
 domain: ai-tools
 claim: 클로드 코드 플러그인은 공식 마켓플레이스 것이든 동료나 회사가 만든 것이든 내 사용자 권한으로 코드를 실행할 수 있으므로, 설치 전에
   출처와 내용을 반드시 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

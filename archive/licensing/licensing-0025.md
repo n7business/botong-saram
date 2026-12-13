@@ -3,7 +3,7 @@ id: licensing-0025
 domain: licensing
 claim: 'E-9 신규 배정은 접수 마감일과 전산 마감일이 다르고(예: 2026년 4회차 접수 9/29, 전산 마감 10/1), 결과는 합격·대기·불합격
   SMS로 오며 고용허가서는 제조·광업이 먼저, 건설·농축산·어업·서비스업은 그 다음 주에 발급된다.'
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

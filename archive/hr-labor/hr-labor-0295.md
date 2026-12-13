@@ -3,7 +3,7 @@ id: hr-labor-0295
 domain: hr-labor
 claim: 직원 체불임금을 국가가 대지급금으로 대신 준 뒤 사업주가 2,000만 원 이상의 변제금을 1년 넘게 갚지 않으면 한국신용정보원에 명단이
   넘어가 대출·금리 같은 금융거래 불이익을 받고, 전액을 갚지 않는 한 그 제재가 7년 동안 유지된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 임금채권보장법
   article: null
   effective: 2024-08
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 대지급금

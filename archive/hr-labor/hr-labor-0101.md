@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 상시근로자 5인 이상 사업장에서 공휴일에 일을 시키면 8시간까지는 통상임금의 1.5배, 8시간을 넘긴 시간은 2배를 월급과 별도로 줘야
   하므로, 원래 근무일인 공휴일에 8시간 이내로 일한 시급제 직원은 유급휴일분을 더해 시급의 2.5배를 받고 월급제 직원은 월급 외에 일당의 1.5배를
   더 받는다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.9
 sources:
@@ -28,6 +28,9 @@ law_ref:
   law: 근로기준법
   article: 제56조 제2항
   effective: '2026-11-06'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 공휴일

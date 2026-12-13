@@ -3,7 +3,7 @@ id: ai-tools-0515
 domain: ai-tools
 claim: AI가 만든 문서 정리 위키는 검색을 대신하게 하지 말고 원본 문서 검색과 함께 쓰게 해야 하는데, 위키만 쓰면 오히려 점수가 낮았고
   위키와 검색을 함께 쓸 때 점수가 가장 높으면서 질문당 토큰도 줄었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

@@ -3,7 +3,7 @@ id: hr-labor-0159
 domain: hr-labor
 claim: 해고예고 의무는 상시근로자 5인 미만 사업장에도 적용되므로, 작은 사업장도 30일 전에 예고하지 않고 해고하면 30일분 통상임금을 해고예고수당으로
   줘야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.85
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제26조
   effective: '2026-11-07'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 해고예고

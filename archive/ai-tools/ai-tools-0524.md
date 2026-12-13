@@ -3,7 +3,7 @@ id: ai-tools-0524
 domain: ai-tools
 claim: 클로드 코드의 답변이 길어 읽기 번거롭다면 /output-style에서 Concise를 고르면 되는데, 결과부터 말하고 군더더기를 빼면서도
   오류 보고·보안 경고·삭제 확인은 그대로 다 보여 준다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

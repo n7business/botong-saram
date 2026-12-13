@@ -3,7 +3,7 @@ id: hr-labor-0135
 domain: hr-labor
 claim: 근로계약서에 '월급 300만원'처럼 총액만 적으면 고정연장근로를 말로 합의했어도 연장근로의 대가로 인정받지 못해 임금체불로 이어지고 통상시급도
   올라갈 수 있으므로, 임금 항목별 금액과 계산 방법, 지급 시기를 나눠 적어야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제17조 제2항
   effective: '2026-11-07'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 근로계약서

@@ -2,7 +2,7 @@
 id: hr-labor-0353
 domain: hr-labor
 claim: 산업재해가 일어날 급박한 위험이 있으면 사업주는 즉시 작업을 멈추고 직원을 안전한 곳으로 대피시켜야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -21,6 +21,8 @@ law_ref:
   law: 산업안전보건법
   article: 제51조
   effective: '2026-12-10'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 작업중지

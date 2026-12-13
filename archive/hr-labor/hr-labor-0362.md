@@ -3,7 +3,7 @@ id: hr-labor-0362
 domain: hr-labor
 claim: 육아휴직을 이유로 직원을 불리하게 처우하면 안 되고 휴직이 끝나면 원래 업무나 같은 수준의 임금을 받는 업무로 복귀시켜야 하므로, 취업규칙에
   휴직 신청·인수인계·복직 절차와 불리한 처우 금지·원직 복귀 보장을 명시해 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 남녀고용평등과 일·가정 양립 지원에 관한 법률
   article: 제19조
   effective: '2026-12-11'
+  revised_note: 2026-05-26 공포 개정이 11-27 시행됨(시행령도 11-27 시행)
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 육아휴직

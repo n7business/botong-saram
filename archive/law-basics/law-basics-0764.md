@@ -4,7 +4,7 @@ domain: law-basics
 claim: 고객이 자기 개인정보를 본인에게 보내 달라고 요구할 수 있는 본인전송요구권이 2027년 2월 20일부터 민간 전 분야에 시행되지만, 전송
   의무는 평균매출액등 1,800억 원 초과에 정보주체 100만 명 이상(민감정보·고유식별정보는 5만 명 이상)을 처리하는 사업자에게만 생기므로 직원
   0~10명 규모 사업자는 대부분 해당하지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 개인정보 보호법 시행령
   article: 제42조의2
   effective: '2027-02-20'
+  revised_note: 2026-11-10 개정 시행됨(기준일 2023-09-15 이후)
+  current_effective: '2026-11-10'
 contributor: null
 tags:
 - 개인정보

@@ -3,7 +3,7 @@ id: hr-labor-0317
 domain: hr-labor
 claim: 2026년 12월 10일부터 바뀐 휴게 생략 규정은 원래 4시간 일하는 알바뿐 아니라 8시간 근무 직원이 반차를 써서 4시간만 일하는
   날에도 적용되며, 직원이 요청해도 업무 특성이나 안전 때문에 쉬어야 하는 일이면 사장이 휴게를 줘도 된다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.7
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제54조
   effective: '2026-12-10'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 휴게시간

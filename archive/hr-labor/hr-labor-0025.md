@@ -3,7 +3,7 @@ id: hr-labor-0025
 domain: hr-labor
 claim: 산재 신청은 직원이 직접 하게 두고, 보험료 인상 등을 이유로 합의금·면담으로 신청을 말리거나 취하를 유도하면 산업안전보건법 제57조의
   산재 은폐로 고용노동부 수사 대상이 되며, 산재가 승인되면 근로복지공단이 치료비·휴업급여를 지급하므로 회사 부담도 오히려 줄어든다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -32,6 +32,8 @@ law_ref:
   law: 산업안전보건법
   article: 제57조
   effective: '2026-11-03'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산재

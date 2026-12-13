@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 고용노동부가 2026년 11월 16일부터 약 2개월간 '가짜 3.3 위장고용' 의심 사업장 140여 곳을 기획감독하며, 근로소득자는 5인
   미만인데 사업소득자(3.3%)까지 합치면 20인 이상인 음식·숙박업, 제조업, 도·소매업 사업장이 주요 대상이므로, 이런 구조의 사업장은 지금
   3.3 처리자 가운데 실제 근로자를 가려 4대보험으로 전환해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -28,6 +28,9 @@ law_ref:
   law: 근로기준법
   article: 제2조
   effective: '2026-11-15'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 가짜3.3

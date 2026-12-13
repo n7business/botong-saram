@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 연봉 등 핵심 근로조건이 정해지기 전에 '최종 합격, ○월 ○일 출근'처럼 확정 통보하면 근로계약이 성립한 것으로 보아 채용 취소가 부당해고
   분쟁이 될 수 있으므로, 합격 통보에 '연봉 등 근로조건 협의 후 근로계약 체결 시 채용이 확정됩니다'라는 문구와 채용 취소 사유(연봉 미합의,
   경력·자격 허위 등)를 적고 근로계약서는 첫 출근 전에 작성해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:
@@ -28,6 +28,9 @@ law_ref:
   law: 근로기준법
   article: 제2조제1항제4호
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 채용취소

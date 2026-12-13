@@ -3,7 +3,7 @@ id: licensing-0902
 domain: licensing
 claim: 단기방문(C-3)은 시장조사·업무연락·상담·계약 같은 상용활동은 할 수 있지만 영리 목적은 빠지므로, 해외 거래처 직원이나 지인을 C-3로
   부른 사업자는 그 사람에게 보수를 주고 일을 시키면 안 됩니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 출입국관리법 시행령
   article: 별표 1
   effective: '2026-12-13'
+  revised_note: 2026-12-01 공포 개정이 12-03 시행됨
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - C-3

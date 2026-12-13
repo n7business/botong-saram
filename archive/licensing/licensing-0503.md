@@ -3,7 +3,7 @@ id: licensing-0503
 domain: licensing
 claim: 2026년 5회차 E-9 신규 배정 규모는 4회차와 비교해 제조업(9,020→4,510명), 건설업(394→198명), 농축산업(1,906→954명)이
   절반으로 줄었고 서비스업은 140명뿐이므로, 이 업종 사업주는 경쟁이 세다고 보고 점수제 평가지표를 미리 따져 본 뒤 신청해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제5조
   effective: '2026-11-24'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

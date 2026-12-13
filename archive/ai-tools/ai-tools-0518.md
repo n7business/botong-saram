@@ -3,7 +3,7 @@ id: ai-tools-0518
 domain: ai-tools
 claim: Sonnet 4.6 같은 이전 세대 모델에 메모 기능을 쓰게 한다면 '답하기 전에 메모 파일을 먼저 읽고, 틀린 이유에 대한 추측은 직접
   확인하라'고 지시문에 적어야 하는데, 이 지시만으로 점수가 두 배 가까이 올랐기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

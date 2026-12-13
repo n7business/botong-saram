@@ -3,7 +3,7 @@ id: licensing-0855
 domain: licensing
 claim: 용접·금형 직종 사람을 구하는 제조업 사업주는 고용허가서 발급을 신청할 때, 한국산업인력공단이 현지에서 양성·선발한 뿌리산업 기능인력을
   우선 알선받을 수 있으므로 신청 회차의 안내문에서 대상 국가와 신청 방법을 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-12'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

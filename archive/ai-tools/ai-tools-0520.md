@@ -3,7 +3,7 @@ id: ai-tools-0520
 domain: ai-tools
 claim: 클로드 코드에서 fast mode를 쓸 거라면 대화 중간에 켜지 말고 세션을 시작할 때 켜야 하는데, 처음 켜는 순간 그때까지 쌓인 대화
   전체를 캐시 없이 비싼 fast mode 입력 요금으로 다시 내기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

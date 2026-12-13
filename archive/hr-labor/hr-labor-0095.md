@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 3.3% 사업소득으로 처리하는 프리랜서라도 업무 내용 지정, 사내규정 적용, 지휘·감독, 근무시간·장소 구속, 제3자 대행 불가, 회사
   소유 도구 사용, 손익 위험 미부담, 전속성이 회사 쪽에 있으면 근로자로 인정되어 임금·퇴직금 체불 책임이 생기므로, 사업주는 이 요소들을 점검하고
   프리랜서는 지휘·감독 없이 운영해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.85
 sources:
@@ -43,6 +43,9 @@ law_ref:
   law: 근로기준법
   article: 제2조 제1항 제1호
   effective: '2026-11-06'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 근로자성

@@ -4,7 +4,7 @@ domain: licensing
 claim: E-9 취업교육(2박3일, 16시간)은 업종과 국적에 따라 맡는 기관이 다르다. 제조업·서비스업은 베트남·몽골·태국 출신이면 노사발전재단,
   그 밖의 국가 출신이면 중소기업중앙회가 맡고, 농축산업은 농협중앙회, 어업은 수협중앙회, 건설업은 대한건설협회가 맡는다. 따라서 사업주는 근로자의
   국적과 자기 업종을 보고 인수하러 갈 기관을 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제11조
   effective: '2026-12-09'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

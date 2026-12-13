@@ -3,7 +3,7 @@ id: hr-labor-0104
 domain: hr-labor
 claim: 노동부는 국세청 3.3% 원천세 신고자료 대조, 익명 제보, 구인광고 모니터링으로 가짜 프리랜서 감독 대상을 고르므로, '시급 12,000원,
   3.3% 공제' 같은 알바 공고를 올리면 그것만으로 감독 대상이 될 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제2조 제1항 제1호
   effective: '2026-11-06'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 3.3%

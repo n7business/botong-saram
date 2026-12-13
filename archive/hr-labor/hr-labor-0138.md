@@ -3,7 +3,7 @@ id: hr-labor-0138
 domain: hr-labor
 claim: 상시근로자 5인 이상 사업장에서는 '내일부터 나오지 마세요' 같은 구두 통보도 해고이므로 해고 사유와 시기를 구체적 사실과 함께 서면으로
   미리 알려야 하며, 말로만 통보하면 부당해고로 판단될 가능성이 높다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.9
 sources:
@@ -57,6 +57,9 @@ law_ref:
   law: 근로기준법
   article: 제27조, 제23조 제1항
   effective: '2026-11-07'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 해고

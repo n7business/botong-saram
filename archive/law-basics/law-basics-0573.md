@@ -3,7 +3,7 @@ id: law-basics-0573
 domain: law-basics
 claim: 동업자·조합·협회 같은 단체 내부 분쟁, 법령·정관 유권해석, 강제집행면탈·조세포탈 방법, 행정처분·판결에 대한 탄원성 질의는 대한법률구조공단
   상담이 제한될 수 있으므로, 이런 문제는 처음부터 변호사나 소관기관에 물어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제41조
   effective: '2026-11-28'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 법률상담

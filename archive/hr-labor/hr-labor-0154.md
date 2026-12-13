@@ -3,7 +3,7 @@ id: hr-labor-0154
 domain: hr-labor
 claim: 상시근로자 수는 4대보험 가입자 수나 정규직 수가 아니라 알바·일용직·계약직까지 포함한 연인원을 가동 일수로 나눠 계산해야 하며, 잘못
   세면 5인 이상 의무를 놓칠 수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.9
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 근로기준법 시행령
   article: 제7조의2
   effective: '2025-10-23'
+  revised_note: 2026-12-07 공포 개정이 12-08 시행됨
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 상시근로자수

@@ -3,7 +3,7 @@ id: licensing-0750
 domain: licensing
 claim: 고용허가서를 신청할 때 고용센터 알선 대신 '사업주 근로자 선택'을 고르면, 사업주가 EPS에서 3배수로 알선받은 후보를 직접 면접해
   채용한 뒤 고용센터에서 허가서를 받을 수 있으므로, 직접 면접하고 싶은 사업주는 신청할 때 이 방식을 골라야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-05'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

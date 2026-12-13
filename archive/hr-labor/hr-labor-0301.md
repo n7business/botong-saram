@@ -3,7 +3,7 @@ id: hr-labor-0301
 domain: hr-labor
 claim: 안전관리 업무를 안전관리전문기관에 맡기거나 공사금액 1억~120억 원 미만 건설현장의 산재예방 기술지도를 건설재해예방전문지도기관에 맡기려는
   사업주는, 계약 전에 고용노동부와 한국산업안전보건공단 홈페이지에 공개된 기관별 평가 등급을 확인해 기관을 고를 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.55
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제21조
   effective: '2026-12-02'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산업안전

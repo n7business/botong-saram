@@ -3,7 +3,7 @@ id: ai-tools-0519
 domain: ai-tools
 claim: 클로드 구독 요금제에서 클로드 코드 fast mode를 켜면 요금제 사용량이 남아 있어도 추가 결제인 사용 크레딧에서 바로 빠지므로,
   켜기 전에 크레딧 결제 설정을 확인하고 급한 대화형 작업에만 /fast를 쓴 뒤 끝나면 꺼야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

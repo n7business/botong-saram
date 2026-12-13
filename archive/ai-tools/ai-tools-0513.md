@@ -3,7 +3,7 @@ id: ai-tools-0513
 domain: ai-tools
 claim: AI가 쌓아 둔 메모는 그대로 믿지 말고 주기적으로 원래 작업 기록(대화 기록)과 대조해 고치게 해야 하는데, 처음부터 틀렸거나 상황이
   바뀌어 틀려진 메모를 다음 세션의 AI가 그대로 믿고 같은 실수를 되풀이하기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

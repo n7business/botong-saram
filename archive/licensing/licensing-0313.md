@@ -3,7 +3,7 @@ id: licensing-0313
 domain: licensing
 claim: 사업주는 외국인근로자가 입국 후 15일 안에 취업교육을 받게 해야 하고, 취업교육기간은 근로를 제공한 기간으로 보며 근로계약 효력은 입국한
   날부터 생기므로, 교육기간을 무급으로 처리하면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제11조
   effective: '2026-11-15'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

@@ -3,7 +3,7 @@ id: hr-labor-0244
 domain: hr-labor
 claim: 한파 점검에서 휴게시설은 설치했는지만 보지 않고 작업장 가까이 있는지, 온도·습도·조명·환기가 적정한지, 한파특보 때 직원이 실제로 충분히
   쉴 수 있는지까지 확인하므로, 창고처럼 춥거나 멀리 떨어진 공간을 휴게실로 지정해 두는 것만으로는 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제128조의2
   effective: '2022-08-18'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 휴게시설

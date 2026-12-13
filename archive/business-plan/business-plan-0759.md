@@ -3,7 +3,7 @@ id: business-plan-0759
 domain: business-plan
 claim: 공간정보 분야 우수기술이나 아이디어를 가진 창업기업은 2026-12-13 23:59까지 온라인으로 신청해 선정되면, 판교 글로벌비즈센터
   5층의 공간정보 창업지원센터 6인실(약 9평)에 2027-01-01부터 07-31까지 관리비와 임차료 없이 입주할 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-29'
 last_confirmed: '2026-11-29'
-review_by: null
+review_by: '2026-12-13'
 supersedes: null
 superseded_by: null
 experiment: null

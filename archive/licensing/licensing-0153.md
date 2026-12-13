@@ -3,7 +3,7 @@ id: licensing-0153
 domain: licensing
 claim: E-9 신규 배정에서 어떤 회차의 업종 배정인원보다 신청이 많으면 1회차 잔여분이나 다음 회차 인원을 끌어와 추가 배정한 사례가 있으므로,
   초과 신청으로 탈락한 소수 업종 사업주는 다음 회차 공고에서 추가 배정분을 확인하고 다시 신청해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-09'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

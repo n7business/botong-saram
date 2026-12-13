@@ -3,7 +3,7 @@ id: hr-labor-0202
 domain: hr-labor
 claim: 산업안전보건법 개정으로 2026년 10월 27일부터 '한파'가 공사기간 연장 요청 사유가 되었으므로, 한파 때문에 공사가 늦어진 건설업체는
   무리하게 작업하지 말고 발주자에게 공사기간 연장을 요청해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제70조
   effective: '2026-10-27'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 한파

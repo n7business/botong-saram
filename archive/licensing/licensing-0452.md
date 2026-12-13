@@ -3,7 +3,7 @@ id: licensing-0452
 domain: licensing
 claim: 2026년 5회차 E-9 신규 배정은 11월 23일~27일에 접수하고 11월 30일 20시 기준으로 채점하며, 그때까지 고용허가서 발급신청이
   처리 완료되어 있어야 하므로, 신청하려는 사업주는 내국인 구인노력 기간을 거꾸로 계산해 미리 구인신청을 해 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-22'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

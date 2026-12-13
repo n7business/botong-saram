@@ -3,7 +3,7 @@ id: licensing-0477
 domain: licensing
 claim: 2011년 8월 1일부터 출국만기보험 등의 적용범위가 상시근로자 4인 이하 사업장까지 넓어졌으므로, 직원이 적은 소규모 사업장도 외국인근로자를
   고용하면 출국만기보험에 가입해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제13조
   effective: '2011-08-01'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

@@ -4,7 +4,7 @@ domain: licensing
 claim: 2023년부터 폐기물 수집·운반·처리 및 원료재생업(38), 음식료품 및 담배 중개업(46102), 기타 신선식품 및 단순 가공식품 도매업(46319),
   식육 운반 항공·육상화물취급업(52941)이(일부 직종 한정), 2024년부터 호텔·콘도업과 임업·광업이 E-9 고용허가 허용업종에 추가되었으므로,
   해당 업종 사업주는 회차별 배정계획에서 자기 업종을 확인해 외국인근로자 고용을 신청할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제4조
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

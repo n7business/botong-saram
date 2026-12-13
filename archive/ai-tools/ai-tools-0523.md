@@ -3,7 +3,7 @@ id: ai-tools-0523
 domain: ai-tools
 claim: 클로드 코드에서 '삭제 전에 꼭 물어보기'처럼 반드시 지켜야 하는 규칙은 출력 스타일이나 지시문에만 적지 말고 훅이나 권한 설정으로 걸어야
   하는데, 출력 스타일은 클로드가 따르는 지시일 뿐 강제되지 않기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

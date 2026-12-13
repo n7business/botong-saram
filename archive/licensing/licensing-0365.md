@@ -3,7 +3,7 @@ id: licensing-0365
 domain: licensing
 claim: 2026년 5회차 E-9 신규 외국인력 배정은 2026년 11월 23일(월)부터 27일(금)까지 접수하고 전산 마감일은 11월 30일(월)입니다.
   그러므로 배정을 원하는 사업주는 11월 30일 20시 전에 고용허가서 발급신청이 처리 완료되도록 접수 첫 주에 신청해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-19'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

@@ -3,7 +3,7 @@ id: law-basics-0881
 domain: law-basics
 claim: 고객은 개인정보 열람·정정·삭제·처리정지를 서면, 전자우편, 팩스 등으로 요구할 수 있으므로, 사업자는 이런 요구를 받을 창구를 정해
   처리방침에 알리고 요구를 받으면 지체 없이 조치해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 개인정보 보호법 시행령
   article: 제41조
   effective: '2026-12-11'
+  revised_note: 2026-11-10 개정 시행됨(기준일 2023-09-15 이후)
+  current_effective: '2026-11-10'
 contributor: null
 tags:
 - 개인정보

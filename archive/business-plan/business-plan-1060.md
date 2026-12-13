@@ -3,7 +3,7 @@ id: business-plan-1060
 domain: business-plan
 claim: 임팩트 창업을 하는 여성 창업가는 2026-12-13까지 언더독스 「언더우먼 임팩트 커뮤니티」 6기에 지원할 수 있지만, 15팀만 뽑으므로
   일찍 준비해야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.5
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-11'
 last_confirmed: '2026-12-11'
-review_by: null
+review_by: '2026-12-13'
 supersedes: null
 superseded_by: null
 experiment: null

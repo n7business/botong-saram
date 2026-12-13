@@ -3,7 +3,7 @@ id: licensing-0404
 domain: licensing
 claim: 외국인근로자가 사망하거나 근로계약을 거부하는 등 근로자나 송출국 책임으로 계약을 맺지 못하면 사업주는 사유가 생긴 날부터 7일 안에 고용허가서
   재발급을 신청해 다른 근로자를 고용할 수 있습니다. 다만 사업주 책임인 경우에는 재발급이 안 됩니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: null
   effective: '2026-11-20'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

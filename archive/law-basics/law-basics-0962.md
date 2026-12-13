@@ -3,7 +3,7 @@ id: law-basics-0962
 domain: law-basics
 claim: 직원이나 거래처가 부정한 이익을 얻거나 회사에 손해를 입힐 목적으로 영업비밀을 빼내거나 쓰거나 남에게 누설하면 부정경쟁방지법 제18조의
   형사처벌 대상이 되며, 피해 기업은 지식재산처 특별사법경찰에 신고할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 부정경쟁방지 및 영업비밀보호에 관한 법률
   article: 제18조
   effective: '2026-12-13'
+  revised_note: 2025-10-01 공포 개정이 2026-05-28 시행됨(기준일 2018-07-18 이후). 2027-03-16 시행예정
+    개정 있음
+  current_effective: '2026-05-28'
 contributor: null
 tags:
 - 영업비밀

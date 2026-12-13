@@ -3,7 +3,7 @@ id: licensing-0279
 domain: licensing
 claim: 2014년부터 외국인근로자 고용변동신고와 근로개시신고는 고용노동부와 법무부 사이에 일원화됐으므로, 사업주는 고용센터(고용24)에 한 번
   신고하면 출입국관서에 같은 신고를 따로 하지 않아도 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제17조
   effective: '2014-06-30'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

@@ -3,7 +3,7 @@ id: licensing-0876
 domain: licensing
 claim: E-9 신규 외국인력 배정 점수는 전산 마감일 20시를 기준으로 매기고, 그때까지 고용허가서 발급신청이 처리 완료돼 있어야 하므로, 신규
   배정을 받으려는 사업주는 접수 기간 안에 신청을 마치고 마감일 저녁 전에 처리 완료 상태인지 확인해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-13'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

@@ -4,7 +4,7 @@ domain: licensing
 claim: 2026년 5회차 E-9 신규 외국인력 배정 결과는 12월 11일(금) 14시·16시에 문자로 발표되고, 고용허가서는 제조업·광업이 12월
   14일(월)~16일(수), 건설·농축산·임업·어업·서비스업 등 소수 업종이 12월 17일(목)~21일(월)에 발급되므로, 신청한 사업주는 결과
   문자를 받으면 업종별 발급 기간 안에 허가서를 받아야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-09'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

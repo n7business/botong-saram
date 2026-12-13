@@ -3,7 +3,7 @@ id: licensing-0234
 domain: licensing
 claim: 미성년자는 원칙적으로 소송능력이 없지만 자기 노무에 대한 임금은 법정대리인 없이 혼자 소송으로 청구할 수 있으므로, 미성년 아르바이트생을
   고용한 사업주는 부모 동의가 없으면 임금 소송을 당하지 않는다고 보면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 근로기준법
   article: 제68조
   effective: '2026-11-12'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 미성년자

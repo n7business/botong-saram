@@ -3,7 +3,7 @@ id: licensing-0780
 domain: licensing
 claim: E-9 근로계약을 맺는 과정에서 사용자와 구직자의 근로조건이 맞지 않거나 구직자 정보가 틀렸으면 한국산업인력공단의 확인을 받아 근로계약서를
   정정한 뒤 확정하므로, 사업주는 조건이 어긋나면 계약을 포기하지 말고 공단에 정정을 요청하면 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제9조
   effective: '2026-12-09'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

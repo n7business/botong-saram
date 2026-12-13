@@ -3,7 +3,7 @@ id: licensing-0813
 domain: licensing
 claim: 취업활동기간이 끝나는 E-9 근로자를 계속 쓰려면 재고용 허가를 만료일 7일 전까지 신청해야 하므로, 숙련된 외국인 직원을 붙잡고 싶은
   사업주는 만료일을 미리 확인해 그 전에 재고용을 신청해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제18조의2
   effective: '2011-08-01'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

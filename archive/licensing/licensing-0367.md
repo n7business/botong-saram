@@ -3,7 +3,7 @@ id: licensing-0367
 domain: licensing
 claim: 고용허가서 발급을 신청할 때 사업주는 고용센터 알선과 사업주 직접 선택 가운데 하나를 고를 수 있습니다. 직접 선택을 고르면 EPS 홈페이지에서
   3배수로 알선된 외국인근로자를 직접 면접해 채용할 수 있으므로, 면접으로 사람을 고르고 싶은 사업주는 이 방식을 택해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-19'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

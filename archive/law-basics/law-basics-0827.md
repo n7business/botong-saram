@@ -3,7 +3,7 @@ id: law-basics-0827
 domain: law-basics
 claim: 제품을 만들거나 공급하는 사업자가 온라인 판매 대리점에 최저판매가를 정해 알리고 지키도록 강제하면, 공정거래법 제46조가 금지하는 재판매가격유지행위로
   시정명령과 과징금을 받을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제46조
   effective: '2021-12-30'
+  revised_note: 2026-10-02 판까지 여러 차례 개정 시행됨(기준일 2021-12-30 이후). 2027년 시행예정 개정 있음
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 재판매가격유지

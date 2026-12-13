@@ -4,7 +4,7 @@ domain: licensing
 claim: 외국인근로자를 고용하려는 사업주는 먼저 관할 고용센터에 내국인 구인신청을 하고 업종에 관계없이 7일 동안 내국인 구인노력을 해야 합니다.
   다만 최근 2개월 안에 신문·방송·생활정보지 같은 매체로 3일 이상 구인했다면 이 기간이 3일로 줄어드므로, 고용허가를 서두르는 사업주는 매체
   구인 기록을 미리 남겨 두는 것이 좋습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -28,6 +28,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제6조
   effective: '2026-11-20'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

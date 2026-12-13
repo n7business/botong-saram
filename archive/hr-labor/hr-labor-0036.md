@@ -3,7 +3,7 @@ id: hr-labor-0036
 domain: hr-labor
 claim: 기간제·단시간 등 비정규직 직원을 쓰는 사업주는 노사발전재단 차별개선센터(☎1588-2089)에서 고용차별 진단·상담·교육을 무료로 받아
   정규직과의 임금·복리후생 차별 소지를 미리 점검할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 기간제 및 단시간근로자 보호 등에 관한 법률
   article: 제8조
   effective: '2026-11-03'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 비정규직

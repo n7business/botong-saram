@@ -3,7 +3,7 @@ id: hr-labor-0149
 domain: hr-labor
 claim: 노동청 출석 요구에 연락 없이 나가지 않으면 500만원 이하 과태료와 체포영장 발부까지 갈 수 있고 직원 진술과 자료만으로 판단되며,
   벌금을 내도 체불임금 지급 의무는 남으므로 날짜가 안 되면 전화해 조정해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.9
 sources:
@@ -32,6 +32,9 @@ law_ref:
   law: 근로기준법
   article: 제13조, 제116조 제2항 제1호
   effective: '2026-10-08'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 노동청

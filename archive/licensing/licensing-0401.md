@@ -3,7 +3,7 @@ id: licensing-0401
 domain: licensing
 claim: 외국인 고용허가 신청은 내국인 구인노력 기간이 끝난 뒤 3개월 안에 해야 하므로, 이 기한을 넘긴 사업주는 내국인 구인신청부터 다시 해야
   할 수 있습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-20'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

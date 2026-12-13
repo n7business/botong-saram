@@ -3,7 +3,7 @@ id: licensing-0275
 domain: licensing
 claim: 외국인근로자 출국만기보험의 매월 보험료나 신탁금을 3회 이상 연체하면 과태료 대상이므로, E-9·H-2 근로자를 고용한 사업주는 보험료를
   자동이체로 걸어 두고 연체가 쌓이지 않게 관리해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제13조, 제32조
   effective: '2026-11-14'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

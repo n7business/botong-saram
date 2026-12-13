@@ -3,7 +3,7 @@ id: ai-tools-0521
 domain: ai-tools
 claim: 클로드 코드 플러그인은 켜 두기만 해도 쓰지 않는 세션에서까지 스킬 이름과 설명이 매번 컨텍스트에 들어가 사용량을 차지하므로, 잘 쓰지
   않는 플러그인은 /plugin에서 꺼 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

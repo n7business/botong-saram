@@ -3,7 +3,7 @@ id: hr-labor-0203
 domain: hr-labor
 claim: 건설현장의 산업안전보건관리비로 쉼터 설치, 난방기기 임대, 방한장갑·발열조끼 같은 한랭질환 예방 설비·용품을 살 수 있으므로, 건설업체는
   한파 대비 비용을 따로 부담하기 전에 산업안전보건관리비 사용을 먼저 검토해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제72조
   effective: '2026-11-15'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 한파

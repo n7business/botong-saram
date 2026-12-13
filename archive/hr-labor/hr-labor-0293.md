@@ -3,7 +3,7 @@ id: hr-labor-0293
 domain: hr-labor
 claim: 0시부터 4시까지 초심야 시간대에 반복해서 일하는 직원에게는 추가 휴게·휴식을 주거나, 보상휴가제로 초심야 작업에 상응하는 휴가에 더해
   추가 휴가를 주라는 것이 고용노동부 권고이며, 보상휴가제를 쓰려면 근로자대표와 서면으로 합의해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 근로기준법
   article: 제57조
   effective: '2026-11-30'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 초심야

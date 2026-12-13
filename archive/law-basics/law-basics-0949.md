@@ -3,7 +3,7 @@ id: law-basics-0949
 domain: law-basics
 claim: 국가법령정보센터의 법령정보는 참고자료일 뿐 법적 효력이 없고 공식 효력은 관보 등에 있으므로, 법령 내용이 결정적인 다툼에서는 관보에
   공포된 내용으로 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 법령정보의 관리 및 제공에 관한 법률
   article: 제8조
   effective: '2026-12-13'
+  revised_note: 2026-05-12 공포 개정이 11-13 시행됨
+  current_effective: '2026-11-13'
 contributor: null
 tags:
 - 법령정보

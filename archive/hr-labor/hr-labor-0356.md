@@ -3,7 +3,7 @@ id: hr-labor-0356
 domain: hr-labor
 claim: 추운 날 밖에서 일하는 직원을 두는 사업주는 고용노동부의 「한파 안전 5대 기본수칙」(따뜻한 옷, 따뜻한 쉼터, 따뜻한 물, 작업시간대
   조정, 119 신고)을 지켜야 하며, 현장 휴게시설에 난방장치가 없으면 점검에서 개선 지시를 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제128조의2
   effective: '2022-08-18'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 한파

@@ -3,7 +3,7 @@ id: licensing-0276
 domain: licensing
 claim: 외국인근로자가 받는 출국만기보험 일시금이 퇴직금보다 적으면 사업주가 그 차액을 따로 줘야 하므로, 보험에 가입해 두었다고 퇴직금 정산이
   끝났다고 보면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제13조
   effective: '2026-11-14'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

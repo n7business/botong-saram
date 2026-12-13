@@ -3,7 +3,7 @@ id: hr-labor-0003
 domain: hr-labor
 claim: 특별연장근로 인가를 반복해서 받은 사업장은 노동·산업안전 합동점검을 받으므로 인가받은 시간 한도를 지키고 건강검진·휴식 등 건강보호조치
   이행 기록을 남겨야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 근로기준법
   article: 제53조제4항·제7항
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 특별연장근로

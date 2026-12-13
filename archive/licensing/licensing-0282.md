@@ -3,7 +3,7 @@ id: licensing-0282
 domain: licensing
 claim: 농업·축산업용 외국인근로자 표준근로계약서가 따로 있으므로, 농축산업 사업주는 제조업 등 일반 서식이 아니라 농축산업 서식으로 근로계약을
   맺어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제9조
   effective: '2015-10-22'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

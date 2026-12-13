@@ -3,7 +3,7 @@ id: licensing-0878
 domain: licensing
 claim: E-9 신규 배정에 합격한 뒤 고용허가서 발급 기간은 제조업·광업이 먼저 3~5일, 건설·농축산·어업·서비스업 등 소수 업종이 그 다음
   3~5일로 따로 정해져 있으므로, 합격 문자를 받은 사업주는 자기 업종 발급 기간을 확인해 그 안에 고용허가서를 발급받아야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-13'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

@@ -4,7 +4,7 @@ domain: licensing
 claim: E-9 신규 외국인력 배정 규모는 회차마다 크게 다르고(2026년 제조업 4회차 9,020명 → 5회차 4,510명, 서비스업은 두 회차
   모두 140명) 탄력배정분은 분기별 신청 현황을 보고 따로 배정하므로, 사업주는 신청하기 전에 해당 회차 공지에서 자기 업종 배정 규모부터 확인해야
   한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -28,6 +28,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-12'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

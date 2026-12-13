@@ -3,7 +3,7 @@ id: licensing-0280
 domain: licensing
 claim: 사용자의 부당한 처우는 외국인근로자의 사업장 변경 사유에 해당하고 이 경우 근로자의 변경 횟수에도 넣지 않으므로, 사업주는 처우 문제로
   E-9 근로자가 다른 사업장으로 떠날 수 있다는 점을 알고 노무를 관리해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제25조
   effective: '2026-11-14'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

@@ -3,7 +3,7 @@ id: hr-labor-0198
 domain: hr-labor
 claim: 사업주 1명이 사업장을 2개 이상으로 나눠 각각 5인 미만으로 보이게 하는 '사업장 쪼개기'는 노동부가 탈법 행위로 보고 기획감독 대상으로
   삼으므로, 법정 수당을 피하려고 사업자등록을 나누는 방식은 쓰면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 근로기준법
   article: 제11조
   effective: '2026-11-15'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 사업장쪼개기

@@ -3,7 +3,7 @@ id: licensing-0885
 domain: licensing
 claim: 환경 분쟁의 알선·조정과 국가인권위원회 진정은 민원처리법이 아니라 환경분쟁조정법과 국가인권위원회법의 절차를 따르므로, 이웃 공장과의 소음·악취
   분쟁이나 직장 내 차별 진정 문제를 겪는 사업자는 국민신문고 민원이 아니라 해당 기관에 정식으로 신청해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: null
   effective: '2026-12-13'
+  revised_note: 2026-06-02 공포 개정이 12-03 시행됨
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 환경분쟁조정

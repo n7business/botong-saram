@@ -3,7 +3,7 @@ id: licensing-0027
 domain: licensing
 claim: 사업주의 고용허가 온라인 신청 서비스는 EPS(eps.go.kr)에서 고용24(work24.go.kr)로 통합됐으므로, 사업주는 고용24에서
   고용허가서 발급 신청을 해야 하고 EPS는 외국인근로자용 서비스만 남아 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

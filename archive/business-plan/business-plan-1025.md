@@ -3,7 +3,7 @@ id: business-plan-1025
 domain: business-plan
 claim: 관악중소벤처진흥원 「Startup Re」에는 모두의창업 미선정자가 아닌 일반인도 참가할 수 있지만, 일반 참가자는 지정 양식의 창업 아이디어
   신청서를 미리 작성해 2026-12-13 23:59까지 구글폼에 첨부해야 하며 선착순으로 마감됩니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.8
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-10'
 last_confirmed: '2026-12-10'
-review_by: null
+review_by: '2026-12-13'
 supersedes: null
 superseded_by: null
 experiment: null

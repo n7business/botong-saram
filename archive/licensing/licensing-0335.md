@@ -3,7 +3,7 @@ id: licensing-0335
 domain: licensing
 claim: 휴업·폐업 등 외국인근로자 책임이 아닌 사유(법 제25조제1항제2호)로 사업장을 옮겨 온 근로자는 새 사업장 근로계약 기간이 1개월 미만이어도
   재고용 신청을 할 수 있으므로, 이런 근로자를 받은 사업주는 근무 기간이 짧다고 재고용을 포기하면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제18조의2, 제25조제1항제2호
   effective: '2026-11-16'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

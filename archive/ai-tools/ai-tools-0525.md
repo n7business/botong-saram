@@ -3,7 +3,7 @@ id: ai-tools-0525
 domain: ai-tools
 claim: 내 컴퓨터에 설치한 클로드 코드 플러그인은 claude.ai/code 같은 클라우드 세션에서 불러오지 않으므로, 웹에서도 같은 플러그인을
   쓰려면 클라우드 세션 쪽에 따로 설정해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0517
 domain: ai-tools
 claim: 클로드 코드의 자동 메모리 파일 MEMORY.md는 세션마다 앞부분 200줄(또는 25KB)만 읽히므로, 내용을 그 안에 다 적지 말고
   무엇이 어느 파일에 있는지 알려 주는 목차로만 써야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

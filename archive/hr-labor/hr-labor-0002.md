@@ -2,7 +2,7 @@
 id: hr-labor-0002
 domain: hr-labor
 claim: 서울 성동구(성수동 일대) 소재 사업장은 이번 기획감독의 집중점검 지역이므로 성동구 사업자는 근로시간·수당 기록을 우선 점검해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -21,6 +21,9 @@ law_ref:
   law: 근로기준법
   article: 제56조
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 근로감독

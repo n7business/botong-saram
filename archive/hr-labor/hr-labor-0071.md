@@ -3,7 +3,7 @@ id: hr-labor-0071
 domain: hr-labor
 claim: 사업주가 '다른 회사 알아봐라'고 권유하고 직원이 동의해 나가면 권고사직(합의퇴사)이지만, 직원이 계속 일하겠다고 거부하는데도 '언제부터
   나오지 마라'고 강제로 끝내면 그 순간 해고가 되므로 거부 즉시 해고 절차(정당한 이유·서면통지)를 갖추거나 권유를 철회해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -32,6 +32,9 @@ law_ref:
   law: 근로기준법
   article: 제23조·제27조
   effective: '2007-07-01'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 권고사직

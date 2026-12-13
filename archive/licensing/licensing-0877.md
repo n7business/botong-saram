@@ -3,7 +3,7 @@ id: licensing-0877
 domain: licensing
 claim: E-9 신규 배정 접수 기간은 회차마다 크게 달라 2026년 4회차는 약 2주(9/14~9/29)였지만 5회차는 5일(11/23~11/27)뿐이었으므로,
   외국인 고용을 계획하는 사업주는 회차 공지가 올라오면 바로 접수 기간부터 확인해 신청 준비를 앞당겨야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-13'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

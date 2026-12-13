@@ -3,7 +3,7 @@ id: hr-labor-0067
 domain: hr-labor
 claim: 퇴사자의 월급·퇴직금·미사용 연차수당은 후임을 못 구했거나 인수인계를 안 했더라도 퇴사일부터 14일 안에 지급해야 하며, 넘기면 연 20%
   지연이자가 붙고 그 자체로 임금체불이 된다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.9
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제36조
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 금품청산

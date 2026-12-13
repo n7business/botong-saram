@@ -3,7 +3,7 @@ id: hr-labor-0080
 domain: hr-labor
 claim: 하청업체 직원을 자기 직원처럼 노무대장에 올리거나 허위 체불 신고로 간이대지급금을 타게 하면, 사업주는 받은 금액 전액 환수에 5배 이하
   추가 징수와 3년 이하 징역 또는 3천만원 이하 벌금을 받을 수 있으므로 공사대금 정리 수단으로 대지급금을 쓰면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 임금채권보장법
   article: 제14조, 제28조 제1항
   effective: '2026-08-20'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 대지급금

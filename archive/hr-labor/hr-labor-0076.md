@@ -3,7 +3,7 @@ id: hr-labor-0076
 domain: hr-labor
 claim: 근로자가 1명뿐이거나 하루만 일한 단기 근무자라도 임금을 줄 때마다 임금총액·구성항목·계산방법·공제내역이 적힌 임금명세서를 서면이나 전자문서로
   교부해야 하며, 근무표나 구두 확인으로는 대신할 수 없고 교부하지 않은 달마다 과태료 대상이 된다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -32,6 +32,9 @@ law_ref:
   law: 근로기준법
   article: 제48조 제2항
   effective: '2021-11-19'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 임금명세서

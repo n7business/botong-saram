@@ -4,7 +4,7 @@ domain: business-plan
 claim: 대기업과 협업하거나 PoC를 해 보고 싶은 경기도 예비창업자와 스타트업 임직원은 2026-12-13 18:00까지 온라인으로 신청하면,
   12월 15일 10:00~11:30 부천 경기창업혁신공간 서부권에서 열리는 「스담스담」 5회차에 무료로 참가해 LG SUPERSTART의 스타트업
   선정 기준과 협업 제안 전략을 들을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.8
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-06'
 last_confirmed: '2026-12-06'
-review_by: null
+review_by: '2026-12-13'
 supersedes: null
 superseded_by: null
 experiment: null

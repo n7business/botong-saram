@@ -3,7 +3,7 @@ id: licensing-0332
 domain: licensing
 claim: E-9 신규 배정 점수제는 회차마다 전산 마감일 20시를 기준으로 채점하고 그때까지 고용허가서 발급신청이 처리 완료된 사업장만 채점하므로,
   사업주는 접수 기간 마지막 날에 신청하지 말고 전산 마감일 전에 처리 완료 상태인지 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-16'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

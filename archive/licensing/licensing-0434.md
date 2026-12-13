@@ -3,7 +3,7 @@ id: licensing-0434
 domain: licensing
 claim: 2024년부터 호텔·콘도업과 임업·광업에도 일반 고용허가제(E-9)가 새로 허용됐으므로, 이 업종 사업자는 외국인 인력을 쓸 수 없는
   업종이라고 단정하지 말고 E-9 고용허가를 검토할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-10'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

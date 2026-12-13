@@ -3,7 +3,7 @@ id: business-plan-0761
 domain: business-plan
 claim: 서울소셜벤처허브 2027년 1차 입주는 소셜벤처기업 판별결과 통지서를 가진 창업 7년 이내 법인(신산업은 10년 이내)만 2026-12-13
   23:59까지 스타트업플러스에서 신청할 수 있고, 예비창업자와 개인사업자는 신청할 수 없습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-29'
 last_confirmed: '2026-11-29'
-review_by: null
+review_by: '2026-12-13'
 supersedes: null
 superseded_by: null
 experiment: null

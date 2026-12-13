@@ -3,7 +3,7 @@ id: licensing-0278
 domain: licensing
 claim: 취업활동기간 3년이 끝나는 E-9 외국인근로자를 출국 없이 같은 사업장에서 2년 더 쓰려면 사업주는 늦어도 취업활동기간 만료 7일 전까지
   재고용 허가를 신청해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제18조의2
   effective: '2011-08-01'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

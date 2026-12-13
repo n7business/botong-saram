@@ -4,7 +4,7 @@ domain: business-plan
 claim: 「2차 모두의 창업 프로젝트」 아이디어 심사에서 떨어진 사람은 2026-12-13 23:59까지 구글폼만 내면 관악중소벤처진흥원 「Startup
   Re」에 참가해 생성형 AI 실습과 1:1 전문가 멘토링으로 아이디어 신청서를 보완할 수 있지만, 12월 15일 10:00~17:10 교육에 처음부터
   끝까지 참석할 수 있어야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

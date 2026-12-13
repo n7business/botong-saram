@@ -3,7 +3,7 @@ id: ai-tools-0516
 domain: ai-tools
 claim: AI용 문서 위키는 여러 문서의 내용을 합치거나 계산해야 답이 나오는 업무에 만들어야 하고, 답이 문서 한 곳에 그대로 있는 업무라면
   위키를 만들어도 효과가 거의 없으므로 검색만 써도 된다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

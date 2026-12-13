@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 6개월 동안 0~5시를 포함해 8시간 이어지는 야간작업을 월평균 4회 이상 하거나, 22~6시 사이 작업을 월평균 60시간 이상 하는
   직원은 산업안전보건법상 특수건강진단 대상이므로, 야간 근무자를 두는 사업주는 직원별 야간 근무시간을 기록해 대상 여부를 확인하고 특수건강진단을
   받게 해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 산업안전보건법
   article: 제130조
   effective: '2026-11-30'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 야간노동

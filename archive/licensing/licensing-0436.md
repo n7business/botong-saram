@@ -3,7 +3,7 @@ id: licensing-0436
 domain: licensing
 claim: 출국만기보험의 월 보험료를 3회 이상 연체한 사업주에게는 과태료가 부과되므로, 외국인근로자를 고용한 사업주는 출국만기보험 보험료를 자동이체로
   걸어 두고 연체하지 말아야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제13조, 제32조
   effective: '2026-11-21'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 고용허가제

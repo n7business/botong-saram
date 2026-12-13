@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 고용노동부는 2026년 11월 23일부터 12월 4일까지 한랭질환 사전점검 기간을 둔 뒤 12월 7일부터 18일까지 건설현장·폐기물처리장
   같은 옥외작업 사업장을 집중점검하고, 법 위반이 나오면 바로 과태료를 매기므로, 옥외작업 사업장은 12월 4일 전에 「한랭질환 예방 및 휴게시설
   사전점검표」로 스스로 점검하고 부족한 점을 고쳐 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 산업안전보건법
   article: 제39조
   effective: '2026-11-23'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 한파

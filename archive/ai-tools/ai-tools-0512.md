@@ -3,7 +3,7 @@ id: ai-tools-0512
 domain: ai-tools
 claim: AI에게 메모를 남기게 할 때는 화면이나 시스템에서 언제든 다시 확인할 수 있는 현재 상태까지 적게 하지 말고, 직접 알아낸 전략·계획·검증한
   규칙만 남기게 해야 하는데, 모든 것을 기록한 AI는 낡은 메모를 뒤지느라 정작 일을 하지 못했기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

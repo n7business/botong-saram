@@ -3,7 +3,7 @@ id: licensing-0532
 domain: licensing
 claim: 외국인 고용허가를 받으려면 신청일 현재 고용보험과 산재보험에 가입되어 있어야 하므로(적용 제외 사업장은 예외), 보험 가입을 미뤄 온
   소규모 사업주는 고용허가 신청 전에 두 보험부터 가입해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-25'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

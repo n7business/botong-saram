@@ -3,7 +3,7 @@ id: licensing-0787
 domain: licensing
 claim: 국민신문고 민원은 인허가 서류 발급 신청 같은 정형화된 서식 민원이 아니라 질의·건의·고충민원을 주로 처리하므로, 영업신고나 허가 신청
   자체는 국민신문고가 아니라 정부24나 담당기관의 정식 서식으로 내야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: null
   effective: '2026-12-09'
+  revised_note: 2026-06-02 공포 개정이 12-03 시행됨
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

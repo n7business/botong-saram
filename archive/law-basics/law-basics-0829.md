@@ -3,7 +3,7 @@ id: law-basics-0829
 domain: law-basics
 claim: 온라인으로 제품을 파는 소규모 대리점이 공급업체에게서 최저판매가를 지키라는 요구와 납품 중단 압박을 받았다면, 이는 대리점의 자유로운
   의사에 반한 위법한 재판매가격유지행위일 수 있으므로 공정위 상담(1670-0007)이나 신고를 검토할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제46조
   effective: '2021-12-30'
+  revised_note: 2026-10-02 판까지 여러 차례 개정 시행됨(기준일 2021-12-30 이후). 2027년 시행예정 개정 있음
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 재판매가격유지

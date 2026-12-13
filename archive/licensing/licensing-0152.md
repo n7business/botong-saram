@@ -3,7 +3,7 @@ id: licensing-0152
 domain: licensing
 claim: E-9 신규 배정에서 업종별 고용허가서 발급 기간 안에 허가서를 받지 못한 사업장은 별도 지연 발급 안내 SMS를 받은 다음 날 지연
   발급을 받게 되므로, 발급 기간을 놓쳤으면 지연 발급 SMS 일정을 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-09'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

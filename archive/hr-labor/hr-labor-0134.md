@@ -3,7 +3,7 @@ id: hr-labor-0134
 domain: hr-labor
 claim: 정직원·알바·일용직·계약직 모두 하루만 일하더라도 첫 출근 날 근로계약서를 써서 사본을 직원에게 줘야 하며, 쓰지 않거나 사본을 주지
   않으면 사업주가 근로기준법 위반으로 500만 원 이하 벌금 대상이 될 수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.9
 sources:
@@ -32,6 +32,9 @@ law_ref:
   law: 근로기준법
   article: 제17조 제2항, 제114조 제1호
   effective: '2026-11-07'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 근로계약서

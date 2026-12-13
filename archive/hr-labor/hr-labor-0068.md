@@ -3,7 +3,7 @@ id: hr-labor-0068
 domain: hr-labor
 claim: 2027년 최저임금은 시급 10,700원(주 40시간 기준 월 2,236,300원)이므로, 시급 10,700원 미만 직원이나 기본급·직책수당·식대
   합계가 월 2,236,300원 미만인 월급제 직원은 2027년 1월부터 급여를 올려야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 최저임금법
   article: 제6조
   effective: '2027-01-01'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨(시행령도 12-08)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 최저임금

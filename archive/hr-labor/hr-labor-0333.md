@@ -3,7 +3,7 @@ id: hr-labor-0333
 domain: hr-labor
 claim: 최저임금위원회가 의결한 2027년도 최저임금안은 시간급 10,700원이므로, 직원 수와 관계없이 사람을 쓰는 사업주는 2027년 1월
   1일 급여분부터 모든 직원의 시급 환산액이 10,700원 이상인지 확인하고 근로계약서와 급여를 바꿔야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -42,6 +42,8 @@ law_ref:
   law: 최저임금법
   article: 제6조
   effective: '2027-01-01'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨(시행령도 12-08)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 최저임금

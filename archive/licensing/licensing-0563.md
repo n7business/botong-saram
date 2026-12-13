@@ -3,7 +3,7 @@ id: licensing-0563
 domain: licensing
 claim: 외국인근로자가 취업교육을 받는 동안 사업주는 출국만기보험(퇴직금 대체)과 임금체불 보증보험에 가입해야 하므로, 사업주는 인수 전에 두
   보험 가입을 마치고 보험료를 인건비 예산에 넣어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제13조, 제23조
   effective: '2026-11-28'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 출국만기보험

@@ -4,7 +4,7 @@ domain: licensing
 claim: 2026년 5회차 E-9 신규 배정 결과 문자는 합격 사업장뿐 아니라 대기 사업장에도 가고, 업종별 발급 기간이 끝난 뒤 12월 22일(화)에
   지연 발급 안내 문자를 보내 12월 23일(수)에 지연 고용허가서를 발급하므로, 대기 통보를 받은 사업주는 포기하지 말고 이 일정에 맞춰 문자와
   발급 여부를 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-11'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

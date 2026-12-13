@@ -3,7 +3,7 @@ id: licensing-0180
 domain: licensing
 claim: E-9 회차별 배정계획 공고의 업종별 인원 외에 탄력배정분이 따로 있고 분기별 신청 현황 등을 고려해 배정되므로, 공고된 업종 배정 인원만
   보고 해당 연도 배정 가능성을 판단하면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-11-10'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9

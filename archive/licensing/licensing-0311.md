@@ -3,7 +3,7 @@ id: licensing-0311
 domain: licensing
 claim: 외국인근로자와 맺은 근로계약을 갱신하면 사업주는 늦어도 계약만료일 7일 전까지 고용허가 유효기간 연장허가를 신청해야 하므로, 만료 직전까지
   미루면 근로자의 체류기간 연장에도 차질이 생긴다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제9조
   effective: '2026-11-15'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

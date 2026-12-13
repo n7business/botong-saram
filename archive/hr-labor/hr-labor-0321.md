@@ -3,7 +3,7 @@ id: hr-labor-0321
 domain: hr-labor
 claim: 회사가 그만두라고 권했을 때 직원이 사직서에 서명하고 동의하면 권고사직이지만, 직원이 거부했는데도 회사가 일방적으로 근로관계를 끝내면
   해고가 되어 부당해고 구제신청 대상이 되므로, 권고사직으로 처리하려면 직원의 동의를 서면으로 받아 두어야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제23조
   effective: '2026-12-06'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 권고사직

@@ -3,7 +3,7 @@ id: ai-tools-0511
 domain: ai-tools
 claim: AI에게 기억 메모 폴더를 맡길 때는 '실패한 것만 적어라'처럼 무엇을 적을지 정해 주지 말고 메모 폴더가 무엇에 쓰이는지만 알려 줘야
   하는데, 최신 모델은 고정 규칙을 주면 메모로 얻던 성능 향상을 상당 부분 잃었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

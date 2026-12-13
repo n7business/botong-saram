@@ -4,7 +4,7 @@ domain: business-plan
 claim: ICT·AI·빅데이터 같은 4차산업 분야에서 창업 3년 이하이거나 예비창업자인 만 39세 이하 대표는 2026-12-13 23:00까지
   온라인으로 신청하면 2027년 1~12월 송파ICT청년창업지원센터(서울 송파구 가락동)에 입주할 수 있고, 사용료는 개별사무실이 1인당 월 6만
   원, 개방사무실이 1인당 월 4만 원이다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-21'
 last_confirmed: '2026-11-21'
-review_by: null
+review_by: '2026-12-13'
 supersedes: null
 superseded_by: null
 experiment: null

@@ -3,7 +3,7 @@ id: hr-labor-0152
 domain: hr-labor
 claim: 노동청 조사에는 기억이나 말로만 대응하지 말고, 진정 요지별로 경위·증거(근로계약서·임금명세서·임금대장·이체내역·퇴직금 산정내역)와 원하는
   결과를 정리한 의견서를 미리 준비해 가야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -32,6 +32,9 @@ law_ref:
   law: 근로기준법
   article: 제42조, 제48조, 제116조 제2항 제2호
   effective: '2026-10-08'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 노동청

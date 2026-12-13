@@ -3,7 +3,7 @@ id: law-basics-0800
 domain: law-basics
 claim: 계약이 해지·종료되는 달에는 판매장려금을 주지 않는다는 조항을 계약서에 넣어 두어도, 그달에도 계약은 유효하므로 공정거래법상 부당한 거래조건이
   될 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제45조 제1항 제6호
   effective: '2026-12-09'
+  revised_note: 2026-10-02 판까지 여러 차례 개정 시행됨(기준일 2021-12-30 이후). 2027년 시행예정 개정 있음
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 대리점

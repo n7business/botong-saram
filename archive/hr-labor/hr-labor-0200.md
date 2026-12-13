@@ -3,7 +3,7 @@ id: hr-labor-0200
 domain: hr-labor
 claim: 2026년 11월 15일부터 2027년 3월 15일까지는 한파 안전 대책기간이므로, 옥외작업이 있는 사업장은 한파특보가 발령되면 추운
   새벽 시간대를 피해 작업시간을 조정하고 따뜻한 옷·쉼터·물을 제공하는 '한파 안전 5대 기본수칙'을 지켜야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 산업안전보건법
   article: 제39조
   effective: '2026-11-15'
+  revised_note: 2026-04-07 공포 개정이 12-08 시행됨. 2027년 시행예정 개정 3건 있음
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 한파

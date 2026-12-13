@@ -3,7 +3,7 @@ id: hr-labor-0171
 domain: hr-labor
 claim: 상시근로자 5인 이상 사업장에서 해고된 직원은 해고된 날부터 3개월 안에 노동위원회에 부당해고 구제신청을 할 수 있으므로, 사업주는 해고
   뒤 한 달쯤 지났다고 끝난 일로 보면 안 되고 그 기간 동안 해고 관련 서면·기록을 보관하며 대응을 준비해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.85
 sources:
@@ -37,6 +37,9 @@ law_ref:
   law: 근로기준법
   article: 제28조
   effective: '2026-11-09'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 부당해고

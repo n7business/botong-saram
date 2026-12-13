@@ -3,7 +3,7 @@ id: licensing-0564
 domain: licensing
 claim: 2021년부터 처음 고용허가를 받은 사용자는 사용자교육을 의무로 받아야 하므로, 외국인을 처음 고용하는 사업주는 고용허가서를 받은 뒤
   사용자교육 이수 일정을 따로 챙겨야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제11조의3
   effective: '2026-11-28'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 사용자교육

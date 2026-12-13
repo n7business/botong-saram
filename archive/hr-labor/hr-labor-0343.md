@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 직원의 의료비를 이유로 퇴직금 중간정산을 해 주려면 직원 본인·배우자·부양가족이 6개월 이상 요양해야 하는 질병이나 부상이어야 하고,
   직원이 소득세법 시행령 제118조의5가 정한 의료비를 본인 연간 임금총액의 12.5%를 넘게 부담했어야 하므로, 이 요건을 확인하지 않고 정산해
   주면 안 된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 근로자퇴직급여 보장법 시행령
   article: 제3조제1항제3호
   effective: '2026-12-08'
+  revised_note: 2026-03-24 개정 시행됨(기준일 2022-04-14 이후)
+  current_effective: '2026-03-24'
 contributor: null
 tags:
 - 퇴직금

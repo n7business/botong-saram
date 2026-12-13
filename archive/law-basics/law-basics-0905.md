@@ -3,7 +3,7 @@ id: law-basics-0905
 domain: law-basics
 claim: 온라인으로 만 14세 미만 아동의 법정대리인 동의를 받을 때는 법정대리인이 사이트에서 동의를 표시하게 하고, 그 동의 표시를 확인했다는
   사실을 법정대리인의 휴대전화 문자로 알리는 방법으로 확인할 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 개인정보 보호법 시행령
   article: 제17조의2
   effective: '2026-12-12'
+  revised_note: 2026-11-10 개정 시행됨(기준일 2023-09-15 이후)
+  current_effective: '2026-11-10'
 contributor: null
 tags:
 - 개인정보

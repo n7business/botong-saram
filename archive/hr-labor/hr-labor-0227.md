@@ -3,7 +3,7 @@ id: hr-labor-0227
 domain: hr-labor
 claim: 상시 5인 이상 사업장에서 공휴일에 일을 시키고 다른 날 쉬게 하려면 근로자대표와 서면으로 합의하고 바꿀 휴일을 미리 특정해 알려야 하며,
   사장이 구두나 일방적으로 '다음 주 화요일에 쉬자'고 정하면 적법한 휴일대체가 아니어서 공휴일 근무에 1.5배 휴일근로수당을 그대로 줘야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.8
 sources:
@@ -27,6 +27,9 @@ law_ref:
   law: 근로기준법
   article: 제55조 제2항, 제56조 제2항
   effective: '2022-01-01'
+  revised_note: 2026-06-09 공포 일부개정이 12-10 시행됨(조문 내용 미확인). 2027-01-01·2027-06-10 시행예정
+    개정도 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 공휴일

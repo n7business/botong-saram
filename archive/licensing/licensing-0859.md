@@ -3,7 +3,7 @@ id: licensing-0859
 domain: licensing
 claim: 민원은 국민이 행정기관에 어떤 행위나 답변을 요청하는 것이고 사법상 계약관계는 여기서 빠지므로, 거래처와 대금·계약 분쟁이 있는 사업자는
   국민신문고 민원이 아니라 내용증명·조정·소송 같은 민사 절차로 풀어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-12-12'
+  revised_note: 2026-06-02 공포 개정이 12-03 시행됨
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 민원

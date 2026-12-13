@@ -3,7 +3,7 @@ id: licensing-0024
 domain: licensing
 claim: 2026년부터 조선업은 별도 쿼터 없이 제조업 쿼터에 포함되므로 조선업 사업주는 제조업 배정 인원(회차당 9,020명) 안에서 E-9
   신규 외국인력을 신청해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제4조
   effective: '2026-11-03'
+  revised_note: 2026-06-09 공포 개정이 12-10 시행됨. 2027-06-10 시행예정 개정 있음
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - E-9
