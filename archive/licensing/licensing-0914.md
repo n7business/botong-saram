@@ -3,7 +3,7 @@ id: licensing-0914
 domain: licensing
 claim: 국민신문고에 낸 민원은 처음 고른 기관이 맞는 처리기관이 아니어도 담당 기관으로 넘겨져 처리되므로, 인허가 문제를 어느 부처나 지자체에
   물어야 할지 모르는 사업자는 기관을 찾느라 시간을 쓰지 말고 국민신문고에 먼저 내면 됩니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제16조
   effective: '2026-12-14'
+  revised_note: 2026-06-02 공포 개정이 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

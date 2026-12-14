@@ -3,7 +3,7 @@ id: licensing-0915
 domain: licensing
 claim: 국민신문고 민원의 처리기간 7~14일에는 토요일과 공휴일이 들어가지 않으므로, 연휴나 주말이 끼는 때에 답변을 기다리는 사업자는 달력
   날짜로 7일이나 14일 뒤에 답이 온다고 보지 말고 근무일 기준으로 마감일을 다시 세어 일정을 잡아야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제19조
   effective: '2026-12-14'
+  revised_note: 2026-06-02 공포 개정이 2026-12-03 시행
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 국민신문고

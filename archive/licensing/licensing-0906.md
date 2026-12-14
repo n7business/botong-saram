@@ -3,7 +3,7 @@ id: licensing-0906
 domain: licensing
 claim: 외국인근로자(E-9)를 고용하려는 사업주는 먼저 관할 고용센터에 내국인 구인신청을 하고 7일간 구인노력을 해야 하며, 최근 2개월 안에
   신문·방송·생활정보지 같은 매체로 3일 이상 구인한 경우에만 이 기간이 3일로 줄어듭니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제6조
   effective: '2026-12-14'
+  revised_note: 2026-06-09 공포 개정이 2026-12-10 시행(2027-06-10 시행예정분 별도)
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

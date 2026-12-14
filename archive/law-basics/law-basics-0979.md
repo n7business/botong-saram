@@ -3,7 +3,7 @@ id: law-basics-0979
 domain: law-basics
 claim: 개인정보 처리방침에는 고객이 권익침해 구제를 받을 수 있는 개인정보분쟁조정위원회(1833-6972), 개인정보침해신고센터(118), 경찰청
   사이버범죄신고시스템(182) 같은 외부 기관을 안내해 두는 것이 좋다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 개인정보 보호법 시행령
   article: 제31조
   effective: '2026-12-14'
+  revised_note: 2023-09-15 이후 여러 차례 개정, 최근은 2026-11-10 시행
+  current_effective: '2026-11-10'
 contributor: null
 tags:
 - 개인정보

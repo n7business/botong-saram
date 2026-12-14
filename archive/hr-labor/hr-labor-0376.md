@@ -4,7 +4,7 @@ domain: hr-labor
 claim: 위험성평가 제도가 바뀌어 노동자대표 참여 보장 등의 의무가 새로 생겼고 2027년부터는 의무별로 과태료가 부과되므로, 직원을 둔 사업주는
   고용노동부가 2026년 12월 14일 배포한 「2027 제도 개편을 반영한 위험성평가 안내서」의 Check Point를 보고 과태료가 걸린 의무를
   지키고 있는지 점검해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -28,6 +28,8 @@ law_ref:
   law: 산업안전보건법
   article: 제36조
   effective: '2026-12-14'
+  revised_note: 2026-04-07 공포 개정이 2026-12-08 시행(2027년 시행예정분 3건 별도)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 위험성평가

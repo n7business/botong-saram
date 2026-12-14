@@ -3,7 +3,7 @@ id: hr-labor-0377
 domain: hr-labor
 claim: 위험성평가를 처음 하는 사업주는 고용노동부 누리집(정책소개→정책자료실)이나 안전보건공단 누리집(KRAS→위험성평가 자료실)에서 위험성평가
   안내서와 서식을 무료로 내려받을 수 있고, 안전보건공단 '미디어 현장배송' 서비스를 신청하면 안내서를 배송받을 수도 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -27,6 +27,8 @@ law_ref:
   law: 산업안전보건법
   article: 제36조
   effective: '2026-12-14'
+  revised_note: 2026-04-07 공포 개정이 2026-12-08 시행(2027년 시행예정분 3건 별도)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 위험성평가

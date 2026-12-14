@@ -4,7 +4,7 @@ domain: licensing
 claim: 사업주는 외국인근로자(E-9)가 입국한 뒤 15일 안에 취업교육을 받게 해야 하고, 교육비(제조업·서비스업 234,000원, 농축산업
   260,000원, 어업 258,000원, 건설업 280,000원)도 사업주가 내야 하므로, 이 비용을 미리 예산에 넣고 고용보험 능력개발사업으로
   일부를 지원받을 수 있는지 확인해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -23,6 +23,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제11조
   effective: '2026-12-14'
+  revised_note: 2026-06-09 공포 개정이 2026-12-10 시행(2027-06-10 시행예정분 별도)
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

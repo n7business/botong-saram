@@ -3,7 +3,7 @@ id: licensing-0907
 domain: licensing
 claim: 내국인 구인노력을 했는데도 사람을 다 구하지 못했으면 구인노력 기간이 지난 뒤 3개월 안에 관할 고용센터에 외국인고용허가를 신청해야 하므로,
   사업주는 구인노력을 마친 날부터 3개월이 지나지 않게 신청 일정을 관리해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-14'
+  revised_note: 2026-06-09 공포 개정이 2026-12-10 시행(2027-06-10 시행예정분 별도)
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용
