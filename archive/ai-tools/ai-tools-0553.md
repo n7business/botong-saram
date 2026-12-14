@@ -3,7 +3,7 @@ id: ai-tools-0553
 domain: ai-tools
 claim: 클로드 코드 설정 파일에 outputStyle을 적을 때는 Concise·Explanatory처럼 대소문자를 정확히 맞춰야 하는데, explanatory처럼
   이름이 정확히 맞지 않으면 오류 없이 기본(Default) 스타일로 실행되기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

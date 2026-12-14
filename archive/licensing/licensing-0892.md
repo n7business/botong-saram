@@ -13,7 +13,7 @@ sources:
   quote: (종전) 상시 근로자 수, 자본금/매출액 중 하나만 충족 → (개정) 매출액 단일 기준
   source: 중소벤처24
 first_seen: '2026-12-13'
-last_confirmed: '2026-12-13'
+last_confirmed: '2026-12-15'
 review_by: '2027-06-11'
 supersedes: null
 superseded_by: null

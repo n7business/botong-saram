@@ -3,7 +3,7 @@ id: ai-tools-0545
 domain: ai-tools
 claim: AI가 위키나 문서 모음을 한 번 만들고 나면, 정리 작업을 한 번 더 돌려 없는 페이지를 가리키는 링크와 빠진 목차를 찾아 고치게 해야
   한다. 한 번에 만든 위키에는 아직 만들어지지 않은 페이지로 걸린 링크가 남기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

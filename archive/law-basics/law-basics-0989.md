@@ -13,7 +13,7 @@ sources:
   quote: 형의 동의 없이도 내 지분은 팔 수 있어.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-15'
 review_by: null
 supersedes: null
 superseded_by: null

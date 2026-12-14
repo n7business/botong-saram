@@ -3,7 +3,7 @@ id: business-plan-0718
 domain: business-plan
 claim: 수원·화성·오산·평택·안성에 본사나 공장이 있고 2025년 매출이 120억 원 이하인 제조업·지식기반서비스업 중소기업은 2026-12-14까지
   경기기업비서에서 온라인으로 신청하면 특허·상표 출원, 국내외 전시박람회, 시험분석 비용의 60%를 연간 2천만 원 한도 안에서 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

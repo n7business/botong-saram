@@ -3,7 +3,7 @@ id: ai-tools-0547
 domain: ai-tools
 claim: 클로드 코드의 Code Mode는 실험 기능이라 켠 세션은 Code Mode를 켠 상태에서만 이어 열 수 있고 Remote Control·크롬
   연동·데스크톱 앱 이동도 쓸 수 없으므로, 폰으로 이어 할 작업에는 켜지 말고 여러 파일을 똑같이 고치는 일 같은 반복 작업에서만 시험해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

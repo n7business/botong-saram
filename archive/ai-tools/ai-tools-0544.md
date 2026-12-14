@@ -3,7 +3,7 @@ id: ai-tools-0544
 domain: ai-tools
 claim: AI에게 문서 정리 위키를 만들게 했다면 위키 분량이 원본 문서와 비슷하거나 더 커지지 않았는지 확인해야 한다. 그렇게 커진 위키는 아무것도
   압축하지 못해 원본을 뒤지는 것과 다를 바 없기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

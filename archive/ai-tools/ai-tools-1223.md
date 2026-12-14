@@ -3,7 +3,7 @@ id: ai-tools-1223
 domain: ai-tools
 claim: 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로
   세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -16,7 +16,7 @@ first_seen: '2026-12-12'
 last_confirmed: '2026-12-12'
 review_by: '2027-01-11'
 supersedes: null
-superseded_by: null
+superseded_by: ai-tools-1290
 experiment: null
 law_ref: null
 contributor: null

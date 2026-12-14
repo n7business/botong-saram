@@ -4,7 +4,7 @@ domain: business-plan
 claim: 개인이나 5인 미만 기업 대표가 한국특허정보원의 2026년 8회차 지식재산권 무료 초청교육(12월 18일, 저작권·특허정보검색·전자출원)을
   들으려면 2026-12-14 18:00까지 온라인으로 신청해야 하며, 선착순 30명이고 5인 미만 기업은 회사가 아닌 개인 자격으로만 신청할 수
   있다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-10'
 last_confirmed: '2026-11-10'
-review_by: null
+review_by: '2026-12-14'
 supersedes: null
 superseded_by: null
 experiment: null

@@ -3,7 +3,7 @@ id: ai-tools-0556
 domain: ai-tools
 claim: AI 에이전트로 이미지를 여러 장 만들 때는 생성 도구 하나로 차례대로 돌리지 말고 여러 개를 동시에 돌리게 해야 하는데, 병렬로 돌리면
   여러 장을 만드는 데 한 장 만들 때와 비슷한 시간이 걸리기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

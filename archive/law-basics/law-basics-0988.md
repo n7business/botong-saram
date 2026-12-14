@@ -13,7 +13,7 @@ sources:
   quote: 그 기준은 처음에 계약금으로 약속한 금액이라고 봤어.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-15'
 review_by: null
 supersedes: null
 superseded_by: null

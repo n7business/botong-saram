@@ -3,7 +3,7 @@ id: ai-tools-0549
 domain: ai-tools
 claim: 클로드 코드 팀·엔터프라이즈 요금제에서 직원이 fast mode를 쓰면 그 비용은 조직의 사용 크레딧에서 나가므로, 오너가 fast mode를
   켜 줄 때는 fastModePerSessionOptIn을 true로 설정해 세션마다 직원이 /fast로 직접 켜야만 쓰이게 해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

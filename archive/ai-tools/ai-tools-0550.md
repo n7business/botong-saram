@@ -3,7 +3,7 @@ id: ai-tools-0550
 domain: ai-tools
 claim: 클로드 코드에서 Read(./.env)처럼 상대 경로로 적은 읽기 금지·확인 규칙에 기대고 있다면 v2.1.325 이상으로 업데이트해야
   하는데, 이전 버전에서는 작업 중 폴더를 옮기면(cd) 이 규칙이 프로젝트에 더 이상 적용되지 않는 문제가 있었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

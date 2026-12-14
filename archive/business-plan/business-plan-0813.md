@@ -3,7 +3,7 @@ id: business-plan-0813
 domain: business-plan
 claim: 2023~2026년 초기창업패키지에 선정됐거나 졸업한 기업만 2026-12-14 18:00까지 이메일로 신청하면 헥토파이낸셜과 1:1로
   협업을 상담하는 오픈이노베이션 밋업에 참가할 수 있으며, 초기창업패키지 협약 증명서를 반드시 내야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-01'
 last_confirmed: '2026-12-01'
-review_by: null
+review_by: '2026-12-14'
 supersedes: null
 superseded_by: null
 experiment: null

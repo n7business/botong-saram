@@ -13,7 +13,7 @@ sources:
   quote: "대전\t20.1\t21.1"
   source: 중소벤처기업부 통계자료 (소상공인실태조사)
 first_seen: '2026-12-12'
-last_confirmed: '2026-12-12'
+last_confirmed: '2026-12-15'
 review_by: '2027-03-12'
 supersedes: null
 superseded_by: growth-0926

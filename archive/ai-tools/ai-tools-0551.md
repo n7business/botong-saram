@@ -3,7 +3,7 @@ id: ai-tools-0551
 domain: ai-tools
 claim: claude.ai 구독으로 로그인해 클로드 코드를 쓰면서 터미널 환경 변수에 API 키도 넣어 두었다면 v2.1.325 이상으로 업데이트해야
   하는데, 이전 버전에서는 백그라운드 세션이 구독 대신 그 API 키로 요금을 청구하는 문제가 있었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0542
 domain: ai-tools
 claim: AI가 정리한 결과물에서 중요한 내용이 자꾸 빠진다면 지시문을 직접 계속 고치기만 하지 말고, AI에게 무엇을 놓쳤는지 돌아보게 한 뒤
   지시문 수정안을 내게 하고 그 지시문으로 다시 만들게 해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 클로드 코드를 API 키·게이트웨이로 쓰거나 claude -p로 무인 실행하면서 auto mode를 켰을 때 '이 세션은 무료 분류기
   요청 대상이 아니다'라는 안내가 뜨면(무인 실행에서는 stderr 로그에 찍힘) 작업은 멈추지 않지만 안전 검사 요청이 내 토큰 사용량으로 청구되므로,
   /status의 Auto mode server 줄을 보고 중간 게이트웨이나 프록시부터 점검해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:

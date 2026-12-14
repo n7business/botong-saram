@@ -3,7 +3,7 @@ id: ai-tools-0543
 domain: ai-tools
 claim: 클로드 코드의 CLAUDE.md처럼 세션마다 자동으로 불러오는 지시 파일은 짧게 유지하고 세부 내용은 별도 파일로 옮겨 링크만 남겨야
   한다. 지시 파일이 길수록 지시를 덜 지키고, 그 안에 틀린 내용이 있으면 모든 세션에 그대로 따라 들어가기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

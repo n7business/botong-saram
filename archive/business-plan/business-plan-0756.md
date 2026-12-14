@@ -3,7 +3,7 @@ id: business-plan-0756
 domain: business-plan
 claim: 경기 남부권(수원·화성·오산·평택·안성) 2026년 4차 개발생산판로 맞춤형 지원사업은 지방세를 모두 낸 기업만 신청할 수 있으므로,
   체납액이 있는 기업은 2026-12-14 마감 전에 먼저 납부해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

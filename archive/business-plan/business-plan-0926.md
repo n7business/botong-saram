@@ -3,7 +3,7 @@ id: business-plan-0926
 domain: business-plan
 claim: 1인 창조기업이나 입주 후 6개월 안에 창업할 수 있는 예비창업자 중 주 사업장을 센터로 등록하거나 옮길 수 있는 사람은 2026-12-14
   23:59까지 이메일로 신청하면 문경시 1인 창조기업 지원센터 사무공간에 무료로 입주할 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-07'
 last_confirmed: '2026-12-07'
-review_by: null
+review_by: '2026-12-14'
 supersedes: null
 superseded_by: null
 experiment: null

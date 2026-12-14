@@ -3,7 +3,7 @@ id: marketing-1506
 domain: marketing
 claim: 페이지 이동이나 내부 링크를 자바스크립트로만 처리하면 네이버가 이동할 주소를 알아보지 못하고, 좋은 페이지도 스팸으로 저평가될 수 있으므로,
   redirect는 HTTP redirect로, 링크는 <a href> 표준 링크로 만들어야 합니다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.85
 sources:
@@ -32,5 +32,6 @@ tags:
 - redirect
 - 내부링크
 verified_by: 공식 출처
+merged_into: marketing-1601
 ---
 location.href 같은 자바스크립트 redirect는 검색로봇이 어느 주소로 가는지 파악하기 어렵습니다. redirect 정보를 숨기는 형태는 스팸 문서에서 많이 보여서 정상 페이지도 중요도가 낮게 평가될 수 있습니다. onClick 함수로만 만든 링크도 로봇이 정확한 URL을 알 수 없어 사이트 안의 다른 페이지를 찾아가지 못합니다. redirect는 서버의 HTTP redirect(301/302)로 걸고, 메뉴와 내부 링크는 <a href="전체주소"> 형태로 만들도록 제작업체에 요청하세요.

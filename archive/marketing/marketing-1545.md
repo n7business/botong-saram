@@ -27,8 +27,13 @@ sources:
   seen: '2026-12-10'
   quote: 자신의 주제의 최상위 10명 팔로우 하기
   source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/Dg7Sg4rJb3O
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-12-15'
+  quote: 예상 되는 <댓글><조회수> 예측하고 맞추기
+  source: 빌리쌤 (@billy___ssam)
 first_seen: '2026-12-13'
-last_confirmed: '2026-12-13'
+last_confirmed: '2026-12-15'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 계약서 여러 건을 AI 에이전트 여러 개에게 나눠 정리시킬 때는 한 표에 같이 쓰게 하지 말고, 계약서마다 한 에이전트가 자기 페이지를
   따로 만들어 조건을 요약 없이 원문 그대로 옮기게 해야 한다. 여러 에이전트가 한 표에 함께 쓰면 서로 쓴 내용을 덮어써서 핵심 조건이 빠지기
   때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

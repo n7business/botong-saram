@@ -3,7 +3,7 @@ id: ai-tools-0548
 domain: ai-tools
 claim: 직원들이 실험 기능인 클로드 코드 Code Mode를 쓰지 않게 하려면 관리 설정(managed settings)에 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE
   값을 0으로 넣어야 하고, 내려받은 저장소의 프로젝트 설정으로는 이 기능이 켜지지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
