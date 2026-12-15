@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-15'
   quote: 2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고
   source: 중소벤처기업부 사업공고
+- url: https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326&parentSeq=1073326
+  author: 중소벤처기업부 제조혁신과
+  seen: '2026-12-16'
+  quote: '공고번호: 제2026-677호 신청기간: 2026-12-11 ~ 2027-01-21'
+  source: 중소벤처기업부 사업공고
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-16'
 review_by: '2027-03-15'
 supersedes: null
 superseded_by: null

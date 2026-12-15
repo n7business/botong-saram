@@ -3,7 +3,7 @@ id: business-plan-0949
 domain: business-plan
 claim: 수출이나 해외 진출에 관심 있는 창업기업·중소기업은 2026-12-15 18:00까지 온라인으로 신청하면 12월 16일 10:00~17:00
   충북 증평 벨포레에서 열리는 수출상담회에 무료로 참가해 수출전문가 10명에게 국가·지역별 상담을 받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

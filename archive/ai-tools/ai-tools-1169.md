@@ -27,5 +27,6 @@ tags:
 - Git for Windows
 - 설치
 verified_by: 공식 출처
+mentions: 1
 ---
 공식 문서는 WSL이 아닌 일반 윈도우 환경에 Git for Windows 설치를 권장합니다. Git for Windows가 없으면 클로드 코드는 Bash 대신 PowerShell을 셸 도구로 씁니다. 인터넷에서 받은 스킬이나 맥에서 쓰던 지시문은 대부분 Bash 명령으로 되어 있으므로, PowerShell 환경에서는 그대로 실행되지 않을 수 있습니다. WSL을 쓰고 있다면 Git for Windows는 필요 없습니다.

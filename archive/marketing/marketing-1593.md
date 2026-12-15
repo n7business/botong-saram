@@ -13,7 +13,7 @@ sources:
   quote: ※ 네이버 메이트 선정 여부가 노출을 보장하지는 않습니다.
   source: 네이버 Search & Tech 블로그 (서치어드바이저 공식)
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-16'
 review_by: '2027-02-10'
 supersedes: null
 superseded_by: null

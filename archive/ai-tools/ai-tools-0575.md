@@ -3,7 +3,7 @@ id: ai-tools-0575
 domain: ai-tools
 claim: 클로드 코드 샌드박스 덕분에 Bash 명령이 묻지 않고 실행되던 환경이라면 v2.1.325부터는 일반 권한 확인을 거치도록 바뀌었으므로,
   예전처럼 쓰려면 sandbox.autoAllowBashIfSandboxed를 true로 설정해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

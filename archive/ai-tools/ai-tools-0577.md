@@ -3,7 +3,7 @@ id: ai-tools-0577
 domain: ai-tools
 claim: 클로드 코드 fast mode를 쓸 거라면 모델을 Opus 5.5로 두어야 가장 싸다. 100만 토큰당 입력·출력 요금이 Opus 5.5는
   8·40달러인데 Opus 5·4.8은 10·50달러, Fable 5.2는 16·80달러이기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

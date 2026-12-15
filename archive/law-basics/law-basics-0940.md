@@ -2,7 +2,7 @@
 id: law-basics-0940
 domain: law-basics
 claim: 신주발행을 결의만 해 두고 납입기일까지 청약·인수·상계를 마치지 않으면 신주 인수인은 권리를 잃는다.
-status: candidate
+status: merged
 evidence: consensus
 confidence: 0.8
 sources:
@@ -26,5 +26,6 @@ tags:
 - 납입해태
 - 가수금증자
 - 실권
+merged_into: law-basics-1038
 ---
 증자는 결의로 끝나지 않습니다. 돈을 빌려준 주주·임원이 납입기일 전에 주식을 청약하고 인수해야 하며, 주금 납입채무와 가수금 채권도 상계해야 합니다. 납입기일이 지나도록 상계를 마치지 않으면 인수인은 신주에 대한 권리를 잃습니다. 청약서, 인수증명, 상계계약서를 납입기일 전에 모두 갖춰 두세요.

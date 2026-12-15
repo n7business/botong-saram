@@ -3,7 +3,7 @@ id: ai-tools-0574
 domain: ai-tools
 claim: 클로드 코드 예약 작업이나 /loop로 스킬을 무인 실행하고 있다면, v2.1.325부터 allowed-tools나 훅을 선언한 스킬은
   실행 전에 묻도록 바뀌었으므로 permissions.allow에 Skill(스킬이름)을 추가해야 작업이 멈추지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

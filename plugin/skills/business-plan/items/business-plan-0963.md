@@ -9,3 +9,5 @@
 ## 출처
 - 사업계획서의 정석, 비즈니스 성공방정식 (@정석Biz) · 2026-12-08 · https://www.youtube.com/watch?v=_8vnNGEfluw
   > 지도교수의 PI 확약서가 필수이므로 지도교수 동의부터 받는 게 좋다.
+- 정석Biz (사업계획서의 정석) · 2026-12-07 · https://www.youtube.com/watch?v=9d4BqjRB284
+  > 저는 텍스코는 무조건 진행하시는 거를 추천을 드립니다.

@@ -3,7 +3,7 @@ id: business-plan-0958
 domain: business-plan
 claim: ESG 경영전략과 위기관리에 관심 있는 창업기업은 2026-12-15 18:00까지 온라인으로 신청하면, 12월 16일 14:00~18:00
   충북 증평 벨포레에서 충북대 G테크벤처센터가 여는 무료 특강에서 이해관계자 갈등관리와 기업별 위기대응 상담을 받고 실행계획까지 세울 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.75
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-08'
 last_confirmed: '2026-12-08'
-review_by: null
+review_by: '2026-12-15'
 supersedes: null
 superseded_by: null
 experiment: null

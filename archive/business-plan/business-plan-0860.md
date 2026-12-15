@@ -3,7 +3,7 @@ id: business-plan-0860
 domain: business-plan
 claim: 해외 진출을 바라는 스타트업은 2026-12-15까지 Innobranch에서 온라인으로 신청해 MWC 2027 4YFN 한국 공동관 참가기업으로
   뽑히면 부스비와 장치비, 온라인 마케팅, 디렉토리북 게재, 네트워킹 행사 참가를 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

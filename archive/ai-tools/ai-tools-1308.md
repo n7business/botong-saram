@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-15'
   quote: MAI, Whisper V3 등 여러 모델 결과를 에이전트로 융합해 최선을 고르게 하면 거의 정확하게 나온다
   source: 조코딩 JoCoding
+- url: https://www.youtube.com/watch?v=70fqh_KXjeY
+  author: 조코딩 JoCoding
+  seen: '2026-12-16'
+  quote: 위스퍼만 썼을 때는 한 15% 정도의 오류율이 나오고요.
+  source: 조코딩 JoCoding
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-16'
 review_by: null
 supersedes: null
 superseded_by: null

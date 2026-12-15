@@ -3,7 +3,7 @@ id: ai-tools-0576
 domain: ai-tools
 claim: 클로드 코드의 Bash 허용·차단 규칙으로 위험한 명령을 막고 있다면 v2.1.325 이상으로 업데이트해야 하는데, 이전 버전에서는 일부
   복합 명령이 묻지 않고 실행되거나 허용 규칙이 이름과 다른 프로그램을 실행할 수 있는 문제가 있었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
