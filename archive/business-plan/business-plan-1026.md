@@ -3,7 +3,7 @@ id: business-plan-1026
 domain: business-plan
 claim: 전국의 기업인과 예비창업자는 2026-12-16 14:00까지 온라인으로 신청하면, 같은 날 13:30~16:10 고양 스마트시티센터
   오픈랩에서 열리는 「2026 GIPA 스마트테크 사업 성과공유회」에 무료로 참가해 우수사례 발표를 듣고 기업들과 네트워킹할 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-10'
 last_confirmed: '2026-12-10'
-review_by: null
+review_by: '2026-12-16'
 supersedes: null
 superseded_by: null
 experiment: null

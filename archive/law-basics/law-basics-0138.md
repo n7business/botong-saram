@@ -4,7 +4,7 @@ domain: law-basics
 claim: 독과점 사업자와 거래하며 직거래 방해나 거래 중 넘어간 비공개 정보의 경쟁 활용을 겪는 사업자는, 공정거래법 시행령 개정안이 아직 입법예고
   단계이므로 신설 유형을 시행 중인 규정처럼 내세우지 말고 2026년 12월 16일까지의 입법예고 기간에 이해관계자로 의견을 내는 것을 검토해야
   한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.6
 sources:

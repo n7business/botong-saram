@@ -3,7 +3,7 @@ id: business-plan-0716
 domain: business-plan
 claim: 김해시에 거주하는 만 18세 이상 50세 미만(1977~2009년 출생) 청년농업인은 2026-12-16까지 김해시 농업정책과를 방문해
   「2027년 청년창업농 맞춤형 지원사업」을 신청할 수 있지만, 공고에 적힌 농업법인 유형은 영농조합법인뿐입니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.75
 sources:

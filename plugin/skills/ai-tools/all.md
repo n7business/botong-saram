@@ -1,8 +1,9 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-16. SKILL.md에는 이 중 일부만 있다.
+빌드 2026-12-17. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
 - ⚠️ 다시 확인 필요 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
+- ⚠️ 다시 확인 필요 · 힉스필드 Seedance로 4K 영상을 만들 때는 처음부터 4K로 뽑지 말고 480p 같은 저화질로 먼저 생성해 구도와 전체 프레임을 확인한 뒤 화질만 바꿔 다시 생성해야 하는데, 화자 기준 10초 영상이 4K는 340크레딧, 480p는 30크레딧으로 10배 넘게 차이 났기 때문이다. — 레인 | AI 바이브코딩 (@Vibe_RaiN) → `items/ai-tools-0587.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드 예약 작업이나 /loop로 스킬을 무인 실행하고 있다면, v2.1.325부터 allowed-tools나 훅을 선언한 스킬은 실행 전에 묻도록 바뀌었으므로 permissions.allow에 Skill(스킬이름)을 추가해야 작업이 멈추지 않는다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0574.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드 샌드박스 덕분에 Bash 명령이 묻지 않고 실행되던 환경이라면 v2.1.325부터는 일반 권한 확인을 거치도록 바뀌었으므로, 예전처럼 쓰려면 sandbox.autoAllowBashIfSandboxed를 true로 설정해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0575.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드의 Bash 허용·차단 규칙으로 위험한 명령을 막고 있다면 v2.1.325 이상으로 업데이트해야 하는데, 이전 버전에서는 일부 복합 명령이 묻지 않고 실행되거나 허용 규칙이 이름과 다른 프로그램을 실행할 수 있는 문제가 있었기 때문이다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0576.md`

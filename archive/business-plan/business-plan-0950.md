@@ -4,7 +4,7 @@ domain: business-plan
 claim: 창업에 관심 있는 일반인과 예비창업자는 2026-12-16 23:59까지 구글폼으로 신청하면 12월 18일 18:00~20:00 강북청년창업마루에서
   열리는 「선배에게 묻다」에서 정부지원사업 준비, 글로벌 유통 커머스, F&B 창업 분야의 선배 창업가에게 1:1 상담을 받을 수 있으며, 선착순으로
   받습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 세무·법률·투자유치(IR) 상담이 필요한 스타트업은 2026-12-16 18:00까지 MS폼즈로 신청하면 광진경제허브센터 「전문 분야
   컨설팅 WEEK」(12월 15~18일)에서 전문가 1:1 대면 컨설팅을 기업당 50분씩 무료로 받을 수 있으며, 먼저 신청하고 시간대가 겹치지
   않는 기업부터 뽑으므로 일찍 신청하고 가능한 시간대를 모두 골라야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.8
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-12'
 last_confirmed: '2026-12-12'
-review_by: null
+review_by: '2026-12-16'
 supersedes: null
 superseded_by: null
 experiment: null

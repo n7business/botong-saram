@@ -3,7 +3,7 @@ id: business-plan-0527
 domain: business-plan
 claim: 2025년 AI 관련 연매출이 10억 원 이상이거나 2026년 10월까지 누적 투자 유치가 5억 원 이상인 업력 10년 미만 AI 스타트업은
   2026-12-16 15:00까지 온라인으로 회사소개서와 협업제안서를 내면 서울창조경제혁신센터 소버린 AX 얼라이언스에 지원할 수 있다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-19'
 last_confirmed: '2026-11-19'
-review_by: null
+review_by: '2026-12-16'
 supersedes: null
 superseded_by: null
 experiment: null

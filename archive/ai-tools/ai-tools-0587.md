@@ -3,7 +3,7 @@ id: ai-tools-0587
 domain: ai-tools
 claim: 힉스필드 Seedance로 4K 영상을 만들 때는 처음부터 4K로 뽑지 말고 480p 같은 저화질로 먼저 생성해 구도와 전체 프레임을
   확인한 뒤 화질만 바꿔 다시 생성해야 하는데, 화자 기준 10초 영상이 4K는 340크레딧, 480p는 30크레딧으로 10배 넘게 차이 났기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

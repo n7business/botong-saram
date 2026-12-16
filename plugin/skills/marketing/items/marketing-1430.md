@@ -17,3 +17,9 @@
   > 저녁(20~24시)이 피크타임이니까 2배 발행!
 - 빌리쌤 (@billy___ssam) · 2026-12-10 · https://www.threads.com/@billy___ssam/post/DgugSnTH8dW
   > 아침은 6~9시이고, 저녁은 9시~12시에요.
+- 빌리쌤 (@billy___ssam) · 2026-12-08 · https://www.threads.com/@billy___ssam/post/Dgm2UkYD3Zi
+  > 시간 없다면, '피크타임'만 올려 보세요.
+- 빌리쌤 (@billy___ssam) · 2026-12-08 · https://www.threads.com/@billy___ssam/post/Dgm2Gmymva0
+  > 저녁(20~24시)이 피크타임이니까 2배 발행!
+- 빌리쌤 (@billy___ssam) · 2026-11-30 · https://www.threads.com/@billy___ssam/post/DgQy8TyEzQl
+  > 저녁(20~24시)이 피크타임이니까 2배 발행!
