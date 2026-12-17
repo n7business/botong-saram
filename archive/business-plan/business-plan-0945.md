@@ -3,7 +3,7 @@ id: business-plan-0945
 domain: business-plan
 claim: 19~45세 청년 중 예비창업자나 공고일 기준 창업 3년 미만 초기창업자는 2026-12-17 16:00까지 온라인으로 신청하면 도봉구청년창업센터(창동
   씨드큐브) 2027년 입주기업 선발에 지원할 수 있으며, 선발은 적격 검토, 1차 서류심사, 2차 발표심사 순서로 진행됩니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

@@ -17,8 +17,18 @@ sources:
   seen: '2026-12-06'
   quote: 댓글이 달리도록 의도된 '틈' 만들기
   source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/DgufSdbJfDD
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-12-10'
+  quote: 하단부에 인사이트 혹은 CTA 구성
+  source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/DgugNPdj1yB
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2026-12-10'
+  quote: 댓글이 달리도록 의도된 '틈' 만들기
+  source: 빌리쌤 (@billy___ssam)
 first_seen: '2026-12-06'
-last_confirmed: '2026-12-06'
+last_confirmed: '2026-12-10'
 review_by: null
 supersedes: null
 superseded_by: null
@@ -31,5 +41,6 @@ tags:
 - CTA
 - 글구조
 - 댓글유도
+mentions: 4
 ---
 빌리쌤은 잘 되는 스레드 글의 구조를 세 부분으로 나눕니다. 첫 줄은 단어와 주제로 시선을 잡고, 본문에서는 하나의 메시지를 분명히 전하고, 하단에는 인사이트나 행동을 이끄는 CTA를 넣습니다. 읽는 사람이 한마디 보태고 싶어지도록 의도적으로 빈틈을 남기면 댓글이 달린다고 말합니다. '나는'으로 시작하는 1인칭 글보다 읽는 사람을 향한 2~3인칭 글을 쓰라고도 권합니다.

@@ -2,7 +2,7 @@
 id: marketing-1352
 domain: marketing
 claim: 스레드에는 매일 최소 3~5개 게시글을 같은 시간에 올려 성실함을 보여 주라는 것이 빌리쌤의 주장이다.
-status: candidate
+status: merged
 evidence: anecdote
 confidence: 0.4
 sources:
@@ -24,5 +24,6 @@ tags:
 - 게시빈도
 - 꾸준함
 - 빌리쌤
+merged_into: marketing-1436
 ---
 빌리쌤은 스레드 성장 속도를 바꾸는 방법으로 매일 최소 3~5개 게시글을 같은 시간에 올리라고 권합니다. 그는 매일 꾸준히 올리는 성실함이 신뢰를 쌓고, 매일 출석하는 것이 알고리즘과 관계 양쪽에 유리하다고 봅니다. 하루 게시글 수는 기존 항목 marketing-1269(게시글 5개·댓글 30개)와 겹칩니다. 이번 항목에서 새로 더해진 것은 '같은 시간'에 올리는 규칙성입니다. 개인 경험에서 나온 기준입니다.

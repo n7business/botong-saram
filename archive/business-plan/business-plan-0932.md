@@ -4,7 +4,7 @@ domain: business-plan
 claim: 서울에 있는 스타트업과 초기·예비 창업자는 2026-12-17 17:00까지 온라인으로 신청하면 12월 18일 14:00~16:00 온라인으로
   열리는 「2026 AI 솔루션 세미나」를 별도 제출서류 없이 들을 수 있습니다. AI 전문가 1:1 온라인 컨설팅은 신청 페이지에 희망한다고 적은
   사람만 받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.75
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-07'
 last_confirmed: '2026-12-07'
-review_by: null
+review_by: '2026-12-17'
 supersedes: null
 superseded_by: null
 experiment: null

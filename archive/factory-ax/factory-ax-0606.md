@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-15'
   quote: 대규모 설비 투자 대신 AI 전문가를 영입해 베테랑 숙련자의 노하우를 데이터로 옮겼다
   source: 산업통상부 보도자료
+- url: https://www.kidd.co.kr/news/248533
+  author: 산업일보 임지원 기자 (김한솔 한국자동차연구원 책임연구원)
+  seen: '2026-12-18'
+  quote: 기존 제조 인력의 교육·훈련과 직무 전환에 미리 대비할 필요가 있다
+  source: 산업일보
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-18'
 review_by: null
 supersedes: null
 superseded_by: null

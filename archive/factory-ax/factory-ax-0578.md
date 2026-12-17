@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-14'
   quote: 성과 측정을 통해 재투자 여부를 결정해야 한다는 것이다.
   source: 산업일보
+- url: https://www.kidd.co.kr/news/248534
+  author: 산업일보 임지원 기자 (왕중식 한국IBM 컨설팅 대표 발언)
+  seen: '2026-12-18'
+  quote: 3개월 단위로 투자 성과를 점검하고 기대한 효과가 나타나지 않으면 투자를 중단할 용기가 필요하다
+  source: 산업일보
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-18'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: business-plan-1083
 domain: business-plan
 claim: 서대문청년창업센터 2027년 상반기 입주를 신청하려면 2026-12-17 18:00까지 모든 서류를 정해진 순서대로 스캔해 PDF 파일
   하나로 합치고, 파일명과 메일 제목을 '2027년 서대문청년창업센터 입주신청_기업명' 규칙에 맞춰 rotc5000@sdm.go.kr로 보내야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-12'
 last_confirmed: '2026-12-12'
-review_by: null
+review_by: '2026-12-17'
 supersedes: null
 superseded_by: null
 experiment: null

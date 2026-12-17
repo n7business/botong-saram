@@ -1,5 +1,5 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-17. SKILL.md에는 이 중 일부만 있다.
+빌드 2026-12-18. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
 - ⚠️ 다시 확인 필요 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
@@ -223,7 +223,6 @@
 - 🏛 공식 발표 · AI 작업물에 남긴 검토 지적이 쌓였다면 AI에게 지난 지적을 한꺼번에 읽혀 반복되는 문제를 묶고 규칙안을 내게 한 뒤, 사람이 고치고 승인한 규칙만 CLAUDE.md 같은 규칙 파일에 넣어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-1164.md`
 - 🏛 공식 발표 · Homebrew로 클로드 코드를 설치할 때 새 기능보다 안정성이 중요하다면 'claude-code'를 골라야 한다. 이 버전은 보통 약 일주일 늦게 나오지만 큰 문제가 생긴 배포는 건너뛰고, 'claude-code@latest'는 새 버전이 나오는 즉시 받는다. — Claude Code 공식 문서 → `items/ai-tools-1168.md`
 - 🏛 공식 발표 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야 클로드 코드가 Bash 도구를 쓸 수 있다. 설치하지 않으면 PowerShell로 대신 실행되므로 Bash 명령으로 쓴 스킬이나 지시문이 그대로 돌지 않을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1169.md`
-- 🏛 공식 발표 · 클로드 데스크톱 앱의 Code 탭은 claude.ai 계정으로 로그인했을 때 유료 구독이 있어야 쓸 수 있으므로, 무료 계정이라면 데스크톱 앱에서 클로드 코드를 쓸 수 있다고 기대하지 말아야 한다. — Claude Code 공식 문서 → `items/ai-tools-1170.md`
 - 🏛 공식 발표 · 클로드 코드를 구독 요금제로 쓰려 한다면 컴퓨터에 ANTHROPIC_API_KEY 환경변수가 설정되어 있는지 먼저 확인하고, 클로드 코드가 그 키를 쓸지 물을 때 함부로 승인하지 말아야 한다. 승인하면 구독 로그인 단계를 건너뛰고 그 API 키로 실행된다. — Claude Code 공식 문서 → `items/ai-tools-1171.md`
 - 🏛 공식 발표 · 클로드 코드에서 파일을 고칠 때마다 서식을 맞추거나 커밋 전에 검사를 돌리는 일을 매번 지시하고 있다면, 훅(Hooks)으로 등록해 두면 클로드 코드가 해당 동작 전후에 알아서 실행한다. — Claude Code 공식 문서 → `items/ai-tools-1172.md`
 - 🏛 공식 발표 · 클로드 코드를 터미널·VS Code·데스크톱·웹에서 번갈아 쓰더라도 CLAUDE.md 규칙, 설정, MCP 연결을 화면마다 따로 만들 필요가 없다. 모두 같은 엔진에 연결되어 있어 저장소에 한 번 만들어 둔 설정을 그대로 쓴다. — Claude Code 공식 문서 → `items/ai-tools-1173.md`
@@ -257,7 +256,7 @@
 - 🏛 공식 발표 · 2.1.339부터 클로드 코드는 리모트 컨트롤을 기본으로 켜기 전에 터미널에서 먼저 묻고, 설정에 'disableRemoteControl: true'가 남아 있으면 꺼진 상태로 유지되므로 휴대폰으로 이어 붙이려면 이 줄을 지워야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1099.md`
 - 🏛 공식 발표 · 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, 'brew upgrade claude-code'나 'winget upgrade Anthropic.ClaudeCode'를 정기적으로 실행해야 새 기능과 보안 수정을 받을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1050.md`
 - 🏛 공식 발표 · 클로드 코드로 정기 작업을 예약할 때 컴퓨터가 꺼져 있어도 돌아가야 하면 클라우드 예약 작업을 써야 한다. 내 컴퓨터의 파일이나 프로그램을 직접 써야 하면 데스크톱 예약 작업을 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-1053.md`
-- 🏛 공식 발표 · 터미널이 낯선 사업자는 클로드 데스크톱 앱을 설치하면 된다. 앱 안에 클로드 코드가 들어 있어 CLI를 따로 깔 필요가 없지만, 유료 구독이 있어야 쓸 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1054.md`
+- 🏛 공식 발표 · 터미널이 낯선 사업자는 CLI를 따로 깔 필요 없이 클로드 데스크톱 앱의 Code 탭에서 클로드 코드를 쓰면 되지만, claude.ai 계정으로 로그인했다면 유료 구독이 있어야 쓸 수 있다. — Claude Code 공식 문서 → `items/ai-tools-1054.md`
 - 🏛 공식 발표 · 클로드 코드는 작업하면서 배운 내용을 자동 메모리(auto memory)에 스스로 저장해 다음 세션에서도 쓰므로, 클로드 코드를 쓴다면 별도의 기억 도구부터 붙이지 않아도 된다. — Claude Code 공식 문서 → `items/ai-tools-1056.md`
 - 🏛 공식 발표 · 클로드 에이전트 SDK로 만든 에이전트를 고객에게 제공한다면 Anthropic 상업 이용 약관(Commercial Terms of Service)이 적용되므로, 출시 전에 약관을 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1057.md`
 - 🏛 공식 발표 · 클로드 에이전트 SDK로 만든 AI 에이전트를 고객에게 상품으로 제공한다면 클로드 구독(claude.ai) 로그인을 붙이지 말고 API 키 인증으로 연결해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1038.md`

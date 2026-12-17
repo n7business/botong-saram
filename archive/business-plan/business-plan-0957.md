@@ -4,7 +4,7 @@ domain: business-plan
 claim: 2027년 서울형 R&D 지원사업에 신청할 계획인 중소기업은 2026-12-17 13:00까지 온라인으로 신청하거나 당일 현장에서 접수하면,
   같은 날 13:00~17:00 SETEC 컨벤션홀에서 열리는 「2026년 서울형 R&D 성과공유회」에서 2027년 추진계획을 미리 안내받고 1:1
   맞춤형 상담을 받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -25,7 +25,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-08'
 last_confirmed: '2026-12-15'
-review_by: null
+review_by: '2026-12-17'
 supersedes: null
 superseded_by: null
 experiment: null

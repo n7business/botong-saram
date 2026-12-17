@@ -11,3 +11,7 @@
   > 정보>공감>재미 순으로 팔로워는 늘어남
 - 빌리쌤 (@billy___ssam) · 2026-12-14 · https://www.threads.com/@billy___ssam/post/Dg4nU66m3RP
   > 정보>공감>재미 순으로 팔로워는 늘어남
+- 빌리쌤 (@billy___ssam) · 2026-12-05 · https://www.threads.com/@billy___ssam/post/DgfC7M3Gg2T
+  > 정보>공감>재미 순으로 팔로워는 늘어남
+- 빌리쌤 (@billy___ssam) · 2026-12-07 · https://www.threads.com/@billy___ssam/post/Dgm1qb3jMrJ
+  > 정보>공감>재미 순으로 팔로워는 늘어남
