@@ -3,7 +3,7 @@ id: business-plan-1030
 domain: business-plan
 claim: 게임 개발사는 2026-12-18까지 SBA 누리집 공지사항에서 신청하면, 같은 날 SETEC 컨벤션센터에서 열리는 「2026 서울게임콘텐츠센터
   성과공유회 & 게임 인사이트 세미나」에 참가해 게임사 4곳의 성과 발표와 실무 강연 4개 세션을 들을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.6
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-10'
 last_confirmed: '2026-12-10'
-review_by: null
+review_by: '2026-12-18'
 supersedes: null
 superseded_by: null
 experiment: null

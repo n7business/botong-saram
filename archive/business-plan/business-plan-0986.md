@@ -3,7 +3,7 @@ id: business-plan-0986
 domain: business-plan
 claim: 대전 서구에 살거나 사업장이 있는 19~39세 청년 중 예비창업자나 창업 3년 이내 창업자는 2026-12-18 14:00까지 이메일(yescenter@mokwon.ac.kr)로
   신청하면 대전 서구 청년창업지원센터 1인실·2인실에 무료로 입주하고, 기업별 맞춤 지원을 최대 250만 원까지 받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

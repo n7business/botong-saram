@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI 도입(AX)을 외주로 맡길 때 업체가 'FDE(현장 배치 엔지니어)가 투입된다'고 하면 이름만 믿지 말고, 그 FDE가 실제로 무슨
   일을 하는지 계약 전에 확인해야 합니다. 같은 FDE라는 이름이어도 내 문제를 함께 정의해 주는 사람일 수도 있고, 특정 플랫폼 제품을 설치해
   주는 사람일 수도 있기 때문입니다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

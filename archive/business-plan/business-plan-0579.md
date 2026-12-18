@@ -3,7 +3,7 @@ id: business-plan-0579
 domain: business-plan
 claim: 경남 함안군에서 과수 고품질 시설현대화사업(생산시설·재해예방시설)을 신청하려는 농업법인은 설립 후 1년이 지났고 총 출자금이 1억 원
   이상이어야 하며, 신청은 2026-11-17~12-18에 해당 읍·면 산업담당을 직접 찾아가 해야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

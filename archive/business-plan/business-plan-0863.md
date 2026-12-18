@@ -3,7 +3,7 @@ id: business-plan-0863
 domain: business-plan
 claim: 중랑창업지원센터 공유형(1~2인) 좌석은 보증금과 관리비 없이 월 임대료 3만 원(부가세 별도)만 내면 되므로, 독립 사무실이 꼭 필요하지
   않은 1~2인 (예비)창업자는 2026-12-18 18:00까지 공유형으로 신청하는 편이 고정비가 훨씬 적습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-05'
 last_confirmed: '2026-12-05'
-review_by: null
+review_by: '2026-12-18'
 supersedes: null
 superseded_by: null
 experiment: null

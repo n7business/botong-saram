@@ -4,7 +4,7 @@ domain: business-plan
 claim: 2025년 12월 31일 이전에 개업해 2025년 연 매출이 1억 400만 원 미만이고 지금도 영업 중인 소상공인은 2026-12-18
   18:00까지 실물 서류 없이 온라인으로 경영안정 바우처 25만 원을 신청할 수 있지만, 12월 31일이 지나면 잔액이 원칙적으로 회수되므로 빨리
   신청해 기한 안에 다 써야 한다.
-status: candidate
+status: expired
 evidence: consensus
 confidence: 0.8
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 엠마쌤 (@emmassam)
 first_seen: '2026-11-06'
 last_confirmed: '2026-11-06'
-review_by: null
+review_by: '2026-12-18'
 supersedes: null
 superseded_by: null
 experiment: null

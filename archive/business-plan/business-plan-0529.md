@@ -3,7 +3,7 @@ id: business-plan-0529
 domain: business-plan
 claim: KDB NextONE 대구 1기는 공고 마감일 기준으로 설립등기일이 7년 이내인 혁신성장산업 법인만 2026-12-18 18:00까지
   지원할 수 있으며, 개인사업자는 지원할 수 없고 KDB NextONE 14기·부산 6기·광주 2기·전북 1기와 중복 지원할 수도 없다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-19'
 last_confirmed: '2026-11-19'
-review_by: null
+review_by: '2026-12-18'
 supersedes: null
 superseded_by: null
 experiment: null

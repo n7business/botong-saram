@@ -3,7 +3,7 @@ id: business-plan-0584
 domain: business-plan
 claim: KDB NextONE 부산 6기는 공고 마감일 기준으로 설립등기일이 7년 이내인 혁신성장산업 법인만 2026-12-18 18:00까지
   온라인으로 지원할 수 있고, 부산·울산·경남에 본사·지사·영업소가 있거나 부울경 전략산업을 하는 기업은 우대받는다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-21'
 last_confirmed: '2026-11-21'
-review_by: null
+review_by: '2026-12-18'
 supersedes: null
 superseded_by: null
 experiment: null

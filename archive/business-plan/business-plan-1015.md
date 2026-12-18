@@ -3,7 +3,7 @@ id: business-plan-1015
 domain: business-plan
 claim: 1:1 전문가 멘토링을 받고 싶은 창업기업은 2026-12-18 13:00까지 스타트업플러스에서 신청서와 IR 자료 PDF를 내면 서울창업허브
   창동의 온라인 멘토링에 지원할 수 있지만, 최종 제출 시간 순서로 20개사만 뽑고 멘토링이 12월 20일에 끝나므로 서둘러 신청해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.7
 sources:

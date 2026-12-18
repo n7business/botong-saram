@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-16'
   quote: 외국인투자에 해당하면 투자금이 들어오기 전에 미리 신고 해야 합니다
   source: 헬프미 법률사무소 블로그
+- url: https://www.help-me.kr/blog/article/listed-company-korea-subsidiary-fdi-case/
+  author: 박효연 변호사(헬프미 법률사무소)
+  seen: '2026-12-19'
+  quote: 즉 지분 10%는 필수 요건이 아닙니다.
+  source: 헬프미 법률사무소 블로그
 first_seen: '2026-12-16'
-last_confirmed: '2026-12-16'
+last_confirmed: '2026-12-19'
 review_by: null
 supersedes: null
 superseded_by: null

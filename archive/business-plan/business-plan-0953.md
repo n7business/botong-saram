@@ -3,7 +3,7 @@ id: business-plan-0953
 domain: business-plan
 claim: 건강기능식품·기능성 식품을 파는 중소기업은 2026-12-18까지 「2027 두바이 비타쇼」 한국관 참가를 신청할 수 있습니다. 부스임차료·장치비는
   9㎡분의 70%만 지원되고 9㎡를 넘는 비용은 100% 기업이 부담하므로, 부스 크기를 정하기 전에 자부담액을 계산해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0941
 domain: business-plan
 claim: 상시근로자 5인 이상 기업·단체는 2026-12-18 15:00까지 「2027년 서울영커리언스 인턴십」 참여기업으로 신청하면, 인턴을
   선발·매칭받고 실습지원비의 50%와 운영지원비를 월 최대 30만 원까지 지원받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.8
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-07'
 last_confirmed: '2026-12-07'
-review_by: null
+review_by: '2026-12-18'
 supersedes: null
 superseded_by: null
 experiment: null

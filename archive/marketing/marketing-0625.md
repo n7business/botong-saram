@@ -2,7 +2,8 @@
 id: marketing-0625
 domain: marketing
 claim: 같은 홈페이지를 www 유무 등 여러 주소나 같은 내용의 여러 사이트로 열어 두면 네이버가 중복으로 판정해 노출에 불이익을 줄 수 있으므로,
-  대표 주소 하나를 정해 나머지를 301로 이동시키고 그게 어려우면 rel="canonical"로 대표 주소를 적어야 합니다.
+  사이트는 하나로 운영하며 대표 주소를 정해 나머지를 301로 이동시키고(어려우면 rel="canonical"로 대표 주소 지정) 페이지마다 그
+  내용을 정확히 설명하는 제목을 달아야 합니다.
 status: verified
 evidence: policy
 confidence: 0.9

@@ -3,7 +3,7 @@ id: business-plan-0851
 domain: business-plan
 claim: 상시근로자가 5인 이상인 기업만 2026-12-18 15:00까지 온라인으로 「2027년 서울영커리언스 인턴십」 참여를 신청할 수 있으며,
   공고일 기준 최근 6개월 안에 자기 사업장 상시근로자였던 학생은 인턴으로 뽑을 수 없습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.88
 sources:

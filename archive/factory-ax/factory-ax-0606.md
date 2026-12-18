@@ -17,8 +17,13 @@ sources:
   seen: '2026-12-18'
   quote: 기존 제조 인력의 교육·훈련과 직무 전환에 미리 대비할 필요가 있다
   source: 산업일보
+- url: https://www.hellot.net/news/article.html?no=117292
+  author: 박성현 지피커뮤니케이션즈 대표 (헬로티 칼럼)
+  seen: '2026-12-19'
+  quote: 첫째, 로봇보다 데이터부터 챙겨야 한다.
+  source: 헬로티
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-18'
+last_confirmed: '2026-12-19'
 review_by: null
 supersedes: null
 superseded_by: null

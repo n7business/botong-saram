@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-15'
   quote: 기업의 예방 활동이 감경 판단에서 어떻게 고려되는지 등을 설명하였다
   source: 개인정보보호위원회
+- url: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12740
+  author: 개인정보보호위원회
+  seen: '2026-12-19'
+  quote: ①보호 투자, ②CEO·CPO의 책임이행, ③추가 안전조치 등 최대 40% 필수 감경
+  source: 개인정보보호위원회
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-19'
 review_by: '2027-06-13'
 supersedes: null
 superseded_by: null

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 강원대학교 앵커사업단의 특성화 산업(바이오헬스·반도체·CCUS·푸드테크·ICT) 연계 지자체에 있는 기업은 2026-12-18까지 이메일(delayk@kangwon.ac.kr)로
   신청하면 「기술사업화 바우처(BIZ-UP)」에서 기업진단·성장전략, 사업화·투자유치(BM 설계·홍보영상·IR 컨설팅), R&D 기획 가운데 하나의
   트랙을 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.82
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0609
 domain: business-plan
 claim: 경남 함안군 2027년 과수 고품질 시설현대화사업은 국립농산물품질관리원에 농업경영정보를 등록한 농업인만 신청할 수 있으므로, 등록하지
   않은 과수 농가는 2026-12-18 마감 전에 등록부터 마쳐야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0854
 domain: business-plan
 claim: 중랑창업지원센터 독립형(4인) 사무실은 무상이 아니어서 보증금 120만 원에 월 임대료 20만 원(부가세 별도)을 분기마다 미리 내고
   관리비 약 10만 원도 매달 따로 내야 하므로, 2026-12-18 18:00 마감 전에 고정비부터 계산해 봐야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.88
 sources:
