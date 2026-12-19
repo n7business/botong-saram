@@ -3,7 +3,7 @@ id: ai-tools-0620
 domain: ai-tools
 claim: 클로드 코드에서 opusplan처럼 계획 모드에 비싼 모델을 쓰고 있다면 v2.1.326부터 계획 모드의 자동 압축도 그 모델로 처리되어
   비용이 더 들 수 있으므로, 긴 계획 세션의 사용량을 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

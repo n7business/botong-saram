@@ -3,7 +3,7 @@ id: ai-tools-0621
 domain: ai-tools
 claim: 셸 시작 파일(.zshrc 등)에 실행되면 곤란한 명령이 들어 있다면 클로드 코드에 CLAUDE_CODE_DISABLE_SHELL_HEAD_START=1을
   설정해야 한다. v2.1.327부터는 첫 Bash 명령을 승인하기 전, 심지어 거부하더라도 셸 시작 파일이 먼저 실행될 수 있기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

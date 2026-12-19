@@ -3,7 +3,7 @@ id: ai-tools-0618
 domain: ai-tools
 claim: 클로드 코드가 작업마다 허락을 구하게 하려면 permissions.defaultMode를 설정에 직접 적어 두어야 한다. v2.1.326부터는
   모드를 정하지 않은 세션이 조직 정책을 아직 불러오지 못했을 때 수동(Manual)이 아니라 auto mode로 시작하기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

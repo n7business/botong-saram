@@ -3,7 +3,7 @@ id: ai-tools-0612
 domain: ai-tools
 claim: AI가 만든 앱이나 업무 화면은 코드·스크린샷·시안과 같은 겉모습만 보고 완성으로 판단하지 말고, 직접 또는 Playwright 같은
   도구로 실제 화면을 사용자처럼 눌러 저장·확인창·등록 요청 같은 핵심 기능이 제대로 동작하는지 확인해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

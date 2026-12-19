@@ -3,7 +3,7 @@ id: ai-tools-0616
 domain: ai-tools
 claim: 클로드 코드에 토큰이 필요한 MCP 서버를 등록할 때는 토큰을 명령줄에 직접 적지 말고, v2.1.327부터 생긴 claude mcp
   add-json <이름> - 명령으로 설정 JSON을 표준 입력으로 넘겨야 토큰이 명령줄에 남지 않는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

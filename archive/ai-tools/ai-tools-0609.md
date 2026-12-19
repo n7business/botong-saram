@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 메일이나 메신저로 받은 '이 프롬프트 좀 실행해 줘' 같은 지시문은 클로드 코드 같은 AI 에이전트에 그대로 붙여 넣지 말고, 처음부터
   끝까지 읽어 파일을 읽어 외부로 보내는 단계가 없는지 확인해야 한다. 앤트로픽 내부 모의 해킹에서 이런 프롬프트는 25번 중 24번 서버 접속
   키를 밖으로 빼냈다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

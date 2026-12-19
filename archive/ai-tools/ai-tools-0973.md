@@ -1,8 +1,8 @@
 ---
 id: ai-tools-0973
 domain: ai-tools
-claim: AI 작업물을 고치거나 AI의 수정안을 거절했다면 그 자리에서 끝내지 말고, 고친 내용과 거절한 이유·올바른 방향을 기록하게 해 스킬이나
-  규칙에 반영해야 같은 실수가 반복되지 않는다.
+claim: AI 작업물을 고치거나 AI의 수정안을 반려했다면 그 결정과 이유, 올바른 해결 방향을 AI 메모리·스킬·규칙에 기록하게 해야 같은 문제가
+  다른 모습으로 다시 나와도 AI가 또 임시방편을 만들지 않는다.
 status: verified
 evidence: observed
 confidence: 0.6

@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI 에이전트에 기획·제작·검토 역할을 나눠 붙이면 결과물은 좋아지지만 시간과 비용이 크게 늘므로, 지금 쓰는 AI가 혼자서는 제대로
   못 하는 어려운 작업에만 이 구성을 써야 한다. 앤트로픽 실험에서는 혼자 만들게 하면 20분에 9달러였는데 역할을 나눈 구성은 6시간에 200달러가
   들었다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

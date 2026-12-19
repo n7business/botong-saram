@@ -18,7 +18,7 @@ sources:
   quote: 사업주 확인이 없어도 근로자가 직접 근로복지공단에 산재 요양급여를 신청할 수 있습니다
   source: 박실로 노무사 블로그
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-20'
 review_by: '2027-06-13'
 supersedes: null
 superseded_by: null

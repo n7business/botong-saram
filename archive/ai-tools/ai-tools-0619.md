@@ -3,7 +3,7 @@ id: ai-tools-0619
 domain: ai-tools
 claim: 클로드 코드 권한 설정이나 훅·스킬 파일을 고친 뒤에는 v2.1.327 이상에서 /status를 열어 무시된 권한 설정이나 한 번도 걸리지
   않는 훅 조건이 없는지 확인해야 한다. 설정이 잘못돼도 오류 없이 무시될 수 있기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

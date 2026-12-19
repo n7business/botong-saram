@@ -3,7 +3,7 @@ id: ai-tools-0617
 domain: ai-tools
 claim: API 키나 게이트웨이로 클로드 코드 auto mode를 쓰면서 무료 대상이 아니라 요금이 붙는 안전 검사로 돌아가고 있다면 지금 바로
   설정을 점검해야 한다. 곧 나올 버전에서 이 대체 경로가 없어져, 검사하던 작업마다 확인을 묻거나 거부하게 되기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
