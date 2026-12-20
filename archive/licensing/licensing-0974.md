@@ -3,7 +3,7 @@ id: licensing-0974
 domain: licensing
 claim: 2011년 법 개정으로 출국만기보험 가입 대상이 4인 이하 사업장까지 넓어졌으므로, 외국인근로자를 쓰는 소규모 사업주도 직원 수가 적다는
   이유로 출국만기보험을 빠뜨리면 안 됩니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제13조
   effective: '2011-08-01'
+  revised_note: 2026-12-10 시행 일부개정(공포 2026-06-09) 반영 필요; 시행예정 2027-06-10
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 출국만기보험

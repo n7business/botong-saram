@@ -3,7 +3,7 @@ id: licensing-0961
 domain: licensing
 claim: '''어디서나 민원''을 쓰면 사업자등록증명·공장등록증명·건축물대장 같은 민원의 처리 결과를 먼 처리기관까지 가지 않고 직접 지정한 가까운
   행정기관에서 받을 수 있으므로, 처리기관이 먼 사업자는 정부24나 가까운 창구에서 신청하면서 수령기관을 지정하면 됩니다.'
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-12-15'
+  revised_note: 2026-12-03 시행 개정(공포 2026-06-02) 반영 필요
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

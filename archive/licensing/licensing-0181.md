@@ -3,7 +3,7 @@ id: licensing-0181
 domain: licensing
 claim: 예산·기금이 불법으로 지출되는 것을 알게 된 사업자는 국민신문고에 예산낭비신고를 할 수 있고, 접수일부터 30일 안에 처리 결과를 받으며,
   타당한 신고로 인정되면 20만~600만원의 포상금을 받을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 국가재정법
   article: 제100조
   effective: '2026-11-10'
+  revised_note: 2026-12-16 시행 개정(공포 2026-12-16) 반영 필요; 시행예정 2027-01-01
+  current_effective: '2026-12-16'
 contributor: null
 tags:
 - 국민신문고

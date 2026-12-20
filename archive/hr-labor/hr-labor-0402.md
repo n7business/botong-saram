@@ -3,7 +3,7 @@ id: hr-labor-0402
 domain: hr-labor
 claim: 유해·위험 화학물질을 다루는 사업장에서는 화재·폭발·누출 사고가 평소 가동 중보다 설비를 새로 놓거나 유지·보수하는 작업 중에 주로 났으므로,
   배관 설치나 설비 정비 같은 비정기 작업 전에는 반드시 위험요인을 확인하고 고쳐 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 산업안전보건법
   article: 제36조
   effective: '2026-12-18'
+  revised_note: 2026-12-08 시행 일부개정(공포 2026-04-07) 반영 필요; 시행예정 2027-01-01, 2027-01-08,
+    2027-01-28
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산업안전

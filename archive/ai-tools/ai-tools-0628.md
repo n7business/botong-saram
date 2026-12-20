@@ -3,7 +3,7 @@ id: ai-tools-0628
 domain: ai-tools
 claim: 클로드 코드 예약 작업으로 업무를 자동으로 돌리고 있다면 v2.1.329로 업데이트한 뒤 /tasks에서 예약 작업이 남아 있는지 확인하고
   빠진 것은 다시 등록해야 한다. 이 버전부터는 이전 버전에서 저장한 예약 작업 대부분을 새로 로그인한 세션에서 다시 예약해야 하기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

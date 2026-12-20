@@ -3,7 +3,7 @@ id: hr-labor-0379
 domain: hr-labor
 claim: 곤돌라·크레인 작업이나 밀폐공간 작업처럼 유해·위험한 일을 시키는 사업주는 그 일을 하는 직원에게 특별교육을 해야 하며, 하지 않으면
   감독에서 과태료를 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 산업안전보건법
   article: 제29조
   effective: '2026-12-15'
+  revised_note: 2026-12-08 시행 일부개정(공포 2026-04-07) 반영 필요; 시행예정 2027-01-01, 2027-01-08,
+    2027-01-28
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산업안전

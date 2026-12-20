@@ -3,7 +3,7 @@ id: law-basics-1026
 domain: law-basics
 claim: 한국자산관리공사의 자산매각 같은 판매입찰도 이제 공정위 입찰담합 감시 대상이므로, 공공기관 자산을 사는 입찰에서도 다른 입찰자와 가격을
   짜면 안 됩니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제40조
   effective: '2021-12-30'
+  revised_note: 2026-10-02 시행분(공포 2026-09-29) 등 기준일 이후 개정 다수 반영 필요; 시행예정 2027-02-07,
+    2027-09-09
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 입찰담합

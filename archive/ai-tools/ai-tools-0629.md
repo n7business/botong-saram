@@ -3,7 +3,7 @@ id: ai-tools-0629
 domain: ai-tools
 claim: '클로드 코드에서 훅으로 위험한 작업을 막고 있다면 막아야 하는 훅마다 "onFailure": "block"을 넣어야 한다. v2.1.329부터
   Code Mode에서는 오류가 난 PreToolUse 훅이 더 이상 작업을 거부하지 않기 때문이다.'
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

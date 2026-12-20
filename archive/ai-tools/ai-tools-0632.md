@@ -3,7 +3,7 @@ id: ai-tools-0632
 domain: ai-tools
 claim: 클로드 코드의 /code-review는 v2.1.328부터 버그와 CLAUDE.md 규칙 위반만 알려 주므로, 중복 코드 정리나 단순화·효율
   개선까지 점검받으려면 /simplify를 따로 실행해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

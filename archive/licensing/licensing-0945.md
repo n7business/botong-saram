@@ -3,7 +3,7 @@ id: licensing-0945
 domain: licensing
 claim: 고용허가서를 신청할 때 사업주는 고용센터 알선과 사업주 근로자 선택 가운데 하나를 고를 수 있고, 사업주 근로자 선택을 고르면 발급 가능
   기간에 EPS 홈페이지에서 3배수로 알선된 외국인을 직접 면접해 채용한 뒤 고용센터에서 고용허가서를 받으면 됩니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제8조
   effective: '2026-12-15'
+  revised_note: 2026-12-10 시행 일부개정(공포 2026-06-09) 반영 필요; 시행예정 2027-06-10
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 외국인고용

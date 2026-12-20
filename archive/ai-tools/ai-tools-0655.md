@@ -3,7 +3,7 @@ id: ai-tools-0655
 domain: ai-tools
 claim: AI 모델의 생각 깊이(추론 강도) 설정은 기본으로 가장 높은 단계에 두지 말아야 한다. 화자 계산으로 GPT 6.2 아스트라의 그림
   한 장 값이 하이는 약 12센트, X하이는 약 18센트였지만 Max는 약 89센트로 크게 뛰었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

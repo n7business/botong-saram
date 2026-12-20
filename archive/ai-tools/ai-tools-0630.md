@@ -3,7 +3,7 @@ id: ai-tools-0630
 domain: ai-tools
 claim: 인터넷에서 받은 폴더를 클로드 코드로 열 때는 신뢰 확인창을 그냥 넘기지 말고, v2.1.329부터 표시되는 '이 폴더의 훅이 어디에
   선언돼 있는지' 경고를 읽어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

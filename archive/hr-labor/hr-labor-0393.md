@@ -3,7 +3,7 @@ id: hr-labor-0393
 domain: hr-labor
 claim: 장기요양보험료율이 2027년 1월부터 0.9448%에서 0.9994%로 올라 건강보험료 대비 13.14%에서 13.90%가 되므로, 급여에서
   장기요양보험료를 직접 계산해 공제하는 사업주는 2027년 1월 급여부터 이 비율을 바꿔야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.93
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 노인장기요양보험법
   article: 제9조
   effective: '2027-01-01'
+  revised_note: 2026-11-27 시행 개정(공포 2026-05-26) 반영 필요
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 장기요양보험

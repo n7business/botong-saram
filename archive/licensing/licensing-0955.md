@@ -3,7 +3,7 @@ id: licensing-0955
 domain: licensing
 claim: 노동관계의 판정·조정, 행정심판, 국세심판, 특허심판은 민원처리법이 아니라 각 개별 법률의 절차를 따르므로, 부당해고 구제나 인허가 처분
   취소를 원하는 사업자는 국민신문고 민원이 아니라 노동위원회나 행정심판 같은 정식 절차로 청구해야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제3조
   effective: '2026-12-15'
+  revised_note: 2026-12-03 시행 개정(공포 2026-06-02) 반영 필요
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 민원처리법

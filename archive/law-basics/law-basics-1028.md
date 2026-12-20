@@ -3,7 +3,7 @@ id: law-basics-1028
 domain: law-basics
 claim: 고객이 서면, 이메일, 팩스로 개인정보 열람·정정·삭제·처리정지를 요구하면, 사업자는 요구한 사람이 본인이거나 정당한 대리인인지 확인한
   뒤 지체 없이 조치해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 개인정보 보호법 시행령
   article: 제41조
   effective: '2026-12-16'
+  revised_note: 2026-11-10 시행 개정(공포 2026-11-10) 반영 필요
+  current_effective: '2026-11-10'
 contributor: null
 tags:
 - 개인정보

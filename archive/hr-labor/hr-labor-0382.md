@@ -2,7 +2,7 @@
 id: hr-labor-0382
 domain: hr-labor
 claim: 직원의 작업장에 유해물질 노출이 있으면 사업주는 작업환경측정을 해야 하며, 측정하지 않으면 감독에서 과태료를 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:
@@ -21,6 +21,9 @@ law_ref:
   law: 산업안전보건법
   article: 제125조
   effective: '2026-12-15'
+  revised_note: 2026-12-08 시행 일부개정(공포 2026-04-07) 반영 필요; 시행예정 2027-01-01, 2027-01-08,
+    2027-01-28
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산업안전

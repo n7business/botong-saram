@@ -3,7 +3,7 @@ id: ai-tools-0633
 domain: ai-tools
 claim: 클로드 코드의 MCP 연결이나 설정이 갑자기 초기화된 적이 있다면 v2.1.329 이상으로 업데이트해야 한다. 이전 버전에서는 네트워크가
   멈추거나 파일이 잠긴 상태에서 저장하면 ~/.claude.json이 기본값으로 초기화되는 문제가 있었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

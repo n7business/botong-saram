@@ -3,7 +3,7 @@ id: licensing-0975
 domain: licensing
 claim: 2024년부터 외국인근로자가 법 제25조제1항제2호 사유로 사업장을 옮겨 온 경우에는 근로계약 기간이 1개월 미만이어도 재고용 신청을
   할 수 있으므로, 이런 근로자를 받은 사업주는 근무 기간이 짧다는 이유로 재고용을 포기하지 말아야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.6
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 외국인근로자의 고용 등에 관한 법률
   article: 제18조의2, 제25조
   effective: '2026-12-16'
+  revised_note: 2026-12-10 시행 일부개정(공포 2026-06-09) 반영 필요; 시행예정 2027-06-10
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 재고용

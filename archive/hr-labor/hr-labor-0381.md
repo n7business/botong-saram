@@ -2,7 +2,7 @@
 id: hr-labor-0381
 domain: hr-labor
 claim: 안전검사 대상인 크레인을 검사받지 않은 채 쓰면 과태료를 받으므로, 크레인을 쓰는 사업주는 검사 주기와 합격 여부를 먼저 확인해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -21,6 +21,9 @@ law_ref:
   law: 산업안전보건법
   article: 제93조
   effective: '2026-12-15'
+  revised_note: 2026-12-08 시행 일부개정(공포 2026-04-07) 반영 필요; 시행예정 2027-01-01, 2027-01-08,
+    2027-01-28
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산업안전

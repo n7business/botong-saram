@@ -3,7 +3,7 @@ id: law-basics-1025
 domain: law-basics
 claim: 공공기관 입찰에서 다른 업체와 낙찰자나 투찰가격을 미리 짜면 공정위 입찰담합징후분석시스템(BRIAS)에 담합 징후가 잡혀 조사를 받을
   수 있습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 독점규제 및 공정거래에 관한 법률
   article: 제40조
   effective: '2021-12-30'
+  revised_note: 2026-10-02 시행분(공포 2026-09-29) 등 기준일 이후 개정 다수 반영 필요; 시행예정 2027-02-07,
+    2027-09-09
+  current_effective: '2026-10-02'
 contributor: null
 tags:
 - 입찰담합

@@ -3,7 +3,7 @@ id: ai-tools-0627
 domain: ai-tools
 claim: 채용할 때 사전 과제를 낸다면 지원자에게 보내기 전에 최신 AI에게 같은 시간 제한으로 먼저 풀려 봐야 한다. AI가 그 시간 안에 풀어
   버리는 과제로는 지원자 실력을 가려낼 수 없기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0644
 domain: ai-tools
 claim: AI가 만든 코드가 늘면서 깃허브 액션 요금이 오른다면, 테스트 수를 줄이기 전에 이미 통과한 것과 똑같은 코드를 병합 후 다시 처음부터
   검사하는 중복 실행이 있는지부터 확인해 없애야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

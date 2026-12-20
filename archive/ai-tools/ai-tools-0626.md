@@ -3,7 +3,7 @@ id: ai-tools-0626
 domain: ai-tools
 claim: AI 모델이나 프롬프트를 바꿀지 시험으로 정할 때는 질문 몇 개를 한 번씩만 돌려 보고 판단하지 말고, 같은 질문을 여러 번 돌려 결과가
   얼마나 흔들리는지 함께 봐야 한다. 몇 %p 차이는 우연일 수 있기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

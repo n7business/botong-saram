@@ -2,7 +2,7 @@
 id: hr-labor-0380
 domain: hr-labor
 claim: 용접흄·니켈·유리섬유 같은 유해물질에 노출되는 직원을 둔 사업주는 그 직원에게 특수건강진단을 받게 해야 하며, 하지 않으면 과태료를 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -21,6 +21,9 @@ law_ref:
   law: 산업안전보건법
   article: 제130조
   effective: '2026-12-15'
+  revised_note: 2026-12-08 시행 일부개정(공포 2026-04-07) 반영 필요; 시행예정 2027-01-01, 2027-01-08,
+    2027-01-28
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 산업안전

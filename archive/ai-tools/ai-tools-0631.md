@@ -3,7 +3,7 @@ id: ai-tools-0631
 domain: ai-tools
 claim: MCP 서버나 웹사이트에서 받은 PDF·이미지·워드·엑셀 파일을 클로드 코드가 읽지 못하고 .bin 파일로 저장한다면 v2.1.329
   이상으로 업데이트해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 예비창업자나 창업 5년 이내 기업은 2026-12-20 23:59까지 이메일(bi@kau.ac.kr)로 신청하면 고양시 한국항공대학교
   창업보육센터 입주를 노려볼 수 있지만, 입주비가 평당 월 44,000원(부가세 포함)이므로 9평이면 월 396,000원, 20평이면 월 880,000원을
   미리 잡아 두어야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-12'
 last_confirmed: '2026-12-12'
-review_by: null
+review_by: '2026-12-20'
 supersedes: null
 superseded_by: null
 experiment: null

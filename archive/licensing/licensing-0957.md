@@ -3,7 +3,7 @@ id: licensing-0957
 domain: licensing
 claim: 국가나 지자체의 행정권한을 위임·위탁받아 행사하는 협회·조합 같은 법인·단체도 민원처리법상 행정기관에 들어가므로, 위탁기관인 협회나 조합의
   인허가·등록 업무 처리에 문제가 있는 사업자는 민간 단체라고 포기하지 말고 민원을 낼 수 있습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제2조
   effective: '2026-12-15'
+  revised_note: 2026-12-03 시행 개정(공포 2026-06-02) 반영 필요
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 민원처리법

@@ -3,7 +3,7 @@ id: law-basics-0540
 domain: law-basics
 claim: 요가업과 필라테스업은 2025년 11월 「중요한 표시·광고사항 고시」 개정으로 가격표시제 적용 대상에 새로 들어갔으므로, 요가·필라테스
   사업자도 요금·환불기준 같은 중요정보를 표시해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 중요한 표시·광고사항 고시
   article: null
   effective: 2025-11
+  revised_note: 고시 발령일 2025-11-12가 기준일(2025-11)보다 늦어 true로 판정; 이미 반영한 개정분인지 확인 필요
+  current_effective: '2025-11-12'
 contributor: null
 tags:
 - 요가

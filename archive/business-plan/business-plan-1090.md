@@ -3,7 +3,7 @@ id: business-plan-1090
 domain: business-plan
 claim: 충남 지역 청년 창업팀은 2026-12-20까지 호서대 「청년창업 리빙랩」(10팀 내외)에 지원할 수 있으며, 여기서 우수 3팀에 들면
   2027 창업중심대학 서류평가를 면제받을 수 있으므로, 2027년 창업중심대학에 지원할 계획이라면 이 프로그램을 먼저 노려볼 만합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.65
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-12'
 last_confirmed: '2026-12-12'
-review_by: null
+review_by: '2026-12-20'
 supersedes: null
 superseded_by: null
 experiment: null

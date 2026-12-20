@@ -3,7 +3,7 @@ id: licensing-0988
 domain: licensing
 claim: 법인지방소득세 신고와 주민세(종업원분) 신고는 '어디서나 민원' 대상이라 처리기관까지 가지 않고 가까운 행정기관에 방문해 신청할 수 있지만,
   정부24로는 신청할 수 없으므로 '다른 행정기관 등을 이용한 민원사항 신청서'(어디서나민원신청서)를 미리 작성해 가야 합니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 민원 처리에 관한 법률
   article: 제14조
   effective: '2026-12-16'
+  revised_note: 2026-12-03 시행 개정(공포 2026-06-02) 반영 필요
+  current_effective: '2026-12-03'
 contributor: null
 tags:
 - 어디서나민원

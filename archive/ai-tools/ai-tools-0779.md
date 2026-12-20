@@ -15,7 +15,7 @@ sources:
   source: Anthropic Engineering 블로그
 first_seen: '2026-11-25'
 last_confirmed: '2026-11-25'
-review_by: '2026-12-20'
+review_by: '2026-12-25'
 supersedes: null
 superseded_by: null
 experiment: null

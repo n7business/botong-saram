@@ -3,7 +3,7 @@ id: licensing-0464
 domain: licensing
 claim: 국민신문고 예산낭비신고와 예산절감제안은 접수일부터 30일 안에 처리결과를 알려 주고, 타당한 예산낭비신고에는 20만원~600만원의 포상금을
   주므로, 관급공사·보조사업 현장에서 불법 지출을 목격한 사업자는 일반 민원이 아니라 예산낭비신고로 내야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 국가재정법
   article: null
   effective: '2026-11-22'
+  revised_note: 2026-12-16 시행 개정(공포 2026-12-16) 반영 필요; 시행예정 2027-01-01
+  current_effective: '2026-12-16'
 contributor: null
 tags:
 - 예산낭비신고
