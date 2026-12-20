@@ -9,3 +9,7 @@
 ## 출처
 - 캡선생 김용석 (@kap_writing) · 2026-11-09 · https://www.threads.com/@kap_writing/post/Dfd470jn_SD
   > 2년 가까이 매주 한 편씩 에피소드를 올리고 있다.
+- 캡선생 김용석 (@kap_writing) · 2026-11-03 · https://www.threads.com/@kap_writing/post/De_gDx9n-La
+  > 남이 읽든 읽지 않든 365일 매일 글을 썼다.
+- 캡선생 김용석 (@kap_writing) · 2026-11-03 · https://www.threads.com/@kap_writing/post/De85FGTnxdv
+  > 꾸준히 콘텐츠를 세상에 내놓다 보니 생각지도 못한 놀라운 일들이 계속 생긴다.

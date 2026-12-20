@@ -9,3 +9,5 @@
 ## 출처
 - 법제처 국가법령정보센터 · 2026-11-21 · https://www.law.go.kr/LSW/legalCopyright.do?menuId=803&subMenuId=79
   > 국문 법령정보가 우선권을 가집니다.
+- 법제처 · 2026-11-11 · https://www.law.go.kr/LSW/lawPetitionForm.do?menuId=13&subMenuId=79
+  > 국문 법령과 외국어번역 법령정보 간에 의미상 차이가 있는 경우에는 국문 법령정보가 우선권을 가집니다.

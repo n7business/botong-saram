@@ -9,3 +9,5 @@
 ## 출처
 - 박효연 변호사(헬프미 법률사무소) · 2026-12-03 · https://www.help-me.kr/blog/article/holdover-director-resignation-registration/
   > 후임이 취임하기 전에는 퇴임등기만 따로 할 수 없고, 등기 기간은 후임 취임일부터 계산합니다.
+- 박효연 변호사(헬프미 법률사무소) · 2026-11-21 · https://www.help-me.kr/blog/article/2026-year-end-corporate-registration-checklist/
+  > 결원 시 후임 취임 전 퇴임등기만 단독 신청 불가.
