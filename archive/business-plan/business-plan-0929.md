@@ -3,7 +3,7 @@ id: business-plan-0929
 domain: business-plan
 claim: 인천에 본사·공장·연구소를 둔 창업 7년 이내(신산업 10년 이내) 4차산업·바이오융합 분야 스타트업은 2026-12-21 16:00까지
   온라인으로 신청해 뽑히면 MWC 2027 4YFN 한국관 개별 부스와 항공·숙박·홍보물 등 참가경비 500만 원 이내를 지원받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-07'
 last_confirmed: '2026-12-07'
-review_by: null
+review_by: '2026-12-21'
 supersedes: null
 superseded_by: null
 experiment: null

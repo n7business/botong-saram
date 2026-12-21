@@ -3,7 +3,7 @@ id: ai-tools-0660
 domain: ai-tools
 claim: 클로드 코드 세션 여러 개를 worktree로 나눠 동시에 돌리고 있다면 v2.1.330 이상으로 업데이트해야 한다. 이전 버전에서는
   한 세션에서 worktree를 닫을 때 다른 세션이 아직 작업 중인 worktree까지 지워질 수 있었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

@@ -1,8 +1,8 @@
 ---
 id: marketing-1162
 domain: marketing
-claim: redirect가 여러 번 이어지면 네이버 검색로봇이 수집하지 않을 수 있습니다. 그러니 연속 redirect는 5회를 넘기지 말고,
-  중간에 거치는 주소도 모두 robots.txt에서 수집을 허용해야 합니다.
+claim: redirect가 여러 번 이어지면 네이버 검색로봇이 수집하지 않을 수 있으므로 연속 redirect는 5회를 넘기지 말고, 중간에 거치는
+  주소도 모두 robots.txt에서 수집을 허용하며, 홈페이지 개편 뒤 한동안은 기존에 검색에 나오던 옛 주소의 redirect도 유지해야 합니다.
 status: verified
 evidence: policy
 confidence: 0.85
@@ -25,5 +25,6 @@ tags:
 - redirect
 - 사이트개편
 verified_by: 공식 출처
+mentions: 1
 ---
 주소가 A→B→C처럼 줄줄이 이동하며 로봇에 정해진 횟수를 넘기거나, 자기 자신으로 끝없이 되돌아오면 검색로봇은 그 페이지를 수집하지 않습니다. 네이버는 연속 redirect를 5회 넘게 쓰지 않기를 권합니다. 처음 주소와 최종 주소가 수집 가능해도 중간 주소 하나가 robots.txt로 막혀 있으면 수집이 안 될 수 있습니다. 최종 도착 주소도 실제로 있는 정상 페이지여야 합니다. 브라우저로 눈으로 보기만 해서는 확인하기 어려우니 개발자 도구를 쓰거나 기술 담당자에게 점검을 맡기세요.

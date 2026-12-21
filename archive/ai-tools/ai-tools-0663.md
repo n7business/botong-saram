@@ -3,7 +3,7 @@ id: ai-tools-0663
 domain: ai-tools
 claim: 클로드 코드 설정의 deniedMcpServers에 이름을 적어 claude.ai 커넥터를 막고 있다면 v2.1.330부터는 같은 주소를
   쓰는 다른 커넥터까지 막으려면 이름 대신 정확한 서버 URL을 적어야 한다. 이제 이름 항목은 그 이름의 커넥터 하나만 숨기기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0668
 domain: ai-tools
 claim: AI로 만든 자동화 도구는 내가 기억해서 열게 두지 말고 월말 정산·주간 보고 같은 정해진 일정이나 예약 실행에 붙여야 하는데, 한 실무자의
   도구 16개 중 계속 쓰인 12개 가운데 10개가 달력 일정에 붙어 있었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

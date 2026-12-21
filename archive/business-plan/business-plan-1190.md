@@ -17,8 +17,13 @@ sources:
   seen: '2026-12-19'
   quote: 현지 고객 확보 애로(49.1%)와 현지 잠재 고객 발굴·연결 지원 수요(56.4%) 확인
   source: 스타트업레시피 뉴스레터
+- url: https://startuprecipe.co.kr/archives/invest-newsletter/5845495
+  author: 주승호 기자
+  seen: '2026-12-22'
+  quote: 다만 가장 큰 애로사항은 현지 고객 확보(49.1%)였습니다.
+  source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-18'
-last_confirmed: '2026-12-19'
+last_confirmed: '2026-12-22'
 review_by: '2027-04-17'
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: ai-tools-0659
 domain: ai-tools
 claim: 클로드 코드를 사람 없이 자동으로 돌리면서 작업 폴더나 상위 폴더를 rm으로 지우는 단계가 있다면 v2.1.330부터는 그 단계가 실행되지
   않는다는 점을 확인해야 한다. 이런 rm 명령은 이제 승인을 요구하고, 승인할 사람이 없으면 거부되기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

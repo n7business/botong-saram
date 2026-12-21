@@ -1,4 +1,4 @@
-# 스레드에서 짧은 글은 조회수와 바이럴에 유리하고 긴 글은 전환을 만드는 데 쓰므로, 짧은 글로 노출을 얻고 긴 글로 문의·구매를 이끌어야 한다는 것이 빌리쌤의 주장이다.
+# 스레드에서 짧은 글은 조회수와 바이럴에 유리하고 긴 글은 팔로워와 전환을 만드는 데 유리하므로, 짧은 글로 노출을 얻고 긴 글로 팔로워를 모아 문의·구매를 이끌도록 글 길이를 목적에 따라 나눠 써야 한다는 것이 빌리쌤의 주장이다.
 
 👥 출처 2곳 · 빌리쌤 (@billy___ssam), 커리어노마드 (@careernomad_)
 
@@ -17,3 +17,17 @@
   > 단문으로 조회수를, 장문으로 팔로워를 모았다.
 - 빌리쌤 (@billy___ssam) · 2026-11-22 · https://www.threads.com/@billy___ssam/post/Df7AMKUFJta
   > 9. 짧은 글은 바이럴, 긴 글로 전환을 만들기
+- 빌리쌤 (@billy___ssam) · 2026-11-15 · https://www.threads.com/@billy___ssam/post/DfrkCqgD0nI
+  > 단문으로 조회수를, 장문으로 팔로워를 모았다.
+- 빌리쌤 (@billy___ssam) · 2026-11-15 · https://www.threads.com/@billy___ssam/post/DfrjnUvjyr2
+  > 단문=조회수, 장문=팔로워 전략적 성장하기.
+- 빌리쌤 (@billy___ssam) · 2026-11-15 · https://www.threads.com/@billy___ssam/post/Dfrlf4PjxPW
+  > 짧은 글은 바이럴, 긴 글로 전환을 만들기
+- 빌리쌤 (@billy___ssam) · 2026-11-13 · https://www.threads.com/@billy___ssam/post/Dfo1PN-jZLS
+  > 단문으로 조회수를, 장문으로 팔로워를 모았다.
+- 빌리쌤 (@billy___ssam) · 2026-11-13 · https://www.threads.com/@billy___ssam/post/Dfo06S7DYcH
+  > 단문=조회수, 장문=팔로워 전략적 성장하기.
+- 빌리쌤 (@billy___ssam) · 2026-11-10 · https://www.threads.com/@billy___ssam/post/DfhbW4lDwrv
+  > 단문으로 조회수를, 장문으로 팔로워를 모았다.
+- 빌리쌤 (@billy___ssam) · 2026-11-10 · https://www.threads.com/@billy___ssam/post/Dfha-8JDwLB
+  > 단문=조회수, 장문=팔로워 전략적 성장하기.

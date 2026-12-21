@@ -3,7 +3,7 @@ id: business-plan-1223
 domain: business-plan
 claim: 투자·금융에 관심 있는 예비·초기 창업자는 2026-12-21 23:59까지 구글폼으로 신청하면 따로 선정 절차 없이 2026-12-22
   14~17시 서초AICT 우수기업센터에서 열리는 「서리풀 창업 모자이크 토크콘서트」에 참가할 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.75
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-21'
 last_confirmed: '2026-12-21'
-review_by: null
+review_by: '2026-12-21'
 supersedes: null
 superseded_by: null
 experiment: null

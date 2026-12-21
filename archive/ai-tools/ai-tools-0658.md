@@ -3,7 +3,7 @@ id: ai-tools-0658
 domain: ai-tools
 claim: 클로드 코드 예약 작업이나 /loop로 반복 업무를 돌리고 있다면 v2.1.330으로 업데이트한 뒤 예전에 만든 반복 작업을 다시 등록해야
   한다. 이 버전부터 반복 작업은 최대 30일까지 돌지만, 업데이트 전에 만든 작업은 계속 7일 뒤에 끝나기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

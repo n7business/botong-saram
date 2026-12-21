@@ -3,7 +3,7 @@ id: ai-tools-0662
 domain: ai-tools
 claim: claude -p로 결과를 파일에 저장하는 자동 작업을 돌린다면 v2.1.330 이상으로 업데이트해야 한다. 이전 버전에서는 디스크가
   가득 차 저장에 실패해도 아무 메시지 없이 성공(종료 코드 0)으로 끝나 실패를 알아챌 수 없었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

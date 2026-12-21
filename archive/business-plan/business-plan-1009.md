@@ -3,7 +3,7 @@ id: business-plan-1009
 domain: business-plan
 claim: 농식품 분야 예비창업자와 사업 개시 7년 미만 창업기업은 2026-12-21 14:00까지 온라인으로 신청하면, 서울그린바이오허브(옛
   서울먹거리창업센터) 19차 입주기업에 지원해 관리비를 포함한 월 19,600원에 공용 사무공간을 쓸 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

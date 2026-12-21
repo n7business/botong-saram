@@ -4,7 +4,7 @@ domain: business-plan
 claim: 서비스에 AI를 도입하려는 (예비)창업기업 대표와 AI 기업 종사자는 2026-12-21 18:00까지 온라인으로 신청하면 숭실대 캠퍼스타운
   「프로그래밍 머슬캠프」에서 데이터 준비부터 RAG 구성까지 무료로 실습할 수 있습니다. 다만 선착순 40명만 받고 오프라인 5회에 모두 참석해야
   합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

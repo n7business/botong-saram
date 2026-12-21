@@ -2,7 +2,7 @@
 id: licensing-0597
 domain: licensing
 claim: 국민신문고에 공무원 비리 민원을 내면 그 민원은 당사자 공무원이 아니라 상급기관이나 다른 부서에 배정되므로, 인허가 담당 공무원의 금품
-  요구나 비리를 겪은 사업자는 보복이 걱정돼도 국민신문고로 신고할 수 있다.
+  요구나 부당한 요구, 비리를 겪은 사업자는 보복이 걱정돼도 국민신문고로 신고할 수 있다.
 status: candidate
 evidence: policy
 confidence: 0.8

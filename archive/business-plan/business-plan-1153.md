@@ -3,7 +3,7 @@ id: business-plan-1153
 domain: business-plan
 claim: 태안군에 있고 태안군에 실제로 사는 만 18~45세 청년농업인 5명 이상이 참여하는 농업법인은 2026-12-21까지 신청하면 농작업
   대행용 농기계와 부속장비 구입비를 지원받을 수 있지만, 자부담을 마련해야 하고 이메일로 접수했다면 반드시 전화로 접수 여부를 확인해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0661
 domain: ai-tools
 claim: 클로드 코드 창을 여러 개 띄워 쓰다가 바꾼 사용자 설정이 사라진 적이 있다면 v2.1.330 이상으로 업데이트하고 설정을 다시 확인해야
   한다. 이전 버전에서는 여러 프로세스가 동시에 설정을 저장하면 변경 내용이 없어지는 문제가 있었기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
