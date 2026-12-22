@@ -3,7 +3,7 @@ id: factory-ax-0523
 domain: factory-ax
 claim: 제조 AX 기술·제품을 가진 스마트공장 공급기업은 2026-12-22까지 기정원 「AW 2027 AX 공급기업관」에 신청하면 독립부스
   2개 참가비(670만 원 상당)를 지원받을 수 있다. 다만 부스 장치·공사비, 물류비, 전기·인터넷 같은 부대시설 비용은 직접 내야 한다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

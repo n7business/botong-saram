@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-17'
   quote: 2027년 1월 푸른씨앗 가입 대상 사업장 확대를 차질 없이 준비
   source: 근로복지공단 보도자료·공지
+- url: https://www.comwel.or.kr/comwel/noti/pres.jsp?mode=view&article_no=2269897&board_wrapper=%2Fcomwel%2Fnoti%2Fpres.jsp&pager.offset=0&board_no=892
+  author: 근로복지공단
+  seen: '2026-12-23'
+  quote: 내년 1월부터 푸른씨앗 가입 대상이 기존 50인 미만에서 100인 미만 사업장으로 확대된다.
+  source: 근로복지공단 보도자료·공지
 first_seen: '2026-12-17'
-last_confirmed: '2026-12-17'
+last_confirmed: '2026-12-23'
 review_by: '2027-06-15'
 supersedes: null
 superseded_by: null

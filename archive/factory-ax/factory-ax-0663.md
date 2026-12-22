@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-19'
   quote: 중소 제조현장을 위한 피지컬 AI 실증사업 예산 1,728억 원도 새로 편성됐다.
   source: 헬로티
+- url: https://www.hellot.net/news/article.html?no=117351
+  author: 헬로티 김재황 기자
+  seen: '2026-12-23'
+  quote: 중소 제조현장의 피지컬 AI 실증에도 1728억 원을 투입한다.
+  source: 헬로티
 first_seen: '2026-12-19'
-last_confirmed: '2026-12-19'
+last_confirmed: '2026-12-23'
 review_by: null
 supersedes: null
 superseded_by: null

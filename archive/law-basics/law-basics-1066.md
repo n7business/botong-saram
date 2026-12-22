@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-19'
   quote: 중소·영세사업자 사고 수습 긴급지원도 제공할 계획이다
   source: 개인정보보호위원회
+- url: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12749
+  author: 개인정보보호위원회
+  seen: '2026-12-23'
+  quote: 중소·영세사업자 유출사고 긴급 지원, 중대사고 발생 시 관계부처 간 초동조사 공조 등 유출 대응체계도 강화할 예정이다.
+  source: 개인정보보호위원회
 first_seen: '2026-12-19'
-last_confirmed: '2026-12-19'
+last_confirmed: '2026-12-23'
 review_by: null
 supersedes: null
 superseded_by: null

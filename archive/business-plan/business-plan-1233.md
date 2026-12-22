@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-22'
   quote: 제조 창업 활성화 사업의 주관기관을 다음과 같이 모집 공고합니다.
   source: 벤처스퀘어 지원사업 아카이브
+- url: https://startuprecipe.co.kr/archives/invest-newsletter/5845645
+  author: 스타트업레시피 주승호 기자
+  seen: '2026-12-23'
+  quote: 주관기관 21곳을 모집하고 시제품 제작부터 초도양산·투자 연계까지 약 132개 창업기업을 지원
+  source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-22'
-last_confirmed: '2026-12-22'
+last_confirmed: '2026-12-23'
 review_by: null
 supersedes: null
 superseded_by: null

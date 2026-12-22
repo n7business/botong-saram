@@ -3,7 +3,7 @@ id: business-plan-0856
 domain: business-plan
 claim: 창업에 관심 있는 만 39세 이하 대학(원)생은 2026-12-22 18:00까지 온라인으로 신청하면 한국장학재단 창업기숙사(5개 권역,
   총 195명)에 무상으로 입주할 수 있지만, 2027년 2월 졸업(예정)자는 신청할 수 없습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.88
 sources:

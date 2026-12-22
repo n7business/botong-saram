@@ -3,7 +3,7 @@ id: business-plan-1100
 domain: business-plan
 claim: 특허·실용신안·디자인을 등록했거나 출원 중인 제품을 가진 기업이나 개인은 2026-12-22 18:00까지 한국발명진흥회에 온라인으로
   신청하면 「2027 태국 방콕 국제 지식재산·발명·혁신·기술 전시회」에 참가해 시상(대상·아세안 우수발명상·금상 등) 지원을 받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

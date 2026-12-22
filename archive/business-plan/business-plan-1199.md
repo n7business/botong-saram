@@ -3,7 +3,7 @@ id: business-plan-1199
 domain: business-plan
 claim: 업력 7년 미만(신산업 분야는 10년 미만)이고 대표자가 만 39세 이하인 창업기업은 2026-12-22 16:00까지 온라인으로 「2027년도
   종로청년창업센터」 입주를 신청하면, 사무실 보증금·월 임대료·관리비를 전액 지원받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-19'
 last_confirmed: '2026-12-19'
-review_by: null
+review_by: '2026-12-22'
 supersedes: null
 superseded_by: null
 experiment: null

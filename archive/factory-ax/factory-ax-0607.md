@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-15'
   quote: 풀스택 AI 팩토리 , ▲ 제조 암묵지 AI 솔루션 개발
   source: 산업통상부 보도자료
+- url: https://www.kidd.co.kr/news/248582
+  author: 산업일보 임지원 기자
+  seen: '2026-12-23'
+  quote: 숙련 노동자의 경험과 노하우를 AI에 학습시키는 사업과 완전자율공장, 제조 데이터 라이브러리 구축 사업도 추진한다.
+  source: 산업일보
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-23'
 review_by: '2027-03-15'
 supersedes: null
 superseded_by: null

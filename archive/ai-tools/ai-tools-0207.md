@@ -2,7 +2,7 @@
 id: ai-tools-0207
 domain: ai-tools
 claim: AI 코드 리뷰는 계열이 다른 모델 여러 개에 같은 변경과 평가 기준을 보내고, 지적을 자동 반영하지 말고 분류해 처리해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.55
 sources:

@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-19'
   quote: 보호 사각지대를 2027년 1분기까지 집중 점검토록 한다
   source: 개인정보보호위원회
+- url: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12749
+  author: 개인정보보호위원회
+  seen: '2026-12-23'
+  quote: 웹 취약점 점검, 구버전 API 삭제, 장기 미사용 계정‧권한 회수 등 20개 우선조치 필요사항을 마련하고 긴급 점검을 당부했다.
+  source: 개인정보보호위원회
 first_seen: '2026-12-19'
-last_confirmed: '2026-12-19'
+last_confirmed: '2026-12-23'
 review_by: '2027-06-17'
 supersedes: null
 superseded_by: null

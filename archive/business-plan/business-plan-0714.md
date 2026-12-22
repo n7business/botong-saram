@@ -4,7 +4,7 @@ domain: business-plan
 claim: 경남 함안군의 만 18세 이상 50세 미만 청년농업인이나 농업법인은 2026-12-22까지 함안군농업기술센터를 방문해 「2027년 청년창업농
   맞춤형 지원사업」을 신청하면, 시설농업은 개소당 6억 원 이내, 노지농업과 체험·가공은 3억 원 이내, 기타 창농은 2억 원 이내에서 사업비의
   50%를 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
