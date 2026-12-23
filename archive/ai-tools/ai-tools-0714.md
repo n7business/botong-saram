@@ -3,7 +3,7 @@ id: ai-tools-0714
 domain: ai-tools
 claim: VS Code에서 클로드 코드의 /rewind를 쓴다면 v2.1.330 이상으로 업데이트해야 합니다. 이전 버전에서는 Enter를 길게
   누르거나 삭제 버튼을 두 번 빠르게 누르면 확인 창 없이 파일이 되돌려지거나 메모리·MCP 서버가 지워졌습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0742
 domain: ai-tools
 claim: AI 영상의 일부를 잘라 키우거나 다른 영상과 섞어 편집할 소스로 쓸 계획이라면 1080p 이하가 아니라 4K로 생성해야 한다. 저해상도
   AI 영상은 잘라 키우면 선명도가 떨어지기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

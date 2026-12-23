@@ -3,7 +3,7 @@ id: ai-tools-0717
 domain: ai-tools
 claim: 크롬이 열려 있고 로그인도 돼 있는데 Claude in Chrome이 계속 '연결 안 됨'으로 나온다면 확장 프로그램을 다시 설치하기
   전에 클로드 코드를 v2.1.330 이상으로 업데이트해야 합니다. 이전 버전에서는 잠깐 연결이 끊긴 뒤 다시 연결되지 않는 문제가 있었습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:

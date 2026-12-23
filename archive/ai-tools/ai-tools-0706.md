@@ -3,7 +3,7 @@ id: ai-tools-0706
 domain: ai-tools
 claim: 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, brew upgrade claude-code나
   winget upgrade Anthropic.ClaudeCode를 주기적으로 직접 실행해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:

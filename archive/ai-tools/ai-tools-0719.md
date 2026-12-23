@@ -3,7 +3,7 @@ id: ai-tools-0719
 domain: ai-tools
 claim: 맥이나 리눅스에서 Pro·Max 요금제로 클로드 코드를 쓰는데 답변에 저절로 나오는 차트가 필요 없다면 /config에서 자동 차트를
   끄면 됩니다. v2.1.330부터 내장 기능 easel이 요청할 때와 MCP 지표 결과 아래에 차트를 그려 주기 때문입니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.65
 sources:

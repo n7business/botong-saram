@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-19'
   quote: 2027년 1월 1일부터 고용보험 가입 여부를 근무시간이 아니라 한 달 보수로 판단해요.
   source: 토스플레이스 사장님 스토리
+- url: https://tossplace.com/story/2027_small_business_policy_changes?entryPoint=content_library
+  author: 토스플레이스 사장님 스토리
+  seen: '2026-12-24'
+  quote: 2027년 1월 1일부터 고용보험 가입 여부를 근로시간이 아니라 월 소득(보수) 기준으로 판단해요.
+  source: 토스플레이스 사장님 스토리
 first_seen: '2026-12-19'
-last_confirmed: '2026-12-19'
+last_confirmed: '2026-12-24'
 review_by: null
 supersedes: null
 superseded_by: null

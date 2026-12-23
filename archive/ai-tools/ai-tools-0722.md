@@ -3,7 +3,7 @@ id: ai-tools-0722
 domain: ai-tools
 claim: AI 영상 광고는 처음부터 고화질로 만들지 말고 싼 저화질 초안(480p)으로 프롬프트를 시험한 뒤, 마음에 드는 초안만 고화질로 다시
   생성해야 한다. 화자 사례에서 21초 초안은 63크레딧, 같은 영상의 4K는 714크레딧이었다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

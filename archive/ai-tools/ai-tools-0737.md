@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 내 업무 판단 기준을 AI에게 정리시킬 때는 AI가 내놓은 그럴듯한 추천 기준을 그대로 받지 말고, 내가 실제로 보낸 메일과 기록에서
   근거를 찾게 하고 근거가 없는 답에는 '추측'이라고 표시하게 해야 한다. 화자 사례에서 AI가 미리 붙인 추천 답 5개 중 3개가 실제 기록과
   달랐기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

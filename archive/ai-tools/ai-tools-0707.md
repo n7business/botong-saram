@@ -3,7 +3,7 @@ id: ai-tools-0707
 domain: ai-tools
 claim: 업무용으로 클로드 코드를 Homebrew로 설치할 때 안정성이 중요하다면 claude-code@latest가 아니라 claude-code
   cask를 골라야 한다. 이 버전은 보통 일주일쯤 늦게 나오는 대신 큰 문제가 생긴 릴리스를 건너뛴다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

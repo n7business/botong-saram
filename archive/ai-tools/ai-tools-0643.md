@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 클로드 코드와 코덱스 같은 AI 코딩 도구를 함께 쓴다면 규칙 파일을 도구마다 따로 만들지 말고, 클로드 코드도 AGENTS.md를 읽게
   해서 두 도구가 같은 규칙 파일과 스킬을 쓰도록 맞춰 두어야 한다. 그래야 규칙을 한 곳에서 관리할 수 있고, 한 서비스에 장애가 나도 다른 도구로
   바로 이어서 작업할 수 있다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.7
 sources:

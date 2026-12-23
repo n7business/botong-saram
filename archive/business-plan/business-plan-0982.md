@@ -2,7 +2,7 @@
 id: business-plan-0982
 domain: business-plan
 claim: 「스타트업 코리아 특별비자」 추천은 서류만으로 끝나지 않고 요건검토, 발표평가, 심사위원회 순서로 심사하므로, 외국인 대표는 사업계획서와
-  함께 사업성·혁신성을 설명할 발표도 준비해야 합니다.
+  함께 사업성·혁신성을 직접 설명할 발표 자료도 미리 준비해야 합니다.
 status: verified
 evidence: policy
 confidence: 0.82

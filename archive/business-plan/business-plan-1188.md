@@ -4,7 +4,7 @@ domain: business-plan
 claim: PSST 구조로 사업계획서 쓰는 법을 무료로 배우고 싶은 예비창업자와 스타트업 임직원은 2026-12-23 10:00까지 구글폼으로 신청하면,
   같은 날 10:30~11:30 DDM 청년창업센터 유니콘(동대문구)에서 열리는 앵콜 특강을 들을 수 있지만, 선착순이라 신청자가 많으면 일찍 마감될
   수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-18'
 last_confirmed: '2026-12-18'
-review_by: null
+review_by: '2026-12-23'
 supersedes: null
 superseded_by: null
 experiment: null

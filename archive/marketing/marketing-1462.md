@@ -3,7 +3,7 @@ id: marketing-1462
 domain: marketing
 claim: 검색에 노출되는 페이지가 쓰는 자바스크립트·CSS·파비콘 경로를 robots.txt로 막지 말고, 그 페이지와 같은 규칙으로 두거나 수집을
   허용해야 합니다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.8
 sources:
@@ -28,5 +28,6 @@ tags:
 - 홈페이지
 verified_by: 공식 출처
 mentions: 1
+merged_into: marketing-1344
 ---
 요즘 검색로봇은 HTML뿐 아니라 그 페이지가 쓰는 자바스크립트·CSS도 문서의 일부로 보고 분석합니다. 이런 리소스를 막아 두면 내 의도와 전혀 다른 문서로 해석될 수 있습니다. 파비콘 경로만 robots.txt로 막아 두면 규칙끼리 모순이 생겨 로봇이 예외적으로 수집을 시도하기도 합니다. 정리가 어렵다면 이런 리소스 경로는 기본적으로 수집을 허용해 두는 편이 안전합니다.

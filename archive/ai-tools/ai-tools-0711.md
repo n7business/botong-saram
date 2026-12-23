@@ -3,7 +3,7 @@ id: ai-tools-0711
 domain: ai-tools
 claim: 클로드 코드로 반복 업무를 예약할 때, 컴퓨터를 꺼 둔 시간에도 돌아야 하는 작업은 클라우드 예약 작업으로, 내 컴퓨터의 파일이나 프로그램을
   써야 하는 작업은 데스크톱 예약 작업으로 등록해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

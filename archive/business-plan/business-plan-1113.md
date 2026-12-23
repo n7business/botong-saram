@@ -4,7 +4,7 @@ domain: business-plan
 claim: 창업중심대학의 창업기업 사업화자금은 중기부가 창업기업에 직접 주지 않고, 선정된 주관 대학을 거쳐 지원합니다. 따라서 2027년에 이
   자금을 노리는 창업자는 신규 주관기관 모집(2026-12-23 마감)이 끝난 뒤 우리 지역에서 선정된 대학이 내는 창업기업 모집 공고를 확인해야
   합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.65
 sources:

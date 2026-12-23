@@ -3,7 +3,7 @@ id: ai-tools-0712
 domain: ai-tools
 claim: 터미널이 낯선 사장은 클로드 코드를 CLI로 설치하지 말고, 클로드 데스크톱 앱을 설치해 로그인한 뒤 Code 탭에서 쓰면 된다. 다만
   이 방법은 유료 구독이 있어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

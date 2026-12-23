@@ -3,7 +3,7 @@ id: ai-tools-0718
 domain: ai-tools
 claim: 클로드 코드에서 --continue나 --resume으로 이어서 하려는데 빈 세션이 열린다면 대화가 사라졌다고 판단하지 말고 v2.1.330
   이상으로 업데이트한 뒤 다시 시도해야 합니다. 이전 버전에서는 마지막으로 저장된 메시지의 시간 정보에 문제가 있으면 빈 세션이 열리거나 실패했습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.7
 sources:

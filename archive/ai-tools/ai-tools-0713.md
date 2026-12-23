@@ -3,7 +3,7 @@ id: ai-tools-0713
 domain: ai-tools
 claim: VS Code에서 클로드 코드 답변의 코드 블록을 복사해 터미널에 붙여 넣는다면 확장 프로그램을 v2.1.330 이상으로 업데이트해야
   합니다. 이전 버전에서는 복사할 때 끝에 줄바꿈이 붙어서 붙여 넣는 순간 명령이 바로 실행됐습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

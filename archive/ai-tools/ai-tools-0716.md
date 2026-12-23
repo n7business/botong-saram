@@ -3,7 +3,7 @@ id: ai-tools-0716
 domain: ai-tools
 claim: 건너뛴 클로드 코드 예약 작업을 다시 돌리려면 실행 중인 세션 안에서 /resume을 입력하지 말고, 클로드 코드를 --resume 옵션으로
   새로 시작해야 합니다. 세션 안에서 /resume을 입력해서는 그 작업이 실행되지 않습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

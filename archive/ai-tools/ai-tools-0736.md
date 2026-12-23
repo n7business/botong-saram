@@ -3,7 +3,7 @@ id: ai-tools-0736
 domain: ai-tools
 claim: AI에게 외부 강사 교안이나 납품물 검토를 맡길 때는 결과물만 넣지 말고 고객 요청 메일, 수강생 설문, 고객이 이미 받은 자료를 함께
   넣어야 한다. 화자 시험에서 AI가 놓친 지적은 교안 안의 오류가 아니라 고객과 약속한 내용에서 나온 것이었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

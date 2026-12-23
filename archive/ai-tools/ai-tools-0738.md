@@ -3,7 +3,7 @@ id: ai-tools-0738
 domain: ai-tools
 claim: AI 코딩 도구에 일을 맡길 때는 '꾸며 줘', '고쳐 줘'로 끝내지 말고, 시작 전에 무엇이 되면 완료인지를 검사 가능한 항목으로 정해
   주고 그 항목대로 확인한 결과를 보여 달라고 해야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.55
 sources:

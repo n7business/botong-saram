@@ -3,7 +3,7 @@ id: ai-tools-0709
 domain: ai-tools
 claim: 클로드 코드 설치 명령이 끝나면 새 터미널 창을 열어 claude --version을 실행해 버전 번호가 나오는지 확인해야 한다. 'claude를
   찾을 수 없다'는 메시지가 나오면 설치 폴더가 PATH에 등록되지 않은 것이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

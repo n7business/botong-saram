@@ -3,7 +3,7 @@ id: ai-tools-0735
 domain: ai-tools
 claim: AI로 홈페이지 개편 시안을 볼 때는 매번 처음부터 새로 만들게 하지 말고, 한 번 만들어 둔 복제본에 바꿀 부분만 요청해야 한다. 화자
   사례에서 복제는 82분에 약 14.5달러가 들었지만, 복제본을 고친 개편 시안은 3분이 안 걸렸고 약 4.8달러였다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

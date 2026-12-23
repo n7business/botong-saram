@@ -3,7 +3,7 @@ id: ai-tools-0734
 domain: ai-tools
 claim: AI로 홈페이지나 제안서 디자인을 만들 때 브랜드 강조색을 흰 바탕 글자색으로 쓰려면 먼저 명암 대비를 재 봐야 한다. 화자 회사의 주황
   글자는 흰 바탕에서 대비가 2.8:1로, 웹 접근성 기준인 4.5:1에 못 미쳤기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

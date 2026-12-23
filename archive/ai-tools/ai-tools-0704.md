@@ -3,7 +3,7 @@ id: ai-tools-0704
 domain: ai-tools
 claim: 챗봇이 시험 질문을 거의 다 통과한다면 안전하다고 결론 내리지 말고, 그 시험은 예전에 고친 문제가 다시 생기지 않았는지 확인하는 용도로만
   쓰고 더 길고 자연스러운 대화로 된 어려운 시험을 새로 만들어야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

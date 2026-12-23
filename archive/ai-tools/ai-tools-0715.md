@@ -3,7 +3,7 @@ id: ai-tools-0715
 domain: ai-tools
 claim: 클로드 코드의 /rewind로 파일을 되돌린 뒤에는 파일 내용이 원하는 시점의 것인지 직접 열어 확인해야 합니다. v2.1.330 이전
   버전에서는 대기 중이던 요청 두 개나 겹쳐 실행된 스킬이 함께 돌면 더 오래된 버전으로 복원되는 경우가 있었습니다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
