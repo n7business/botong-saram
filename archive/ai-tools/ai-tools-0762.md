@@ -3,7 +3,7 @@ id: ai-tools-0762
 domain: ai-tools
 claim: 고객 자료를 외부 AI 서버로 보내지 않고 내 노트북에서 AI를 돌리고 싶다면 Inkling 2 Mini를 쓸 수 있다. 화자에 따르면
   램 16GB 노트북에서도 돌아가고 Sonnet 4.5 정도 성능을 내며, 양자화하면 7.76GB까지 줄어든다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.5
 sources:

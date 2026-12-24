@@ -1,8 +1,8 @@
 ---
 id: marketing-1368
 domain: marketing
-claim: Meta 광고 결제용 카드는 온라인 거래가 허용되어 있고 CVV가 있으며 OTP를 받을 전화번호가 연결되어 있어야 하고, 같은 결제 수단은
-  보통 광고 계정 10개까지만 등록할 수 있습니다.
+claim: Meta 광고 결제용 카드는 온라인 거래가 허용되고 CVV가 있으며 실제로 쓸 수 있는 OTP 수신 전화번호가 연결되어 있어야 하므로
+  휴대폰 번호를 바꿨다면 결제가 실패하기 전에 카드에 연결된 번호도 고쳐야 하고, 같은 결제 수단은 보통 광고 계정 10개까지만 등록할 수 있습니다.
 status: verified
 evidence: policy
 confidence: 0.85

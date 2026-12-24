@@ -3,7 +3,7 @@ id: ai-tools-0759
 domain: ai-tools
 claim: OpenAI API로 급하지 않은 작업을 돌린다면 일반 요청 대신 배치(Batch)나 백그라운드 모드를 써야 한다. 배치는 24시간 안에
   처리되는 대신 반값이고, 백그라운드 모드는 완료 목표를 2시간으로 잡으면 30%, 8시간으로 잡으면 최대 40%까지 싸지기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

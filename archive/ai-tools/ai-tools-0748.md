@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 사내 문서로 AI용 지식 위키를 만들 때는 여러 문서를 합쳐 봐야 답이 나오는 질문이 많은 경우에만 만들고, 검색 도구는 계속 함께 쓰게
   해야 한다. Anthropic 실험에서 여러 문서에 걸친 질문은 위키를 쓰면 87%, 검색만 쓰면 73%였지만, 문서 하나에서 찾으면 되는 과제에서는
   위키의 효과가 뚜렷하지 않았기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

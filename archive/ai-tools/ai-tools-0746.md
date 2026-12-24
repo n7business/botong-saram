@@ -3,7 +3,7 @@ id: ai-tools-0746
 domain: ai-tools
 claim: 클로드 코드의 MEMORY.md는 세부 내용을 담는 곳이 아니라 '무엇을 알고 어디에 있는지'를 보여 주는 짧은 목차로 유지해야 한다.
   매 세션에는 앞쪽 200줄 또는 25KB까지만 불러오고, 지침 파일이 길수록 AI가 지침을 덜 따르기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0358
 domain: business-plan
 claim: 충남 부여군에서 농업경영정보를 등록한 농업경영체는 2026-12-24까지 농지 소재지 읍·면 행정복지센터 농산업지원팀에 방문해 신청하면
   2027년 녹비작물 종자·유기농업자재·천적·토양검정 컨설팅 비용을 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

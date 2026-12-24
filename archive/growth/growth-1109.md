@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-24'
   quote: 상품과 콘텐츠뿐 아니라 결제 환경도 현지화해야 해요.
   source: 토스페이먼츠피드
+- url: https://www.tosspayments.com/blog/articles/56427?from=main
+  author: 토스페이먼츠
+  seen: '2026-12-25'
+  quote: 2025년 북미 온라인 결제 거래액에서 디지털 월렛은 39%를 차지했어요.
+  source: 토스페이먼츠피드
 first_seen: '2026-12-24'
-last_confirmed: '2026-12-24'
+last_confirmed: '2026-12-25'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: business-plan-1151
 domain: business-plan
 claim: 아직 창업하지 않은 만 18~45세 청년은 2026-12-24까지 청양군청 인구청년팀을 직접 찾아가 신청하면 청년창업공간 「누구나가게」(본점·정산점
   A구역)를 6개월 동안 쓰고 전기·수도요금도 지원받을 수 있지만, 지금 청양군에 주소가 없다면 창업하기 전에 주소를 청양군으로 옮겨야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

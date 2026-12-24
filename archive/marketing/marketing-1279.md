@@ -3,7 +3,7 @@ id: marketing-1279
 domain: marketing
 claim: Meta 광고비 결제 수단은 OTP를 받을 전화번호와 연결되어 있어야 하고 그 번호를 실제로 쓸 수 있어야 하므로, 카드에 연결된 휴대폰
   번호를 바꿨다면 광고 결제가 실패하기 전에 미리 정리해 두어야 합니다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.8
 sources:
@@ -26,5 +26,6 @@ tags:
 - OTP
 - 결제실패예방
 verified_by: 공식 출처
+merged_into: marketing-1368
 ---
 Meta는 결제 수단을 추가할 때와 결제 문제를 예방할 때 모두 결제 수단이 OTP를 받을 전화번호에 연결되어 있고, 그 번호를 쓸 수 있는지 확인하라고 안내합니다. 번호를 해지했거나 바꿔서 인증 문자를 받을 수 없으면 카드 인증이나 결제 처리에서 문제가 생길 수 있습니다. 휴대폰 번호를 바꿨다면 카드사에 등록된 번호도 함께 바꾸세요.

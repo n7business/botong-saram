@@ -3,7 +3,7 @@ id: ai-tools-0777
 domain: ai-tools
 claim: Nginx로 돌리는 홈페이지나 서버가 있다면 로그인 없이 원격 코드 실행이 가능한 HTTP 처리 취약점(9.2점) 때문에 11월 18일
   보안 패치 버전으로 업데이트하고, 업데이트 뒤에는 컨테이너 안에서 돌리더라도 Nginx를 완전히 껐다가 다시 켜야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

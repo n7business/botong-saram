@@ -3,7 +3,7 @@ id: business-plan-0904
 domain: business-plan
 claim: 의정부시 「2027 첨단산업 스케일업」은 의정부시에 있는 기업뿐 아니라 본사 이전이나 지사·연구소 설립을 계획하는 기업도 대상이므로,
   첨단·신산업 분야의 업력 7년 이내(신산업 10년 이내) 기업이면 2026-12-24 18:00까지 수요조사에 응답해 두는 편이 좋습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

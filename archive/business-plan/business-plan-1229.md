@@ -12,8 +12,18 @@ sources:
   seen: '2026-12-21'
   quote: 기한 칸을 비워 두지 않고 그럴듯한 날짜를 적어 놓더라고요.
   source: 이오플래닛 매거진
+- url: https://eopla.net/magazines/50805
+  author: 염상민
+  seen: '2026-12-25'
+  quote: 그래서 "메모에 없는 건 빈칸으로"를 붙여둡니다. 지어낸 것보다 빈칸이 낫습니다.
+  source: 이오플래닛 매거진
+- url: https://eopla.net/magazines/50807
+  author: 염상민
+  seen: '2026-12-25'
+  quote: 메모에 없는 날짜나 이유는 지어내지 않고 비워 두게 했습니다.
+  source: 이오플래닛 매거진
 first_seen: '2026-12-21'
-last_confirmed: '2026-12-21'
+last_confirmed: '2026-12-25'
 review_by: null
 supersedes: null
 superseded_by: null

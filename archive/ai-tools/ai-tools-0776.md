@@ -2,7 +2,7 @@
 id: ai-tools-0776
 domain: ai-tools
 claim: AI 영상의 완성본에서 장면 연결이 어색하면 전체를 다시 만들지 말고, 해당 클립만 고칠 내용을 말로 적어 다시 만들게 하면 된다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0756
 domain: ai-tools
 claim: 업무 시스템을 AI로 바꾸기 전에는 지난 1년간 손으로 입력하는 데 든 시간과 시스템 밖에서 따로 처리한 건수를 먼저 세어 두어야 한다.
   그래야 나중에 개선 효과를 비교할 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

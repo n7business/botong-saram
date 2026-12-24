@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI 메모리에는 화면이나 원본 자료에서 언제든 다시 볼 수 있는 정보를 쌓지 말고, 직접 겪어서 알아낸 규칙·전략·계획만 남겨야 한다.
   Anthropic 실험에서 모든 것을 기록한 모델은 파일 413개를 만들고도 진행이 가장 더뎠고, 꼭 필요한 것만 적은 모델은 파일 9개로 훨씬
   멀리 나아갔기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

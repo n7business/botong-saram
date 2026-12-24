@@ -3,7 +3,7 @@ id: business-plan-1255
 domain: business-plan
 claim: 예비기술창업자(3개월 안에 창업 가능한 사람)나 창업 5년 미만 기업은 2026-12-24 17:00까지 방문이나 이메일(sbi@hoseo.edu)로
   호서대학교 서울창업보육센터(서초구 양재역 인근) 입주를 신청할 수 있지만, 모집 공간은 16평 1개실뿐이고 입주 후 주사업장을 센터로 옮겨야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-23'
 last_confirmed: '2026-12-23'
-review_by: null
+review_by: '2026-12-24'
 supersedes: null
 superseded_by: null
 experiment: null

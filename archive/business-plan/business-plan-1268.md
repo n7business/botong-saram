@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-24'
   quote: 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.
   source: 벤처스퀘어 지원사업 아카이브
+- url: https://startuprecipe.co.kr/archives/invest-newsletter/5845923
+  author: 스타트업레시피 주승호 기자
+  seen: '2026-12-25'
+  quote: 중소벤처기업부가 2027년 중앙부처 및 지방정부의 창업지원사업 통합공고를 실시한다.
+  source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-24'
-last_confirmed: '2026-12-24'
+last_confirmed: '2026-12-25'
 review_by: null
 supersedes: null
 superseded_by: null

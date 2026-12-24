@@ -3,7 +3,7 @@ id: business-plan-1152
 domain: business-plan
 claim: 포천시에 영업등록을 한 식품제조가공업소가 2026-11-01~2026-12-10에 HACCP 신규 인증이나 재인증을 받았다면, 2026-12-24까지
   포천시보건소에 방문하거나 우편으로 신청해 인증 수수료 20만 원을 받을 수 있지만, 이 지원금은 품목 수와 상관없이 업소당 3년에 한 번만 나옵니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI가 쌓아 둔 메모리 노트는 그대로 믿지 말고, 주기적으로 원래 대화 기록과 대조해 틀린 내용을 고치게 해야 한다. 작업 중에 잘못
   적힌 메모는 다음 세션에서도 사실처럼 쓰이는데, Anthropic 실험에서 틀린 메모를 고치지 않은 AI는 같은 함정에 세 번 빠진 끝에 목표에
   닿지 못했기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

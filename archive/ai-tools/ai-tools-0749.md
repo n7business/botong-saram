@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI로 계약서 여러 건의 조건을 정리시킬 때는 여러 에이전트가 표 하나에 함께 쓰게 하지 말고, 계약서마다 페이지를 하나씩 두고 에이전트
   하나가 맡아 조건을 원문 그대로 인용하게 해야 한다. Anthropic 실험에서 공유 표 방식은 서로 덮어써 사실 57개 중 41개만 남았지만,
   계약서별 페이지 방식은 57개가 모두 남았기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

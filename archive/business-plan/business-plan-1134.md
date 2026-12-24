@@ -3,7 +3,7 @@ id: business-plan-1134
 domain: business-plan
 claim: 사업주의 주민등록 주소지가 태백시에 있는 사업장이 지역 청년을 고용하면, 2026-12-24까지 태백시청에 방문 신청해 「태백주도형 청년일자리사업」으로
   청년 근로자 인건비 월 100만 원과 교통비 월 10만 원을 받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

@@ -3,7 +3,7 @@ id: ai-tools-0744
 domain: ai-tools
 claim: AI에게 메모리(기억 노트)를 쓰게 할 때는 '실패한 것만 적어라' 같은 고정 규칙을 주지 말고 메모리가 무엇에 쓰이는지만 알려 줘야
   한다. Anthropic 실험에서 '실패만 기록' 규칙을 주자 최신 모델들이 메모리로 얻던 성능 향상의 상당 부분을 잃었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:
