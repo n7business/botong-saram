@@ -3,7 +3,7 @@ id: ai-tools-0788
 domain: ai-tools
 claim: 클로드 코드가 파일을 고칠 때마다 자동 정리를 돌리거나 커밋 전에 검사를 돌리게 하려면, AI에게 매번 말로 부탁하지 말고 훅(hooks)을
   설정해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:

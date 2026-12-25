@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 윈도우에서 클로드 코드 설치 명령을 넣었는데 'The token '&&' is not a valid statement separator'
   오류가 나오면 지금 창이 CMD가 아니라 PowerShell이므로 PowerShell용 설치 명령(irm https://claude.ai/install.ps1
   | iex)을 써야 하고, ''irm'은 내부 또는 외부 명령이 아닙니다' 오류가 나오면 반대로 CMD용 명령을 써야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

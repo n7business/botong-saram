@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-25'
   quote: 아메리카노는 평균 4,020원, 라떼는 그보다 800~1,900원 더 받았어요.
   source: 토스플레이스 사장님 스토리
+- url: https://tossplace.com/story/recap2026_cafe?entryPoint=content_library
+  author: 토스플레이스
+  seen: '2026-12-26'
+  quote: 아메리카노는 평균 4,020원, 라떼는 그보다 800~1,900원 더 받았어요.
+  source: 토스플레이스 사장님 스토리
 first_seen: '2026-12-25'
-last_confirmed: '2026-12-25'
+last_confirmed: '2026-12-26'
 review_by: null
 supersedes: null
 superseded_by: null

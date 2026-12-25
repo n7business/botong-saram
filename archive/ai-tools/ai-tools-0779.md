@@ -3,7 +3,7 @@ id: ai-tools-0779
 domain: ai-tools
 claim: 고객 응대 챗봇은 질문 한 개씩만 던져 시험하지 말고 여러 번 주고받는 대화로 시험해야 하며, 대화 도중 한 번이라도 부적절하게 답했다면
   그 대화 전체를 불합격으로 세야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:

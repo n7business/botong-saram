@@ -3,7 +3,7 @@ id: business-plan-1208
 domain: business-plan
 claim: 예비창업자나 초기창업자는 2026-12-25 23:59까지 Build 106 「Zero to One」 1기에 지원하면 2팀 안에 뽑혀
   MVP 개발비를 전액 지원받을 수 있습니다. 다만 서버·도메인·외부 API 같은 운영 실비는 본인이 내야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.6
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 이오플래닛 매거진
 first_seen: '2026-12-19'
 last_confirmed: '2026-12-19'
-review_by: null
+review_by: '2026-12-25'
 supersedes: null
 superseded_by: null
 experiment: null

@@ -22,8 +22,18 @@ sources:
   seen: '2026-12-25'
   quote: 메모에 없는 날짜나 이유는 지어내지 않고 비워 두게 했습니다.
   source: 이오플래닛 매거진
+- url: https://eopla.net/magazines/50847
+  author: 염상민
+  seen: '2026-12-26'
+  quote: 제가 적어주지 않은 잔액이나 날짜를 그럴듯하게 채워 넣더군요.
+  source: 이오플래닛 매거진
+- url: https://eopla.net/magazines/50848
+  author: 염상민
+  seen: '2026-12-26'
+  quote: 확정된 건 공식 달력을 보고 제가 다시 확인합니다.
+  source: 이오플래닛 매거진
 first_seen: '2026-12-21'
-last_confirmed: '2026-12-25'
+last_confirmed: '2026-12-26'
 review_by: null
 supersedes: null
 superseded_by: null

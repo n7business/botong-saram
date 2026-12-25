@@ -4,7 +4,7 @@ domain: ai-tools
 claim: API로 붙인 챗봇은 claude.ai에서 써 본 느낌대로 동작하리라 기대하지 말고, 하지 말아야 할 답을 시스템 프롬프트에 직접 적은
   뒤 실제 손님에게 내보낼 때와 같은 지시문·도구 연결·채널 설정으로 시험해야 한다. 같은 모델이라도 도구 사용 여부와 기본 지시문 여부에 따라
   곤란한 요청을 들어주는 정도가 달라지기 때문이다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.75
 sources:

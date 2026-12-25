@@ -3,7 +3,7 @@ id: ai-tools-0786
 domain: ai-tools
 claim: IntelliJ·PyCharm 같은 JetBrains 프로그램에서 클로드 코드를 쓰려면 마켓플레이스에서 플러그인만 깔아서는 안 되고,
   클로드 코드 CLI를 따로 설치한 뒤 프로그램을 다시 시작해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

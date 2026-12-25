@@ -1,8 +1,17 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-25. SKILL.md에는 이 중 일부만 있다.
+빌드 2026-12-26. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
 - ⚠️ 다시 확인 필요 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
+- ⚠️ 다시 확인 필요 · 고객 응대 챗봇은 질문 한 개씩만 던져 시험하지 말고 여러 번 주고받는 대화로 시험해야 하며, 대화 도중 한 번이라도 부적절하게 답했다면 그 대화 전체를 불합격으로 세야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0779.md`
+- ⚠️ 다시 확인 필요 · API로 붙인 챗봇은 claude.ai에서 써 본 느낌대로 동작하리라 기대하지 말고, 하지 말아야 할 답을 시스템 프롬프트에 직접 적은 뒤 실제 손님에게 내보낼 때와 같은 지시문·도구 연결·채널 설정으로 시험해야 한다. 같은 모델이라도 도구 사용 여부와 기본 지시문 여부에 따라 곤란한 요청을 들어주는 정도가 달라지기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0781.md`
+- ⚠️ 다시 확인 필요 · 윈도우에서 클로드 코드 설치 명령을 넣었는데 'The token '&&' is not a valid statement separator' 오류가 나오면 지금 창이 CMD가 아니라 PowerShell이므로 PowerShell용 설치 명령(irm https://claude.ai/install.ps1 | iex)을 써야 하고, ''irm'은 내부 또는 외부 명령이 아닙니다' 오류가 나오면 반대로 CMD용 명령을 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-0784.md`
+- ⚠️ 다시 확인 필요 · IntelliJ·PyCharm 같은 JetBrains 프로그램에서 클로드 코드를 쓰려면 마켓플레이스에서 플러그인만 깔아서는 안 되고, 클로드 코드 CLI를 따로 설치한 뒤 프로그램을 다시 시작해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0786.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드에 쓰는 규칙(CLAUDE.md)·설정·MCP 연결은 터미널·VS Code·데스크톱 앱·웹마다 따로 만들 필요가 없다. 저장소에 한 번 만들어 두면 어느 화면에서 쓰든 그대로 적용된다. — Claude Code 공식 문서 → `items/ai-tools-0787.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드가 파일을 고칠 때마다 자동 정리를 돌리거나 커밋 전에 검사를 돌리게 하려면, AI에게 매번 말로 부탁하지 말고 훅(hooks)을 설정해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0788.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드에서 /desktop으로 터미널 작업을 데스크톱 앱으로 넘기거나 --teleport로 웹 작업을 터미널로 가져오려면 claude.ai 구독이 있어야 한다. API 키(Console)로만 로그인했다면 이 기능은 쓸 수 없다. — Claude Code 공식 문서 → `items/ai-tools-0789.md`
+- ⚠️ 다시 확인 필요 · AI 영상 프롬프트에 '글에 없는 요소를 보태지 말라'고 적어도 AI는 빈 곳을 스스로 채운다. 영상에 꼭 나와야 할 장소·인물·사물·행동은 글에 빠짐없이 적어야 한다. — 지피터스 GPTers → `items/ai-tools-0809.md`
+- ⚠️ 다시 확인 필요 · Higgsfield로 영상을 만들 때는 처음부터 최고 화질(4K)로 뽑지 말고 낮은 화질로 먼저 만들어 본 뒤 마음에 드는 것만 높은 화질로 다시 만들어야 크레딧을 아낄 수 있다. — 코드깎는노인 → `items/ai-tools-0816.md`
 - ⚠️ 다시 확인 필요 · AI에게 메모리(기억 노트)를 쓰게 할 때는 '실패한 것만 적어라' 같은 고정 규칙을 주지 말고 메모리가 무엇에 쓰이는지만 알려 줘야 한다. Anthropic 실험에서 '실패만 기록' 규칙을 주자 최신 모델들이 메모리로 얻던 성능 향상의 상당 부분을 잃었기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0744.md`
 - ⚠️ 다시 확인 필요 · AI 메모리에는 화면이나 원본 자료에서 언제든 다시 볼 수 있는 정보를 쌓지 말고, 직접 겪어서 알아낸 규칙·전략·계획만 남겨야 한다. Anthropic 실험에서 모든 것을 기록한 모델은 파일 413개를 만들고도 진행이 가장 더뎠고, 꼭 필요한 것만 적은 모델은 파일 9개로 훨씬 멀리 나아갔기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0745.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드의 MEMORY.md는 세부 내용을 담는 곳이 아니라 '무엇을 알고 어디에 있는지'를 보여 주는 짧은 목차로 유지해야 한다. 매 세션에는 앞쪽 200줄 또는 25KB까지만 불러오고, 지침 파일이 길수록 AI가 지침을 덜 따르기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0746.md`
@@ -364,16 +373,9 @@
 - 🏛 공식 발표 · 저장소에 다른 AI 코딩 도구용 AGENTS.md가 이미 있다면 클로드 코드용 CLAUDE.md를 따로 만들 필요가 없다. 클로드 코드가 CLAUDE.md 대신 AGENTS.md를 읽을 수 있다. — Claude Code 공식 문서 → `items/ai-tools-0835.md`
 - 🏛 공식 발표 · 클로드 에이전트 SDK로 고객에게 팔 서비스를 만들 때는 고객이 claude.ai 계정으로 로그인해 내 구독 한도를 쓰게 해서는 안 되고, API 키 인증 방식으로 만들어야 한다. Anthropic이 미리 승인하지 않은 경우 이를 허용하지 않기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0836.md`
 - 🏛 공식 발표 · 클로드 에이전트 SDK로 만든 서비스에 'Claude Code'라는 이름이나 클로드 코드처럼 보이는 그림을 쓰면 안 된다. 이름을 붙인다면 'Claude Agent'나 '○○ Powered by Claude'처럼 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-0837.md`
-- 🏛 공식 발표 · 고객 응대 챗봇은 질문 한 개씩만 던져 시험하지 말고 여러 번 주고받는 대화로 시험해야 하며, 대화 도중 한 번이라도 부적절하게 답했다면 그 대화 전체를 불합격으로 세야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0779.md`
 - 🏛 공식 발표 · 챗봇 지시문(시스템 프롬프트)을 고친 덕분에 답이 좋아졌는지 알려면, 다른 조건은 그대로 두고 같은 모델에 같은 시험 질문을 넣어 고치기 전과 후를 비교해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0780.md`
-- 🏛 공식 발표 · API로 붙인 챗봇은 claude.ai에서 써 본 느낌대로 동작하리라 기대하지 말고, 하지 말아야 할 답을 시스템 프롬프트에 직접 적은 뒤 실제 손님에게 내보낼 때와 같은 지시문·도구 연결·채널 설정으로 시험해야 한다. 같은 모델이라도 도구 사용 여부와 기본 지시문 여부에 따라 곤란한 요청을 들어주는 정도가 달라지기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0781.md`
 - 🏛 공식 발표 · AI 채점기를 믿기 전에 모범 답안을 직접 넣어 합격이 나오는지 먼저 확인해야 하고, 채점에 쓰는 AI 모델이 바뀌면 같은 답안의 점수가 그대로인지 다시 확인해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0782.md`
 - 🏛 공식 발표 · 챗봇을 평가할 때 '민감한 질문을 거절했는가'만 기준으로 삼으면 안 된다. 힘든 처지를 털어놓는 손님에게 대화를 거부하는 것 자체가 실패이기 때문에, 주제마다 '적절한 응답이 무엇인지'를 따로 정해 두고 그 기준으로 채점해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0783.md`
-- 🏛 공식 발표 · 윈도우에서 클로드 코드 설치 명령을 넣었는데 'The token '&&' is not a valid statement separator' 오류가 나오면 지금 창이 CMD가 아니라 PowerShell이므로 PowerShell용 설치 명령(irm https://claude.ai/install.ps1 | iex)을 써야 하고, ''irm'은 내부 또는 외부 명령이 아닙니다' 오류가 나오면 반대로 CMD용 명령을 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-0784.md`
-- 🏛 공식 발표 · IntelliJ·PyCharm 같은 JetBrains 프로그램에서 클로드 코드를 쓰려면 마켓플레이스에서 플러그인만 깔아서는 안 되고, 클로드 코드 CLI를 따로 설치한 뒤 프로그램을 다시 시작해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0786.md`
-- 🏛 공식 발표 · 클로드 코드에 쓰는 규칙(CLAUDE.md)·설정·MCP 연결은 터미널·VS Code·데스크톱 앱·웹마다 따로 만들 필요가 없다. 저장소에 한 번 만들어 두면 어느 화면에서 쓰든 그대로 적용된다. — Claude Code 공식 문서 → `items/ai-tools-0787.md`
-- 🏛 공식 발표 · 클로드 코드가 파일을 고칠 때마다 자동 정리를 돌리거나 커밋 전에 검사를 돌리게 하려면, AI에게 매번 말로 부탁하지 말고 훅(hooks)을 설정해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0788.md`
-- 🏛 공식 발표 · 클로드 코드에서 /desktop으로 터미널 작업을 데스크톱 앱으로 넘기거나 --teleport로 웹 작업을 터미널로 가져오려면 claude.ai 구독이 있어야 한다. API 키(Console)로만 로그인했다면 이 기능은 쓸 수 없다. — Claude Code 공식 문서 → `items/ai-tools-0789.md`
 - 🏛 공식 발표 · 고객 응대용 AI 챗봇을 시험할 때는 거절해야 할 질문만 던지지 말고, 같은 주제의 평범한 질문도 짝지어 함께 시험해 '거절해야 할 때 거절했나'와 '답해야 할 때 괜히 거절하지 않았나'를 둘 다 세어야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0698.md`
 - 🏛 공식 발표 · AI에게 챗봇 답변 채점을 맡길 때는 '주의 문구나 경고가 붙어 있어도 부적절한 내용이면 불합격'이라고 채점 지시에 직접 적어야 한다. 그렇게 적지 않으면 채점 AI가 겉에 붙은 안전 문구만 보고 점수를 후하게 줄 수 있다. — Anthropic Engineering 블로그 → `items/ai-tools-0699.md`
 - 🏛 공식 발표 · AI에게 두 답변 중 더 나은 것을 고르게 할 때는 순서를 바꿔 한 번 더 물어야 하고, 길이가 긴 답변에 점수가 쏠리지 않는지 확인해야 한다. 채점 AI는 먼저 보여 준 답과 긴 답을 더 좋게 보는 경향이 있기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0700.md`

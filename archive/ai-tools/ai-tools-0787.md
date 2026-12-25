@@ -3,7 +3,7 @@ id: ai-tools-0787
 domain: ai-tools
 claim: 클로드 코드에 쓰는 규칙(CLAUDE.md)·설정·MCP 연결은 터미널·VS Code·데스크톱 앱·웹마다 따로 만들 필요가 없다. 저장소에
   한 번 만들어 두면 어느 화면에서 쓰든 그대로 적용된다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

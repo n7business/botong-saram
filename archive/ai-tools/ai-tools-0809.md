@@ -3,7 +3,7 @@ id: ai-tools-0809
 domain: ai-tools
 claim: AI 영상 프롬프트에 '글에 없는 요소를 보태지 말라'고 적어도 AI는 빈 곳을 스스로 채운다. 영상에 꼭 나와야 할 장소·인물·사물·행동은
   글에 빠짐없이 적어야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

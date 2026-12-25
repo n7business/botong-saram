@@ -3,7 +3,7 @@ id: ai-tools-0789
 domain: ai-tools
 claim: 클로드 코드에서 /desktop으로 터미널 작업을 데스크톱 앱으로 넘기거나 --teleport로 웹 작업을 터미널로 가져오려면 claude.ai
   구독이 있어야 한다. API 키(Console)로만 로그인했다면 이 기능은 쓸 수 없다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

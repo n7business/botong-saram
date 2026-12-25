@@ -3,7 +3,7 @@ id: ai-tools-0816
 domain: ai-tools
 claim: Higgsfield로 영상을 만들 때는 처음부터 최고 화질(4K)로 뽑지 말고 낮은 화질로 먼저 만들어 본 뒤 마음에 드는 것만 높은
   화질로 다시 만들어야 크레딧을 아낄 수 있다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:
