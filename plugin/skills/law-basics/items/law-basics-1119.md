@@ -1,4 +1,4 @@
-# 기존 주주가 아닌 사람에게 신주를 발행해 투자받으려면 정관에 근거가 있고 경영상 필요가 있어야 하며, 납입기일 2주 전까지 주주에게 통지하거나 공고해야 한다.
+# 기존 주주가 아닌 투자자나 돈을 빌려준 특정 주주·임원에게만 신주를 배정하려면 정관에 제3자배정 근거가 있고 경영상 목적이 있어야 하며, 납입기일 2주 전까지 주주에게 통지하거나 공고해야 한다.
 
 👤 출처 1곳 · 헬프미 법률사무소 블로그
 
@@ -9,3 +9,7 @@
 ## 출처
 - 박효연 변호사 · 2026-12-24 · https://www.help-me.kr/blog/article/us-canada-uk-citizen-korea-company-setup/
   > the company must notify its shareholders, or give public notice, at least two weeks before the payment date (Commercial Act, Article 418)
+- 박효연 변호사(헬프미 법률사무소) · 2026-12-12 · https://www.help-me.kr/blog/article/year-end-debt-to-equity-capital-increase/
+  > 제3자배정으로 12월 30일 납입기일을 맞추려면 12월 16일까지는 주주에게 통지 해야 합니다.
+- 헬프미 법률사무소 박효연 변호사 · 2026-12-16 · https://www.help-me.kr/blog/article/foreign-investment-new-share-issuance-procedure/
+  > 정관에 규정이 없다면 정관 변경부터 해야 합니다.

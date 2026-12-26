@@ -1,5 +1,10 @@
 # 보통사람 변경 이력
 
+## 2026-12-27
+- **candidate** 39건: ai-tools-1487 (지피터스 GPTers), ai-tools-1488 (지피터스 GPTers), ai-tools-1489 (지피터스 GPTers), ai-tools-1490 (지피터스 GPTers), ai-tools-1491 (지피터스 GPTers), ai-tools-1492 (지피터스 GPTers), ai-tools-1493 (지피터스 GPTers), ai-tools-1494 (지피터스 GPTers), business-plan-1308 (스타트업레시피 뉴스레터), business-plan-1309 (스타트업레시피 뉴스레터), business-plan-1310 (스타트업레시피 뉴스레터), business-plan-1311 (스타트업레시피 뉴스레터), business-plan-1312 (스타트업레시피 뉴스레터), business-plan-1313 (이오플래닛 매거진), business-plan-1314 (이오플래닛 매거진)
+- **merged** 5건: licensing-0767 (+1), licensing-0495 (+1), law-basics-0342 (+1), law-basics-0702 (+1), law-basics-1119 (+1)
+- **verified** 1건: business-plan-1312 (실무자 실측(단일 출처))
+
 ## 2026-12-26
 - **candidate** 47건: ai-tools-1471 (요즘IT), ai-tools-1472 (요즘IT), ai-tools-1473 (요즘IT), ai-tools-1474 (요즘IT), ai-tools-1475 (요즘IT), ai-tools-1476 (요즘IT), ai-tools-1477 (요즘IT), ai-tools-1478 (요즘IT), ai-tools-1479 (지피터스 GPTers), ai-tools-1480 (지피터스 GPTers), ai-tools-1481 (지피터스 GPTers), ai-tools-1482 (지피터스 GPTers), ai-tools-1483 (지피터스 GPTers), ai-tools-1484 (지피터스 GPTers), ai-tools-1485 (지피터스 GPTers)
 - **reconfirmed** 2건: business-plan-1229 (이오플래닛 매거진), metrics-0270 (토스플레이스 사장님 스토리)
@@ -83,11 +88,3 @@
 - **stale** 4건: ai-tools-0574 (재검토 기한 경과), ai-tools-0575 (재검토 기한 경과), ai-tools-0576 (재검토 기한 경과), ai-tools-0577 (재검토 기한 경과)
 - **verified** 75건: ai-tools-1330 (공식 출처), ai-tools-1331 (실무자 실측(단일 출처)), ai-tools-1332 (공식 출처), ai-tools-1333 (공식 출처), ai-tools-1334 (공식 출처), ai-tools-1335 (공식 출처), ai-tools-1336 (공식 출처), ai-tools-1347 (실무자 실측(단일 출처)), ai-tools-1348 (실무자 실측(단일 출처)), ai-tools-1349 (실무자 실측(단일 출처)), ai-tools-1355 (실무자 실측(단일 출처)), ai-tools-1356 (실무자 실측(단일 출처)), ai-tools-1357 (실무자 실측(단일 출처)), ai-tools-1358 (실무자 실측(단일 출처)), ai-tools-1360 (실무자 실측(단일 출처))
 - **expired** 3건: business-plan-0860 (마감 2026-12-15 지남), business-plan-0949 (마감 2026-12-15 지남), business-plan-0958 (마감 2026-12-15 지남)
-
-## 2026-12-15
-- **candidate** 228건: ai-tools-1285 (Anthropic Engineering 블로그), ai-tools-1286 (Anthropic Engineering 블로그), ai-tools-1287 (Anthropic Engineering 블로그), ai-tools-1288 (Anthropic Engineering 블로그), ai-tools-1289 (Anthropic Engineering 블로그), ai-tools-1290 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1291 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1292 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1293 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1294 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1295 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1296 (Claude Code 릴리스 노트 (CHANGELOG)), ai-tools-1297 (요즘IT), ai-tools-1298 (요즘IT), ai-tools-1299 (요즘IT)
-- **stale** 14건: ai-tools-1223 (충돌: ai-tools-1290), ai-tools-0541 (재검토 기한 경과), ai-tools-0542 (재검토 기한 경과), ai-tools-0543 (재검토 기한 경과), ai-tools-0544 (재검토 기한 경과), ai-tools-0545 (재검토 기한 경과), ai-tools-0547 (재검토 기한 경과), ai-tools-0548 (재검토 기한 경과), ai-tools-0549 (재검토 기한 경과), ai-tools-0550 (재검토 기한 경과), ai-tools-0551 (재검토 기한 경과), ai-tools-0552 (재검토 기한 경과), ai-tools-0553 (재검토 기한 경과), ai-tools-0556 (재검토 기한 경과)
-- **reconfirmed** 25건: business-plan-1104 (스타트업레시피 뉴스레터), factory-ax-0569 (한국생산기술연구원 보도자료), factory-ax-0589 (한국생산기술연구원 보도자료), growth-0913 (중소벤처기업부 통계자료 (소상공인실태조사)), hr-labor-0334 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0335 (4대사회보험 정보연계센터 기관별 공지사항), hr-labor-0333 (최저임금위원회 보도자료), law-basics-0988 (법무사 정승제 (@__jjjjjeee)), law-basics-0989 (법무사 정승제 (@__jjjjjeee)), licensing-0892 (중소벤처24), marketing-1545 (빌리쌤 (@billy___ssam)), tax-0521 (국세상담센터 공지사항·FAQ), tax-0510 (국세상담센터 공지사항·FAQ), tax-0522 (서경화 세무사 (@tax_dagyeom)), tax-0523 (서경화 세무사 (@tax_dagyeom))
-- **merged** 64건: marketing-0227 (+1), marketing-1417 (+1), marketing-1601 (+1), marketing-1436 (+1), marketing-1550 (+1), marketing-1484 (+2), marketing-1585 (+1), marketing-1486 (+1), marketing-1481 (+1), marketing-1482 (+2), marketing-1495 (+1), marketing-1496 (+1), marketing-1593 (+1), marketing-1594 (+1), marketing-1500 (+1)
-- **verified** 90건: ai-tools-1288 (실무자 실측(단일 출처)), ai-tools-1289 (실무자 실측(단일 출처)), ai-tools-1290 (공식 출처), ai-tools-1291 (공식 출처), ai-tools-1292 (공식 출처), ai-tools-1293 (공식 출처), ai-tools-1294 (공식 출처), ai-tools-1295 (공식 출처), ai-tools-1296 (공식 출처), ai-tools-1299 (실무자 실측(단일 출처)), ai-tools-1300 (실무자 실측(단일 출처)), ai-tools-1303 (실무자 실측(단일 출처)), ai-tools-1307 (실무자 실측(단일 출처)), ai-tools-1309 (실무자 실측(단일 출처)), ai-tools-1310 (실무자 실측(단일 출처))
-- **expired** 5건: business-plan-0331 (마감 2026-12-14 지남), business-plan-0718 (마감 2026-12-14 지남), business-plan-0756 (마감 2026-12-14 지남), business-plan-0813 (마감 2026-12-14 지남), business-plan-0926 (마감 2026-12-14 지남)
