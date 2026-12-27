@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-26'
   quote: 라이선스 제품에서 추출한 코드나 콘텐츠를 생성형 AI 프로그램 훈련용으로 입력하는 행위를 금지한다.
   source: 스타트업레시피 뉴스레터
+- url: https://startuprecipe.co.kr/archives/tech/5846144
+  author: 이석원 기자
+  seen: '2026-12-28'
+  quote: 2027년 1월 21일부터 포트나이트 등 자사 라이선스 제품 코드와 콘텐츠를 생성형 AI 학습에 쓰는 행위를 전면 금지한다.
+  source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-26'
-last_confirmed: '2026-12-26'
+last_confirmed: '2026-12-28'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -22,7 +22,7 @@ first_seen: '2026-12-14'
 last_confirmed: '2026-12-14'
 review_by: '2027-06-12'
 supersedes: null
-superseded_by: null
+superseded_by: hr-labor-0421
 experiment: null
 law_ref:
   law: 산업안전보건법
