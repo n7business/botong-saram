@@ -3,7 +3,7 @@ id: business-plan-1254
 domain: business-plan
 claim: 서울시립대 캠퍼스타운 창업경진대회는 신청기간이 끝나면 보완 서류를 받지 않으므로, 특허·수상·연구개발 실적 같은 증빙은 2026-12-27
   마감 전에 신청서와 함께 모두 내야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-23'
 last_confirmed: '2026-12-23'
-review_by: null
+review_by: '2026-12-27'
 supersedes: null
 superseded_by: null
 experiment: null

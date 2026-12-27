@@ -3,7 +3,7 @@ id: hr-labor-0409
 domain: hr-labor
 claim: 고용노동부의 2026년 공공부문 비정규직 집중감독에서 가장 많이 적발된 위반이 근로계약서·임금명세서 필수사항 미기재(167건, 35.8%)였으므로,
   직원을 쓰는 사업주는 두 서류에 법정 기재사항이 빠짐없이 적혀 있는지부터 점검해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 근로기준법
   article: 제17조, 제48조
   effective: '2026-12-22'
+  revised_note: 4시간 근로 시 근로자가 명시적으로 요청하면 휴게시간 미부여 가능(제54조 단서). 연차 분할 청구 등 제60조 개정은
+    2027-06-10 시행예정
+  current_effective: '2026-12-10'
 contributor: null
 tags:
 - 근로계약서

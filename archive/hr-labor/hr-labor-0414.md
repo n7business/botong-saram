@@ -3,7 +3,7 @@ id: hr-labor-0414
 domain: hr-labor
 claim: 육아휴직을 신청한 직원에게 퇴직을 조건으로 휴직을 허용하면 남녀고용평등법상 육아휴직 허용 의무와 불리한 처우 금지 위반으로 고용노동부
   조사를 받을 수 있으므로, 사업주는 휴직 승인에 사직서나 퇴사 약속을 조건으로 붙이지 말아야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 남녀고용평등과 일·가정 양립 지원에 관한 법률
   article: 제19조
   effective: '2026-12-23'
+  revised_note: 난임치료휴가 유급 2일에서 4일로 확대, 성희롱 금지·과태료 대상에 법인의 대표자 등 추가
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 육아휴직

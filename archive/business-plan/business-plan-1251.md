@@ -3,7 +3,7 @@ id: business-plan-1251
 domain: business-plan
 claim: 대표자가 39세 이하인 예비창업자나 창업 7년 미만 기업(신산업 분야는 업력 10년 이하)은 2026-12-27 23:59까지 온라인으로
   서울시립대 캠퍼스타운 「서울 임팩트 트랙 시스템」 창업경진대회에 신청하면, 입주기업으로 뽑힐 경우 입주비용 없이 1년 동안 사무실을 쓸 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-23'
 last_confirmed: '2026-12-23'
-review_by: null
+review_by: '2026-12-27'
 supersedes: null
 superseded_by: null
 experiment: null

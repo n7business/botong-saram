@@ -3,7 +3,7 @@ id: hr-labor-0415
 domain: hr-labor
 claim: 육아휴직을 신청하거나 사용한 직원을 대기발령·보직 해임하거나 소속 팀을 없애면 고용노동부가 불리한 처우인지 직권으로 조사할 수 있으므로,
   사업주는 휴직 전후의 인사 조치에 육아휴직과 무관한 업무상 이유가 있는지 확인하고 근거를 남겨야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 남녀고용평등과 일·가정 양립 지원에 관한 법률
   article: 제19조
   effective: '2026-12-23'
+  revised_note: 난임치료휴가 유급 2일에서 4일로 확대, 성희롱 금지·과태료 대상에 법인의 대표자 등 추가
+  current_effective: '2026-11-27'
 contributor: null
 tags:
 - 육아휴직

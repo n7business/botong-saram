@@ -3,7 +3,7 @@ id: hr-labor-0411
 domain: hr-labor
 claim: 상시 5명 이상 사업장은 같거나 비슷한 일을 하는 정규직에게 주는 복리후생비나 수당을 기간제라는 이유만으로 계약직 직원에게 빼거나 덜
   주면 차별적 처우가 되므로, 취업규칙과 수당 규정에 그런 조항이 있는지 확인하고 고쳐야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 기간제 및 단시간근로자 보호 등에 관한 법률
   article: 제8조
   effective: '2026-12-22'
+  revised_note: 제18조 근로감독관을 노동감독관으로 변경(타법개정)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 기간제

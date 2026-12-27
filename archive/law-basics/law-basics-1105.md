@@ -3,7 +3,7 @@ id: law-basics-1105
 domain: law-basics
 claim: 국가핵심기술을 보유한 기업은 사유가 발생한 날부터 30일 이내에 정부에 보유기관 등록을 신청해야 하므로, 해당될 수 있는 기술기업은 보유확인제로
   먼저 판정을 받아 보는 것이 좋다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,9 @@ law_ref:
   law: 산업기술의 유출방지 및 보호에 관한 법률
   article: null
   effective: '2025-07-22'
+  revised_note: 산업기술 정의 중 신기술 '인증'을 '지정'으로 변경(제2조, 타법개정). 2025-12-02 공포된 다른 개정도 있어
+    본문 재확인 필요
+  current_effective: '2026-06-03'
 contributor: null
 tags:
 - 국가핵심기술

@@ -3,7 +3,7 @@ id: law-basics-1059
 domain: law-basics
 claim: 직무발명보상 우수기업 인증을 받으면 특허·실용신안·디자인의 4~9년차 등록료를 20% 더 감면받으므로, 중소기업은 기존 50% 감면에
   추가 감면을 받는다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 특허료 등의 징수규칙
   article: null
   effective: '2026-12-18'
+  revised_note: 휴대용 특허증·등록증 발급 수수료 신설(제6조). 회복수수료 신설은 아직 미시행
+  current_effective: '2026-12-28'
 contributor: null
 tags:
 - 직무발명

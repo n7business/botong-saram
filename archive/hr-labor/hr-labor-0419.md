@@ -3,7 +3,7 @@ id: hr-labor-0419
 domain: hr-labor
 claim: 고용노동부가 아파트 등 공동주택의 쪼개기 계약과 휴게시설에 대한 사업장 감독을 강화할 방침이므로, 공동주택 경비·청소 용역을 맡은 사업주는
   직원의 계약기간과 휴게시설 상태를 미리 점검해 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제128조의2
   effective: '2022-08-18'
+  revised_note: 근로감독관을 노동감독관으로 변경하고 근거를 노동감독관 직무집행법으로 정비(타법개정)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 공동주택

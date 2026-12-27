@@ -3,7 +3,7 @@ id: law-basics-0642
 domain: law-basics
 claim: 식품·의약품·화장품을 파는 사업자는 2026년 11월 27일부터, 의료기기를 파는 사업자는 2026년 12월 10일부터 각 소관 법률에서
   AI 가상인물의 추천·보증 광고에 관한 기준도 지켜야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.75
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 식품 등의 표시·광고에 관한 법률·약사법·화장품법·의료기기법
   article: null
   effective: 2026-11-27 (의료기기법 2026-12-10)
+  revised_note: 약사법 2026-12-23 시행 개정으로 약국 명칭 사용제한 신설(제47조). 나머지 세 법은 기준일과 동일
+  current_effective: '2026-12-23'
 contributor: null
 tags:
 - 표시광고
