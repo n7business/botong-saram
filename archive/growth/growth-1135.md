@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-26'
   quote: 화면 깨짐이나 로딩 문제는 없었고, 그냥 그 한 번이 벽이었어요.
   source: 디스콰이엇
+- url: https://disquiet.io/products/070d67bc-e88e-42d2-b9f1-45e1ccd96045
+  author: 레코드레터
+  seen: '2026-12-29'
+  quote: 그리고 첫 곡을 담기 전에 나가는 분이 아주 많아요.
+  source: 디스콰이엇
 first_seen: '2026-12-26'
-last_confirmed: '2026-12-26'
+last_confirmed: '2026-12-29'
 review_by: null
 supersedes: null
 superseded_by: null

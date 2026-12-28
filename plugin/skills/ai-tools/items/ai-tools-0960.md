@@ -4,7 +4,7 @@
 
 윈도우에 WSL 없이 클로드 코드를 바로 설치했다면 Git for Windows를 함께 설치하는 것이 공식 권장입니다. Git for Windows가 없으면 클로드 코드는 Bash 대신 PowerShell로 명령을 실행합니다. 인터넷에 있는 안내나 예제 명령은 대부분 Bash 기준이라, Git for Windows를 깔아 두면 그대로 따라 하기가 쉽습니다. WSL 환경에서 쓴다면 따로 설치하지 않아도 됩니다.
 
-- 근거 policy · 처음 2026-12-05 · 최근 확인 2026-12-05 · 재검토 2026-12-28 · 검증 공식 출처
+- 근거 policy · 처음 2026-12-05 · 최근 확인 2026-12-05 · 재검토 2027-01-04 · 검증 공식 출처
 
 ## 출처
 - Anthropic (Claude Code Docs) · 2026-12-05 · https://code.claude.com/docs/en/overview

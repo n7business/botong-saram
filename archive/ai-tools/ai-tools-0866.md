@@ -3,7 +3,7 @@ id: ai-tools-0866
 domain: ai-tools
 claim: AI 서류 선별 채점표에는 '보류' 같은 모호한 판정을 두지 말고, 비슷해 보여도 다른 직무는 기준을 따로 나눠야 한다. 화자 사례에서는
   이렇게 정리하자 사람과 AI의 판정 일치율이 54%에서 84%로 올랐다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.6
 sources:

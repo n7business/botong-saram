@@ -15,7 +15,7 @@ sources:
   source: Claude Code 공식 문서
 first_seen: '2026-12-05'
 last_confirmed: '2026-12-05'
-review_by: '2026-12-28'
+review_by: '2027-01-04'
 supersedes: null
 superseded_by: null
 experiment: null

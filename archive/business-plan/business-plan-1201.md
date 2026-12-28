@@ -4,7 +4,7 @@ domain: business-plan
 claim: 서울 서남권(강서·양천·영등포·구로·금천·동작·관악)에 사는 예비창업자나 창업 3년 미만 초기창업자는 2026-12-28 12:00까지
   구글폼으로 「중앙대학교 지역연계 창업역량 강화 프로그램」에 신청하면, 10개 팀 내외에 들어 창업교육과 1:1 전문가 멘토링, 모의 IR 데모데이를
   받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-19'
 last_confirmed: '2026-12-19'
-review_by: null
+review_by: '2026-12-28'
 supersedes: null
 superseded_by: null
 experiment: null

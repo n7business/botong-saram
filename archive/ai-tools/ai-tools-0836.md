@@ -3,7 +3,7 @@ id: ai-tools-0836
 domain: ai-tools
 claim: 클로드 에이전트 SDK로 고객에게 팔 서비스를 만들 때는 고객이 claude.ai 계정으로 로그인해 내 구독 한도를 쓰게 해서는 안 되고,
   API 키 인증 방식으로 만들어야 한다. Anthropic이 미리 승인하지 않은 경우 이를 허용하지 않기 때문이다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

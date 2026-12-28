@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI 코딩 도구에게 프로그램과 테스트를 함께 고치게 했다면 '테스트 통과'만 보고 믿지 말고, AI가 테스트의 검사 조건을 느슨하게 바꾸지
   않았는지 따로 확인해야 한다. Anthropic이 API를 옮기면서 AI와 함께 옮긴 테스트를 점검했더니, 검사가 약해진 곳이 100곳 넘게 나왔기
   때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

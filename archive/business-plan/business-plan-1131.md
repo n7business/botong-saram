@@ -3,7 +3,7 @@ id: business-plan-1131
 domain: business-plan
 claim: 「2027년 글로벌 액셀러레이팅(GMEP) 지원사업」 공고는 해외 네트워크를 갖춘 운영기관을 뽑는 주관기관 모집이므로, 해외 진출을 원하는
   창업기업은 이 공고에 신청하지 말고 2026-12-28 마감 뒤 선정된 주관기관이 내는 참여기업 모집을 기다려야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.75
 sources:

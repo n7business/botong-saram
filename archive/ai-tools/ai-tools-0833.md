@@ -3,7 +3,7 @@ id: ai-tools-0833
 domain: ai-tools
 claim: 맥에서 Homebrew로 클로드 코드를 설치할 때 안정성이 중요하면 'claude-code'(최신판보다 일주일쯤 늦지만 큰 문제가 있는
   버전은 건너뜀)를, 새 기능을 바로 써야 하면 'claude-code@latest'를 설치해야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.85
 sources:

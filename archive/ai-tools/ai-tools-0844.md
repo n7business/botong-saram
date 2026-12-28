@@ -3,7 +3,7 @@ id: ai-tools-0844
 domain: ai-tools
 claim: Claude Pro 요금제(월 약 3만 원)로 메일 에이전트 하나를 만들 때는 5시간 세션 사용량의 20~30%를 쓸 것으로 잡아 두면
   된다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.55
 sources:

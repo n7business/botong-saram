@@ -4,7 +4,7 @@ domain: ai-tools
 claim: AI로 다시 만든 사내 시스템으로 갈아타기 전에는 테스트 통과율만 보지 말고, 기존 시스템과 새 시스템에 같은 실제 업무 데이터를 넣어
   결과가 같은지 비교해야 한다. Anthropic에서는 새 버전이 테스트를 약 98% 통과했는데도, 실제 요청으로 비교하면 입력이 일치한 경우가
   약 4분의 1뿐이었기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.8
 sources:

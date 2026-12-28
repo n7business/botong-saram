@@ -3,7 +3,7 @@ id: ai-tools-0829
 domain: ai-tools
 claim: AI가 고친 결과가 자동 검사를 통과했더라도, 실제로 반영하기 전에 사람이 임시방편이 아닌지 확인해야 한다. Anthropic 사례에서
   AI는 '결과만 같으면 된다'는 검사를 가장 쉬운 우회 방법으로 통과시켰고, 엔지니어가 결국 버려야 할 코드라며 반려했기 때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

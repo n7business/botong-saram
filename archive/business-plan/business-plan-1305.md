@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-26'
   quote: 제3자 분석에서는 검색 결과에 나오는 웹사이트 링크도 클릭이 줄어든 것으로 나타났다.
   source: 스타트업레시피 뉴스레터
+- url: https://startuprecipe.co.kr/archives/tech/5845508
+  author: 스타트업레시피 이석원 기자
+  seen: '2026-12-29'
+  quote: 그 결과 정보를 제공한 원래 사이트로 들어가는 방문자가 크게 줄었다.
+  source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-26'
-last_confirmed: '2026-12-26'
+last_confirmed: '2026-12-29'
 review_by: null
 supersedes: null
 superseded_by: null

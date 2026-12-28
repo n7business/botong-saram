@@ -3,7 +3,7 @@ id: ai-tools-0865
 domain: ai-tools
 claim: AI에게 서류 선별을 맡기기 전에는 직무마다 처음 20~30건을 사람이 AI 판정을 보지 않고 먼저 판정한 뒤 AI 결과와 비교해야 한다.
   결과가 갈린 건은 근거를 다시 보고, 사람이 AI를 뒤집은 이유는 채점표에 예외 기준으로 적어 넣어야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

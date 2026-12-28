@@ -3,7 +3,7 @@ id: ai-tools-0835
 domain: ai-tools
 claim: 저장소에 다른 AI 코딩 도구용 AGENTS.md가 이미 있다면 클로드 코드용 CLAUDE.md를 따로 만들 필요가 없다. 클로드 코드가
   CLAUDE.md 대신 AGENTS.md를 읽을 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.8
 sources:

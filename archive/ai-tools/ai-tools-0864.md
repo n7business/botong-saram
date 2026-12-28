@@ -3,7 +3,7 @@ id: ai-tools-0864
 domain: ai-tools
 claim: AI로 채용 서류나 면접을 평가하게 할 때는 즉흥 질문이나 감으로 하는 평가 대신, 점수마다 행동 예시를 붙인 기준표로 구조화해야 하고,
   역량 점수마다 이력서 원문 인용을 붙이게 해야 한다. 메타분석에서 구조화 면접의 성과 예측력은 비구조화 면접의 두 배를 넘었다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

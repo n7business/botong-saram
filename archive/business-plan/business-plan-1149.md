@@ -4,7 +4,7 @@ domain: business-plan
 claim: 상업용 조리·주방기기, 식품 가공기기, 냉동·냉장 설비 등을 만드는 중소기업은 2026-12-28까지 중소기업 해외전시포털에서 신청하면
   「2027 태국 방콕 호레카 전시회(THAIFEX-HOREC Asia)」 한국관에 참가할 수 있고, 부스 임차료·등록비·장치비의 70%와 전시품
   해상운송비(1CBM 편도) 100%를 지원받습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

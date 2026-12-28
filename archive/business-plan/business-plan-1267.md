@@ -3,7 +3,7 @@ id: business-plan-1267
 domain: business-plan
 claim: 중소기업확인서(소상공인)를 가진 소상공인은 2026-12-28 18:00까지 온라인으로 신청하면 2026-12-30 15~17시에 Zoom으로
   열리는 소담스퀘어 당산의 「트렌드 코리아 2027」 공동 저자 특강을 무료로 들을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-24'
 last_confirmed: '2026-12-24'
-review_by: null
+review_by: '2026-12-28'
 supersedes: null
 superseded_by: null
 experiment: null

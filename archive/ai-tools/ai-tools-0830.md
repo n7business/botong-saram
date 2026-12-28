@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 큰 작업을 AI에게 통째로 맡기기 전에는 결과가 맞는지 무엇으로 확인할지(규칙, 예시 테스트, 기존 시스템과의 비교 중 무엇을 쓸지)를
   먼저 정해야 한다. Anthropic은 AI가 핵심 코드를 약 1주일 만에 짰지만, 그 결과를 믿을 수 있게 확인하는 일이 진짜 병목이었다고 밝혔기
   때문이다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

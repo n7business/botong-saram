@@ -3,7 +3,7 @@ id: ai-tools-0837
 domain: ai-tools
 claim: 클로드 에이전트 SDK로 만든 서비스에 'Claude Code'라는 이름이나 클로드 코드처럼 보이는 그림을 쓰면 안 된다. 이름을 붙인다면
   'Claude Agent'나 '○○ Powered by Claude'처럼 써야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:

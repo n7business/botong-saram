@@ -4,7 +4,7 @@ domain: business-plan
 claim: 성남시에 살거나 휴학 중인 만 19~39세 청년 카페 창업팀(대표자가 바리스타 자격증을 갖고 있고 공고일 기준 무직이거나 사업자를 폐업한
   상태)은 2026-12-21~12-28 23:59에 이메일로 야탑유스센터 「이룸」 카페 초기창업팀 모집에 신청하면, 창업공간과 카페 기자재를 무상으로
   빌리고 상반기 창업지원금 300만 원을 받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.88
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-18'
 last_confirmed: '2026-12-18'
-review_by: null
+review_by: '2026-12-28'
 supersedes: null
 superseded_by: null
 experiment: null
