@@ -3,7 +3,7 @@ id: hr-labor-0423
 domain: hr-labor
 claim: 안전모·안전화 같은 안전인증·자율안전확인신고 대상 제품을 온라인에서 파는 사업자는 판매 페이지에 인증정보를 정확히 적어야 하며, 인증정보가
   없거나 미인증으로 의심되는데 시정 권고에도 응하지 않으면 네이버·쿠팡 등에서 판매가 차단될 수 있다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제87조
   effective: '2026-12-28'
+  revised_note: 노동감독관 직무집행법 시행에 따라 근로감독관을 노동감독관으로 변경(타법개정)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 온라인판매

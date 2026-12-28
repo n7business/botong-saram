@@ -3,7 +3,7 @@ id: hr-labor-0422
 domain: hr-labor
 claim: 안전모·안전화·안전대 같은 산업용 보호구는 산업안전보건법에 따른 안전인증을 받아야 하는 제품이므로, 직원용 보호구를 온라인이나 해외직구로
   사는 사업주는 안전인증 표시와 인증정보를 확인하고 사야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.9
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제84조
   effective: '2026-12-28'
+  revised_note: 노동감독관 직무집행법 시행에 따라 근로감독관을 노동감독관으로 변경(타법개정)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 보호구

@@ -3,7 +3,7 @@ id: hr-labor-0421
 domain: hr-labor
 claim: 상시근로자 50인 미만(건설업은 공사금액 50억 원 미만) 사업장은 위험성평가 과태료 규정의 시행이 2028년 1월 1일까지 유예되므로,
   작은 사업장 사업주는 2027년 한 해 동안 위험성평가를 실시하고 직원을 참여시키는 절차를 갖춰 두어야 한다.
-status: verified
+status: stale
 evidence: policy
 confidence: 0.95
 sources:
@@ -22,6 +22,8 @@ law_ref:
   law: 산업안전보건법
   article: 제36조
   effective: '2026-12-28'
+  revised_note: 노동감독관 직무집행법 시행에 따라 근로감독관을 노동감독관으로 변경(타법개정)
+  current_effective: '2026-12-08'
 contributor: null
 tags:
 - 위험성평가
