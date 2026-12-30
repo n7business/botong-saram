@@ -13,7 +13,7 @@ sources:
   quote: 사용자는 최소한 계약만료일 7일 이전까지 고용허가 유효기간 연장허가 신청을 해야 함
   source: 고용허가제 EPS
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-30'
 review_by: '2027-06-12'
 supersedes: null
 superseded_by: null

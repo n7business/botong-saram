@@ -13,7 +13,7 @@ sources:
   quote: 외국인근로자와 체결한 근로계약의 효력은 입국한 날로부터 발생함
   source: 고용허가제 EPS
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-30'
 review_by: '2027-06-12'
 supersedes: null
 superseded_by: null

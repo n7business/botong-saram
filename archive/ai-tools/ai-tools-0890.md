@@ -3,7 +3,7 @@ id: ai-tools-0890
 domain: ai-tools
 claim: AI가 '앞 기간으로만 값을 고르고 뒤 기간은 확인용으로만 썼다'며 검증했다고 답하더라도 그 설명을 믿지 말고, 실제로 어느 기간 데이터로
   값을 골랐는지 실행 기록을 직접 확인해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.65
 sources:

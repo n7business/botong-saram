@@ -18,8 +18,13 @@ sources:
   seen: '2026-12-14'
   quote: 내년부터 적용되는 과태료에 대한 현장의 우려를 해소하기 위해
   source: 고용노동부 보도자료
+- url: https://www.threads.com/@angela_cpla/post/Dhao_qKE9lx
+  author: 노무사 박혜리 (@angela_cpla)
+  seen: '2026-12-30'
+  quote: 안전 관리 위반 시 최대 1,000만 원 과태료 부과
+  source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-30'
 review_by: '2027-06-12'
 supersedes: null
 superseded_by: hr-labor-0421

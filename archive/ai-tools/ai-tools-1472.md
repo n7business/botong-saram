@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-26'
   quote: 에이전트는 스킬에 적힌 글을 작업 지시로 받아들이기 때문에 이 문장을 그대로 따릅니다.
   source: 요즘IT
+- url: https://www.threads.com/@yun_ja_dong/post/Dhg9EWlCeGE
+  author: 윤자동 (@yun_ja_dong)
+  seen: '2026-12-30'
+  quote: 별이 많은 스킬도 안심할 수는 없어요. 설치 전에 AI에게 먼저 검사를 맡기세요.
+  source: 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong)
 first_seen: '2026-12-26'
-last_confirmed: '2026-12-26'
+last_confirmed: '2026-12-30'
 review_by: '2027-01-25'
 supersedes: null
 superseded_by: null

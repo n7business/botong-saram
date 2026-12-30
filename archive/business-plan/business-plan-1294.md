@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-25'
   quote: 모두의 창업 프로젝트「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.
   source: 벤처스퀘어 지원사업 아카이브
+- url: https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030
+  author: 창업진흥원
+  seen: '2026-12-30'
+  quote: 「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.
+  source: K-Startup 사업공고(모집중)
 first_seen: '2026-12-25'
-last_confirmed: '2026-12-25'
+last_confirmed: '2026-12-30'
 review_by: null
 supersedes: null
 superseded_by: null

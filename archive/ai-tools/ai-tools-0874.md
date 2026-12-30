@@ -3,7 +3,7 @@ id: ai-tools-0874
 domain: ai-tools
 claim: 느린 시스템의 일부만 고쳐 기존 시스템에 붙이는 방식은 오히려 복잡도만 늘릴 수 있으므로, 얻는 성능 개선이 늘어나는 복잡도를 감당할
   만한지 먼저 따져야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.5
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 「2027년 초격차 스타트업 프로젝트 민간검증 트랙 대·중견기업 추천공고」는 스타트업이 신청하는 공고가 아니라 대·중견기업이 추천권을
   받는 공고입니다. 따라서 민간검증 트랙을 노리는 스타트업은 이 공고에 직접 신청하지 말고, 거래하거나 협업하는 대·중견기업이 2026-12-29까지
   추천서를 내도록 요청해야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-17'
 last_confirmed: '2026-12-17'
-review_by: null
+review_by: '2026-12-29'
 supersedes: null
 superseded_by: null
 experiment: null

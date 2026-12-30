@@ -3,7 +3,7 @@ id: business-plan-1183
 domain: business-plan
 claim: 플랫폼·AI 분야 예비창업자나 창업한 지 7년이 안 된 기업은 2026-12-29 11:00까지 이메일(dvic@dongguk.edu)로
   동국대학교 창업보육센터(서울 충무로) 신규 입주를 신청할 수 있지만, 입주가 확정되면 본점 소재지를 센터로 옮길 수 있어야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.88
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-18'
 last_confirmed: '2026-12-18'
-review_by: null
+review_by: '2026-12-29'
 supersedes: null
 superseded_by: null
 experiment: null

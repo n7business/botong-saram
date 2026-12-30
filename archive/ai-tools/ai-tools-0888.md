@@ -3,7 +3,7 @@ id: ai-tools-0888
 domain: ai-tools
 claim: AI에게 투자 전략 백테스트 코드를 짜게 할 때는 수수료·세금·체결 규칙을 처음부터 지시문에 적어야 한다. 그냥 '백테스트 짜 줘'라고만
   하면 AI가 비용을 0으로 두어 수익률이 크게 부풀려진다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:

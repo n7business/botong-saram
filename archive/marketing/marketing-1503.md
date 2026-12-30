@@ -1,8 +1,8 @@
 ---
 id: marketing-1503
 domain: marketing
-claim: 홈페이지 도메인을 옮길 때 이전이 끝나기 전에 옛 사이트에 robots.txt 차단을 걸거나 서버를 먼저 꺼 버리면 네이버가 이전 사실을
-  확인하지 못하므로, 옛 주소마다 새 주소로 1:1 301 redirect를 걸어 두고 주요 페이지가 넘어간 것을 확인한 뒤에 닫아야 합니다.
+claim: 홈페이지 도메인을 옮길 때는 옛 사이트를 먼저 끄거나 robots.txt로 막지 말고, 옛 주소마다 대응하는 새 주소로 1:1 301
+  redirect를 걸어 둔 채 네이버 검색 결과가 새 주소로 바뀐 것을 확인한 뒤에 닫아야 합니다.
 status: verified
 evidence: policy
 confidence: 0.9

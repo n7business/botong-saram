@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-26'
   quote: 이제 AI 비서 문의는 브랜드가 정책을 정해야 하는 고객 경험의 문제가 됐습니다.
   source: 채널톡 블로그
+- url: https://channel.io/kr/blog/articles/poppy-agent-protocol-use-cases-02e3793a
+  author: 채널톡 문희철(Henry)
+  seen: '2026-12-30'
+  quote: 개인 AI의 접근을 어디까지 허용할지는 기업이 정합니다.
+  source: 채널톡 블로그
 first_seen: '2026-12-26'
-last_confirmed: '2026-12-26'
+last_confirmed: '2026-12-30'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -14,7 +14,7 @@ sources:
   quote: 구인신청을 한 날 전 5월부터 고용허가서 발급일까지 임금체불을 하지 않았어야 함
   source: 고용허가제 EPS
 first_seen: '2026-12-14'
-last_confirmed: '2026-12-14'
+last_confirmed: '2026-12-30'
 review_by: '2027-06-12'
 supersedes: null
 superseded_by: null

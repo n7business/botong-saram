@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-15'
   quote: 2. 기업경영분석 분위수 통계
   source: 한국은행 기업경영분석
+- url: https://www.bok.or.kr/portal/bbs/P0000599/view.do?nttId=11065774&searchCnd=1&searchKwd=&depth2=200699&depth3=200455&depth=200455&pageUnit=10&pageIndex=1&programType=newsData&menuNo=200455&oldMenuNo=200455
+  author: 한국은행 기업통계팀
+  seen: '2026-12-30'
+  quote: 2. 기업경영분석 분위수 통계
+  source: 한국은행 기업경영분석
 first_seen: '2026-12-15'
-last_confirmed: '2026-12-15'
+last_confirmed: '2026-12-30'
 review_by: '2027-06-13'
 supersedes: null
 superseded_by: null

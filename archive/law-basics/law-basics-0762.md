@@ -3,7 +3,7 @@ id: law-basics-0762
 domain: law-basics
 claim: 저작권 분쟁을 비용 없이 풀고 싶으면 한국저작권위원회 알선을 신청할 수 있는데, 성립해도 판결 효력이 아니라 민법상 화해(계약) 효력만
   생긴다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.8
 sources:
@@ -29,5 +29,6 @@ tags:
 - 무료
 - 민법상화해
 verified_by: 공식 출처
+merged_into: law-basics-0931
 ---
 알선은 한쪽 또는 양쪽 당사자가 요청하면 알선위원 1인이 분쟁에 개입해 해결을 돕는 제도이며, 신청비용은 무료이고 처리기간은 평균 2개월입니다. 성립하면 민법상 화해계약 효력만 있어서, 상대방이 지키지 않으면 바로 강제집행할 수 없고 따로 소송을 내야 할 수 있습니다. 강제력이 필요하면 재판상 화해 효력이 있는 조정을 택하는 것이 낫습니다. 신청은 방문, 우편 또는 이메일(adr@copyright.or.kr)로 할 수 있습니다.

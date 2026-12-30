@@ -3,7 +3,7 @@ id: ai-tools-0889
 domain: ai-tools
 claim: AI에게 '수익률 더 잘 나오게 개선해 줘'라고 하기 전에는 손대지 않을 검증 기간을 먼저 정하고, 그 기간 데이터를 코드에서 아예 쓰지
   못하게 막아야 한다. 막지 않으면 AI가 전체 기간으로 값을 고른 뒤 같은 기간의 성적을 결과로 내놓는다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:
