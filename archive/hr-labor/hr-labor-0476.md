@@ -13,7 +13,7 @@ sources:
   quote: 근골격계질병 처리기간을 123.9일로 줄였다. 이는 전년 동월 대비 68.7일 단축된 수치다.
   source: 근로복지공단 보도자료·공지
 first_seen: '2026-12-31'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: null
 supersedes: hr-labor-0429
 superseded_by: null

@@ -3,7 +3,7 @@ id: licensing-0037
 domain: licensing
 claim: E-9 등에서 E-7-4로 체류자격 변경은 2026년 12월 31일까지는 한국어 요건 없이 신청할 수 있으므로, 숙련 외국인 직원의 E-7-4
   전환은 연내에 접수해야 한다.
-status: candidate
+status: expired
 evidence: consensus
 confidence: 0.6
 sources:
@@ -19,7 +19,7 @@ sources:
   source: 장행닷컴 JOBS VISA in KOREA (@VISAinKOREA1)
 first_seen: '2026-11-03'
 last_confirmed: '2026-11-06'
-review_by: null
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null

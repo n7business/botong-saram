@@ -4,7 +4,7 @@ domain: business-plan
 claim: 기술창업 기반 예비창업자나 창업기업은 2026-12-31 18:00까지 온라인이나 전국 17개 창조경제혁신센터 방문으로 「2026년 스타트업
   원스톱 지원센터」에 신청해 전문가 자문을 받을 수 있지만, 기술창업이 아닌 일반 업종 사업자는 대상이 아닐 수 있으므로 신청 전에 공고문의 제외대상을
   확인해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.75
 sources:

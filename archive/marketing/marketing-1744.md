@@ -16,7 +16,7 @@ first_seen: '2026-12-31'
 last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
-superseded_by: null
+superseded_by: marketing-1759
 experiment: null
 law_ref: null
 contributor: null

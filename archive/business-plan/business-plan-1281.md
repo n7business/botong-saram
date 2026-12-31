@@ -4,7 +4,7 @@ domain: business-plan
 claim: 아산시에 있거나 아산시로 거점을 옮기려는 이차전지·반도체·디스플레이·제약·바이오·뷰티·헬스케어 분야 (예비)창업기업은 2026-12-31
   18:00까지 온라인 신청과 신청서 양식 제출을 모두 마치면 「2026 벤처브릿지 오픈이노베이션」 2회차에 지원할 수 있고, 선정될 경우 전문가
   멘토링과 대·중견기업 1:1 밋업을 받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -20,7 +20,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-24'
 last_confirmed: '2026-12-24'
-review_by: null
+review_by: '2026-12-31'
 supersedes: business-plan-1273
 superseded_by: null
 experiment: null

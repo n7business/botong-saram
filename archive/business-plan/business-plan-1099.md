@@ -3,7 +3,7 @@ id: business-plan-1099
 domain: business-plan
 claim: 경북 예천군에 사업장을 둔 소상공인은 2026-12-31 기준으로 사업자등록증상 개업일부터 1년이 지났다면, 2026-12-31까지 예천군청
   지역경제과를 직접 찾아가 신청해 시설개선비 최대 1,500만 원과 장비구입비 최대 300만 원을 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

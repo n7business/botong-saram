@@ -3,7 +3,7 @@ id: business-plan-1189
 domain: business-plan
 claim: 팁스(TIPS) R&D는 팁스 운영사(투자사)의 투자와 추천을 이미 받은 (예비)창업기업만 신청할 수 있으므로(2026년 접수는 2026-12-31
   18:00 마감), 운영사를 구하지 못한 창업자는 지원 신청보다 운영사의 시드 투자와 추천을 받는 일을 먼저 계획해야 합니다.
-status: verified
+status: expired
 evidence: consensus
 confidence: 0.6
 sources:

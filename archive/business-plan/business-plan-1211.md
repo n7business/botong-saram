@@ -4,7 +4,7 @@ domain: business-plan
 claim: 창원에서 기술창업을 준비하는 예비창업자나 사업을 시작한 지 7년이 안 된 기술창업기업은 2026-12-31 16:00까지 이메일(cej_1225@cwip.or.kr)로
   「2027년 창원시 1인창조기업지원센터」 입주를 신청할 수 있으며, 8개사를 뽑아 진해 지식산업센터의 사무공간과 집기를 6개월 이상 3년 이내로
   빌려 줍니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-20'
 last_confirmed: '2026-12-20'
-review_by: null
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null

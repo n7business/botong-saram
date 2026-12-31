@@ -3,7 +3,7 @@ id: business-plan-0925
 domain: business-plan
 claim: 서귀포시 2027년 유기농업자재 지원사업은 자재 구입비만이 아니라 녹비작물 종자(8종, ha당 50~160kg) 구입비와 토양검정·시비처방
   컨설팅 비용도 지원하므로, 농지 소재지 읍면동사무소나 친환경농정과에 2026-12-31까지 신청할 때 종자와 컨설팅 항목도 함께 신청해야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

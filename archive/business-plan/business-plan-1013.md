@@ -4,7 +4,7 @@ domain: business-plan
 claim: 기술력을 갖춘 창업 7년 미만 스타트업은 2026-12-31 18:00까지 온라인으로 신청하면 KIST 안 서울창업성장센터의 27~45㎡
   독립형 사무공간에 입주할 수 있습니다. 임대료는 없지만 ㎡당 시설이용료(2026년 기준 월 3,510원)를 내야 하므로, 입주 전에 면적별 월
   비용을 계산해 두어야 합니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

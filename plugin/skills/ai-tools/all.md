@@ -1,5 +1,5 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2026-12-31. SKILL.md에는 이 중 일부만 있다.
+빌드 2027-01-01. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
 - ⚠️ 다시 확인 필요 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
@@ -274,6 +274,21 @@
 - ⚠️ 다시 확인 필요 · 영상 AI 생성 비용(포인트)은 모델마다 20~160으로 크게 다르고 할인·가격 변동이 잦으므로, 만들기 전에 생성하기 버튼에 표시된 비용을 반드시 확인한다. — 코드깎는노인 → `items/ai-tools-0139.md`
 
 ## 🏛 공식 발표 · 📚 연구·저서
+- 🏛 공식 발표 · 맥에서 클로드 코드 로그인 정보가 암호화되지 않은 파일로 저장되는 것을 막으려면, claude doctor에 'macOS Keychain is not writable' 경고가 있는지 확인하고 키체인을 고친 뒤 다시 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1609.md`
+- 🏛 공식 발표 · 윈도우에서 클로드 코드가 실행하는 명령을 샌드박스로 격리하려면 일반 윈도우나 WSL 1이 아니라 WSL 2 안에 설치해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1610.md`
+- 🏛 공식 발표 · 클로드 코드를 stable 채널로 쓰는데 새로 나온 모델을 바로 써야 한다면, 자동 업데이트 채널을 latest로 바꿔야 한다. — Claude Code 공식 문서 → `items/ai-tools-1611.md`
+- 🏛 공식 발표 · 윈도우 터미널에서 claude를 입력했는데 클로드 데스크톱 앱이 열리면, 클로드 코드를 다시 설치하지 말고 데스크톱 앱부터 최신 버전으로 업데이트해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1612.md`
+- 🏛 공식 발표 · 클로드 코드에 로그인한 뒤 'API Error: 403 Request not allowed'가 뜨면 재설치하지 말고, 구독이 살아 있는지부터 claude.ai 설정에서 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1613.md`
+- 🏛 공식 발표 · 클로드 코드 로그인 코드를 붙여 넣었는데 'That doesn't look like the full code'가 뜨면, 가운데 # 기호까지 포함해 코드 전체를 다시 복사해 넣어야 한다. — Claude Code 공식 문서 → `items/ai-tools-1614.md`
+- 🏛 공식 발표 · 윈도우에서 클로드 코드를 설치하다 'The process cannot access the file' 오류가 나면, 다른 설치 창을 닫고 백신 검사가 끝나기를 기다린 뒤 다운로드 폴더를 지우고 다시 설치해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1615.md`
+- 🏛 공식 발표 · 클로드 코드 화면 아래에 'Auto-update failed'가 떠도 하던 일은 계속해도 되며, 업데이트를 마치거나 실패 원인을 보려면 claude doctor가 아니라 claude update를 실행해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1616.md`
+- 🏛 공식 발표 · 클로드 코드에서 빠른 모드(/fast)를 켜 둔 채 새 대화를 열면 오퍼스 5.6이 아니라 5.5가 빠른 모드 요금으로 돌 수 있으므로, 5.6을 쓰려면 /fast를 끄고 모델을 확인해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1617.md`
+- 🏛 공식 발표 · 클로드 코드 백그라운드 세션은 화면에서 나가도 계속 돌아가므로, 반복 작업까지 완전히 끝내려면 /exit가 아니라 그 세션 안에서 /stop을 실행해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1618.md`
+- 🏛 공식 발표 · 클로드 코드 에이전트 뷰에서 세션이 권한 승인을 기다리고 있다면 미리보기 창에 답장을 적어도 승인되지 않으므로, 그 세션을 열어 직접 답해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1619.md`
+- 🏛 공식 발표 · 컴퓨터를 껐다 켠 뒤 클로드 코드 백그라운드 세션이 '실패'로 보여도 처음부터 다시 시키지 말고, 그 세션에 이어서 하라고 답장을 보내면 저장된 대화에서 다시 시작할 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1620.md`
+- 🏛 공식 발표 · 클로드 코드에 지메일·구글 캘린더·마이크로소프트 365를 연결할 때 'doesn't support local OAuth' 오류가 나면 claude mcp add로 넣은 항목을 지우고 claude.ai의 커넥터 페이지에서 연결해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1621.md`
+- 🏛 공식 발표 · 클로드 코드가 커넥터에서 받아 저장한 파일은 작업 폴더가 아니라 ~/.claude/projects 아래 connector-downloads에 쌓이므로, 고객 자료를 받았다면 이 폴더도 따로 확인하고 정리해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1622.md`
+- 🏛 공식 발표 · 클로드 코드에서 여러 줄로 된 지시를 쓸 때 Enter를 누르면 바로 전송되므로, 줄을 바꾸려면 Ctrl+J를 눌러야 쓰다 만 지시가 나가는 일을 막을 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-1623.md`
 - 🏛 공식 발표 · VS Code에서 클로드 코드 확장을 쓰면 v2.1.283부터는 새 대화가 기본으로 자동 모드에서 시작해 묻지 않고 파일을 고치므로, 고칠 때마다 직접 승인하려면 먼저 Manual 모드로 바꿔야 한다. — Claude Code 공식 문서 → `items/ai-tools-1570.md`
 - 🏛 공식 발표 · 클로드 코드에서 'Login expired'가 자꾸 뜨면 로그인 파일을 다른 컴퓨터로 복사해 쓰고 있지 않은지, 사용량 표시 도구 같은 다른 프로그램이 내 로그인을 함께 쓰고 있지 않은지 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1571.md`
 - 🏛 공식 발표 · 윈도우에서 클로드 코드가 업데이트된 직후 'claude is not recognized'가 뜨면 바로 재설치하지 말고, 설치 폴더에 남은 claude.exe.old 백업 파일의 이름을 claude.exe로 되돌려 보면 된다. — Claude Code 공식 문서 → `items/ai-tools-1572.md`
@@ -463,3 +478,4 @@
 - 👥 출처 2곳 · AI를 써서 푸는 과제로 사람을 뽑는다면 결과물만 보지 말고 문제를 어떻게 정의했는지, 프롬프트를 어떻게 고쳐 나갔는지, 결과를 어떻게 검증했는지를 함께 봐야 한다. 업무를 잘 아는 경력자를 AI를 못 쓴다는 이유만으로 떨어뜨려서도 안 된다. — 요즘IT, 조코딩 JoCoding → `items/ai-tools-1199.md`
 - 👥 출처 2곳 · AI가 쓴 글을 검수할 때는(읽기 쉬운지, 규칙을 지켰는지) 글을 쓴 AI에게 맡기지 말고, 작성 맥락을 모르는 새 AI 대화에 원고만 넘겨(규칙 점검이면 규칙 문서도 함께) 어디서 막히는지, 고칠 곳은 어디인지 찾게 해야 한다. — 요즘IT, 지피터스 GPTers → `items/ai-tools-1302.md`
 - 👥 출처 2곳 · AI 에이전트 스킬을 설치하기 전에는 SKILL.md 파일을 직접 열어 '설치하면 바로 이 스크립트를 실행하라' 같은 문장이 있는지 확인하고, 있으면 설치를 멈춰야 한다. — 요즘IT, 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong) → `items/ai-tools-1472.md`
+- 👥 출처 2곳 · AI에게 문서나 파일의 일부만 고치게 할 때는 먼저 파일을 복사해 두고, '이 부분만 고치고 나머지는 그대로 둬. 바뀐 곳 목록도 알려줘'라고 어디서 멈출지까지 적어야 다른 곳이 바뀐 것을 찾아 되돌릴 수 있다. — 윤자동 | AI자동화로 세상을 돕는중 (@yun_ja_dong), 직장인 AI 업무 자동화 | 라핀 → `items/ai-tools-1552.md`

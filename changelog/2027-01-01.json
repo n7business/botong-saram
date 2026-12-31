@@ -1,0 +1,3422 @@
+[
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1609",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1610",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1611",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1612",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1613",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1614",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1615",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:14:46",
+  "kind": "candidate",
+  "id": "ai-tools-1616",
+  "note": "Claude Code 공식 문서"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1617",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1618",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1619",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1620",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1621",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1622",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:15:59",
+  "kind": "candidate",
+  "id": "ai-tools-1623",
+  "note": "Claude Code 릴리스 노트 (CHANGELOG)"
+ },
+ {
+  "ts": "2027-01-01T08:16:29",
+  "kind": "candidate",
+  "id": "ai-tools-1624",
+  "note": "레인 | AI 바이브코딩 (@Vibe_RaiN)"
+ },
+ {
+  "ts": "2027-01-01T08:16:29",
+  "kind": "candidate",
+  "id": "ai-tools-1625",
+  "note": "레인 | AI 바이브코딩 (@Vibe_RaiN)"
+ },
+ {
+  "ts": "2027-01-01T08:16:29",
+  "kind": "candidate",
+  "id": "ai-tools-1626",
+  "note": "레인 | AI 바이브코딩 (@Vibe_RaiN)"
+ },
+ {
+  "ts": "2027-01-01T08:16:29",
+  "kind": "candidate",
+  "id": "ai-tools-1627",
+  "note": "레인 | AI 바이브코딩 (@Vibe_RaiN)"
+ },
+ {
+  "ts": "2027-01-01T08:16:29",
+  "kind": "candidate",
+  "id": "ai-tools-1628",
+  "note": "레인 | AI 바이브코딩 (@Vibe_RaiN)"
+ },
+ {
+  "ts": "2027-01-01T08:16:29",
+  "kind": "candidate",
+  "id": "ai-tools-1629",
+  "note": "레인 | AI 바이브코딩 (@Vibe_RaiN)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1630",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1631",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1632",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1633",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1634",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1635",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1636",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:05",
+  "kind": "candidate",
+  "id": "ai-tools-1637",
+  "note": "샘 호트만 : AI 엔지니어의 시선 (@ai.sam_hottman)"
+ },
+ {
+  "ts": "2027-01-01T08:17:31",
+  "kind": "candidate",
+  "id": "ai-tools-1638",
+  "note": "서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm)"
+ },
+ {
+  "ts": "2027-01-01T08:17:31",
+  "kind": "candidate",
+  "id": "ai-tools-1639",
+  "note": "서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm)"
+ },
+ {
+  "ts": "2027-01-01T08:17:31",
+  "kind": "candidate",
+  "id": "ai-tools-1640",
+  "note": "서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm)"
+ },
+ {
+  "ts": "2027-01-01T08:17:31",
+  "kind": "candidate",
+  "id": "ai-tools-1641",
+  "note": "서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm)"
+ },
+ {
+  "ts": "2027-01-01T08:17:31",
+  "kind": "candidate",
+  "id": "ai-tools-1642",
+  "note": "서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm)"
+ },
+ {
+  "ts": "2027-01-01T08:17:31",
+  "kind": "candidate",
+  "id": "mindset-0459",
+  "note": "서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm)"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1643",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1644",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1645",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1646",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1647",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1648",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:04",
+  "kind": "candidate",
+  "id": "ai-tools-1649",
+  "note": "요즘IT"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1650",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1651",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1652",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1653",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1654",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1655",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1656",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:18:40",
+  "kind": "candidate",
+  "id": "ai-tools-1657",
+  "note": "지피터스 GPTers"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1658",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1659",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1660",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1661",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1662",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1663",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1664",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:16",
+  "kind": "candidate",
+  "id": "ai-tools-1665",
+  "note": "직장인 AI 업무 자동화 | 라핀"
+ },
+ {
+  "ts": "2027-01-01T08:19:40",
+  "kind": "candidate",
+  "id": "ai-tools-1666",
+  "note": "테디노트 TeddyNote"
+ },
+ {
+  "ts": "2027-01-01T08:19:40",
+  "kind": "candidate",
+  "id": "ai-tools-1667",
+  "note": "테디노트 TeddyNote"
+ },
+ {
+  "ts": "2027-01-01T08:19:40",
+  "kind": "candidate",
+  "id": "ai-tools-1668",
+  "note": "테디노트 TeddyNote"
+ },
+ {
+  "ts": "2027-01-01T08:19:40",
+  "kind": "candidate",
+  "id": "ai-tools-1669",
+  "note": "테디노트 TeddyNote"
+ },
+ {
+  "ts": "2027-01-01T08:19:50",
+  "kind": "candidate",
+  "id": "business-plan-1413",
+  "note": "K-Startup 사업공고(모집중)"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1414",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1415",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1416",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1417",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1418",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1419",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:31",
+  "kind": "candidate",
+  "id": "business-plan-1420",
+  "note": "기업마당 지원사업 공고"
+ },
+ {
+  "ts": "2027-01-01T08:20:56",
+  "kind": "candidate",
+  "id": "business-plan-1421",
+  "note": "민썸 MinSsum, 스타트업 크리에이터 (@MinSsum)"
+ },
+ {
+  "ts": "2027-01-01T08:20:56",
+  "kind": "candidate",
+  "id": "business-plan-1422",
+  "note": "민썸 MinSsum, 스타트업 크리에이터 (@MinSsum)"
+ },
+ {
+  "ts": "2027-01-01T08:20:56",
+  "kind": "candidate",
+  "id": "business-plan-1423",
+  "note": "민썸 MinSsum, 스타트업 크리에이터 (@MinSsum)"
+ },
+ {
+  "ts": "2027-01-01T08:20:56",
+  "kind": "candidate",
+  "id": "business-plan-1424",
+  "note": "민썸 MinSsum, 스타트업 크리에이터 (@MinSsum)"
+ },
+ {
+  "ts": "2027-01-01T08:20:56",
+  "kind": "candidate",
+  "id": "business-plan-1425",
+  "note": "민썸 MinSsum, 스타트업 크리에이터 (@MinSsum)"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1426",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1427",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1428",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1429",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1430",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1431",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1432",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:21:45",
+  "kind": "candidate",
+  "id": "business-plan-1433",
+  "note": "스타트업레시피 뉴스레터"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1434",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1435",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1436",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1437",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1438",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1439",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1440",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:26",
+  "kind": "candidate",
+  "id": "business-plan-1441",
+  "note": "이오플래닛 매거진"
+ },
+ {
+  "ts": "2027-01-01T08:22:39",
+  "kind": "candidate",
+  "id": "factory-ax-0847",
+  "note": "KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례"
+ },
+ {
+  "ts": "2027-01-01T08:22:39",
+  "kind": "candidate",
+  "id": "factory-ax-0848",
+  "note": "KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례"
+ },
+ {
+  "ts": "2027-01-01T08:23:09",
+  "kind": "candidate",
+  "id": "factory-ax-0849",
+  "note": "THE ENGINEER (@theengineerfajob)"
+ },
+ {
+  "ts": "2027-01-01T08:23:09",
+  "kind": "candidate",
+  "id": "factory-ax-0850",
+  "note": "THE ENGINEER (@theengineerfajob)"
+ },
+ {
+  "ts": "2027-01-01T08:23:09",
+  "kind": "reconfirmed",
+  "id": "factory-ax-0777",
+  "note": "THE ENGINEER (@theengineerfajob)"
+ },
+ {
+  "ts": "2027-01-01T08:23:09",
+  "kind": "reconfirmed",
+  "id": "factory-ax-0776",
+  "note": "THE ENGINEER (@theengineerfajob)"
+ },
+ {
+  "ts": "2027-01-01T08:23:09",
+  "kind": "reconfirmed",
+  "id": "factory-ax-0777",
+  "note": "THE ENGINEER (@theengineerfajob)"
+ },
+ {
+  "ts": "2027-01-01T08:23:09",
+  "kind": "candidate",
+  "id": "factory-ax-0851",
+  "note": "THE ENGINEER (@theengineerfajob)"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0852",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0853",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0854",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0855",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0856",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0857",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0858",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:23:43",
+  "kind": "candidate",
+  "id": "factory-ax-0859",
+  "note": "산업일보"
+ },
+ {
+  "ts": "2027-01-01T08:24:04",
+  "kind": "candidate",
+  "id": "factory-ax-0860",
+  "note": "산업통상부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:24:04",
+  "kind": "candidate",
+  "id": "factory-ax-0861",
+  "note": "산업통상부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:24:04",
+  "kind": "candidate",
+  "id": "factory-ax-0862",
+  "note": "산업통상부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:24:36",
+  "kind": "candidate",
+  "id": "factory-ax-0863",
+  "note": "스마트공장 사업관리시스템(스마트제조혁신추진단)"
+ },
+ {
+  "ts": "2027-01-01T08:24:36",
+  "kind": "candidate",
+  "id": "factory-ax-0864",
+  "note": "스마트공장 사업관리시스템(스마트제조혁신추진단)"
+ },
+ {
+  "ts": "2027-01-01T08:24:36",
+  "kind": "candidate",
+  "id": "factory-ax-0865",
+  "note": "스마트공장 사업관리시스템(스마트제조혁신추진단)"
+ },
+ {
+  "ts": "2027-01-01T08:24:36",
+  "kind": "candidate",
+  "id": "factory-ax-0866",
+  "note": "스마트공장 사업관리시스템(스마트제조혁신추진단)"
+ },
+ {
+  "ts": "2027-01-01T08:24:36",
+  "kind": "candidate",
+  "id": "factory-ax-0867",
+  "note": "스마트공장 사업관리시스템(스마트제조혁신추진단)"
+ },
+ {
+  "ts": "2027-01-01T08:25:00",
+  "kind": "candidate",
+  "id": "factory-ax-0868",
+  "note": "오군아 (@오군아)"
+ },
+ {
+  "ts": "2027-01-01T08:25:00",
+  "kind": "candidate",
+  "id": "factory-ax-0869",
+  "note": "오군아 (@오군아)"
+ },
+ {
+  "ts": "2027-01-01T08:25:00",
+  "kind": "candidate",
+  "id": "factory-ax-0870",
+  "note": "오군아 (@오군아)"
+ },
+ {
+  "ts": "2027-01-01T08:25:00",
+  "kind": "candidate",
+  "id": "factory-ax-0871",
+  "note": "오군아 (@오군아)"
+ },
+ {
+  "ts": "2027-01-01T08:25:00",
+  "kind": "candidate",
+  "id": "factory-ax-0872",
+  "note": "오군아 (@오군아)"
+ },
+ {
+  "ts": "2027-01-01T08:25:00",
+  "kind": "candidate",
+  "id": "factory-ax-0873",
+  "note": "오군아 (@오군아)"
+ },
+ {
+  "ts": "2027-01-01T08:25:25",
+  "kind": "candidate",
+  "id": "factory-ax-0874",
+  "note": "중소벤처기업부 사업공고"
+ },
+ {
+  "ts": "2027-01-01T08:25:25",
+  "kind": "candidate",
+  "id": "factory-ax-0875",
+  "note": "중소벤처기업부 사업공고"
+ },
+ {
+  "ts": "2027-01-01T08:25:25",
+  "kind": "candidate",
+  "id": "factory-ax-0876",
+  "note": "중소벤처기업부 사업공고"
+ },
+ {
+  "ts": "2027-01-01T08:25:25",
+  "kind": "candidate",
+  "id": "factory-ax-0877",
+  "note": "중소벤처기업부 사업공고"
+ },
+ {
+  "ts": "2027-01-01T08:25:45",
+  "kind": "candidate",
+  "id": "factory-ax-0878",
+  "note": "한국생산기술연구원 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:25:45",
+  "kind": "candidate",
+  "id": "factory-ax-0879",
+  "note": "한국생산기술연구원 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:25:45",
+  "kind": "candidate",
+  "id": "factory-ax-0880",
+  "note": "한국생산기술연구원 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:26:08",
+  "kind": "candidate",
+  "id": "factory-ax-0881",
+  "note": "헬로티"
+ },
+ {
+  "ts": "2027-01-01T08:26:08",
+  "kind": "candidate",
+  "id": "factory-ax-0882",
+  "note": "헬로티"
+ },
+ {
+  "ts": "2027-01-01T08:26:08",
+  "kind": "candidate",
+  "id": "factory-ax-0883",
+  "note": "헬로티"
+ },
+ {
+  "ts": "2027-01-01T08:26:08",
+  "kind": "candidate",
+  "id": "factory-ax-0884",
+  "note": "헬로티"
+ },
+ {
+  "ts": "2027-01-01T08:26:08",
+  "kind": "candidate",
+  "id": "factory-ax-0885",
+  "note": "헬로티"
+ },
+ {
+  "ts": "2027-01-01T08:26:33",
+  "kind": "candidate",
+  "id": "growth-1241",
+  "note": "EO 플래닛"
+ },
+ {
+  "ts": "2027-01-01T08:26:33",
+  "kind": "candidate",
+  "id": "growth-1242",
+  "note": "EO 플래닛"
+ },
+ {
+  "ts": "2027-01-01T08:26:33",
+  "kind": "candidate",
+  "id": "growth-1243",
+  "note": "EO 플래닛"
+ },
+ {
+  "ts": "2027-01-01T08:26:33",
+  "kind": "candidate",
+  "id": "growth-1244",
+  "note": "EO 플래닛"
+ },
+ {
+  "ts": "2027-01-01T08:26:44",
+  "kind": "candidate",
+  "id": "growth-1245",
+  "note": "KOSIS 국가통계포털"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1246",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1247",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1248",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1249",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1250",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1251",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:20",
+  "kind": "candidate",
+  "id": "growth-1252",
+  "note": "디스콰이엇"
+ },
+ {
+  "ts": "2027-01-01T08:27:39",
+  "kind": "candidate",
+  "id": "growth-1253",
+  "note": "무빙워터 (@무빙워터)"
+ },
+ {
+  "ts": "2027-01-01T08:27:39",
+  "kind": "candidate",
+  "id": "growth-1254",
+  "note": "무빙워터 (@무빙워터)"
+ },
+ {
+  "ts": "2027-01-01T08:27:39",
+  "kind": "candidate",
+  "id": "mindset-0460",
+  "note": "무빙워터 (@무빙워터)"
+ },
+ {
+  "ts": "2027-01-01T08:27:39",
+  "kind": "candidate",
+  "id": "mindset-0461",
+  "note": "무빙워터 (@무빙워터)"
+ },
+ {
+  "ts": "2027-01-01T08:28:19",
+  "kind": "candidate",
+  "id": "growth-1255",
+  "note": "중소벤처기업부 통계자료 (소상공인실태조사)"
+ },
+ {
+  "ts": "2027-01-01T08:28:19",
+  "kind": "candidate",
+  "id": "growth-1256",
+  "note": "중소벤처기업부 통계자료 (소상공인실태조사)"
+ },
+ {
+  "ts": "2027-01-01T08:28:19",
+  "kind": "candidate",
+  "id": "growth-1257",
+  "note": "중소벤처기업부 통계자료 (소상공인실태조사)"
+ },
+ {
+  "ts": "2027-01-01T08:28:19",
+  "kind": "candidate",
+  "id": "growth-1258",
+  "note": "중소벤처기업부 통계자료 (소상공인실태조사)"
+ },
+ {
+  "ts": "2027-01-01T08:28:19",
+  "kind": "candidate",
+  "id": "growth-1259",
+  "note": "중소벤처기업부 통계자료 (소상공인실태조사)"
+ },
+ {
+  "ts": "2027-01-01T08:28:19",
+  "kind": "candidate",
+  "id": "growth-1260",
+  "note": "중소벤처기업부 통계자료 (소상공인실태조사)"
+ },
+ {
+  "ts": "2027-01-01T08:28:58",
+  "kind": "candidate",
+  "id": "hr-labor-0479",
+  "note": "4대사회보험 정보연계센터 기관별 공지사항"
+ },
+ {
+  "ts": "2027-01-01T08:28:58",
+  "kind": "candidate",
+  "id": "hr-labor-0480",
+  "note": "4대사회보험 정보연계센터 기관별 공지사항"
+ },
+ {
+  "ts": "2027-01-01T08:28:58",
+  "kind": "candidate",
+  "id": "hr-labor-0481",
+  "note": "4대사회보험 정보연계센터 기관별 공지사항"
+ },
+ {
+  "ts": "2027-01-01T08:28:58",
+  "kind": "candidate",
+  "id": "hr-labor-0482",
+  "note": "4대사회보험 정보연계센터 기관별 공지사항"
+ },
+ {
+  "ts": "2027-01-01T08:28:58",
+  "kind": "candidate",
+  "id": "hr-labor-0483",
+  "note": "4대사회보험 정보연계센터 기관별 공지사항"
+ },
+ {
+  "ts": "2027-01-01T08:29:32",
+  "kind": "candidate",
+  "id": "hr-labor-0484",
+  "note": "고용노동부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:29:32",
+  "kind": "candidate",
+  "id": "hr-labor-0485",
+  "note": "고용노동부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:29:32",
+  "kind": "candidate",
+  "id": "hr-labor-0486",
+  "note": "고용노동부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:29:32",
+  "kind": "candidate",
+  "id": "hr-labor-0487",
+  "note": "고용노동부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:29:32",
+  "kind": "candidate",
+  "id": "hr-labor-0488",
+  "note": "고용노동부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "candidate",
+  "id": "hr-labor-0489",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "candidate",
+  "id": "hr-labor-0490",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "candidate",
+  "id": "hr-labor-0491",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "candidate",
+  "id": "hr-labor-0492",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0475",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0418",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0476",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:16",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0477",
+  "note": "근로복지공단 보도자료·공지"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "candidate",
+  "id": "hr-labor-0493",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0443",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0452",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0453",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0454",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0449",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0450",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:30:52",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0451",
+  "note": "노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)"
+ },
+ {
+  "ts": "2027-01-01T08:31:03",
+  "kind": "reconfirmed",
+  "id": "hr-labor-0443",
+  "note": "최저임금위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1248",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1249",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1250",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1251",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1252",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1253",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:31:37",
+  "kind": "candidate",
+  "id": "law-basics-1254",
+  "note": "개인정보보호위원회"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1255",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1256",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1257",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1258",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1259",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1260",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:32:39",
+  "kind": "candidate",
+  "id": "law-basics-1261",
+  "note": "공정거래위원회 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1262",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1263",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1264",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1265",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1266",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1267",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:19",
+  "kind": "candidate",
+  "id": "law-basics-1268",
+  "note": "국가법령정보센터"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1269",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1270",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1271",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1272",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1273",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1274",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:33:55",
+  "kind": "candidate",
+  "id": "law-basics-1275",
+  "note": "대한법률구조공단"
+ },
+ {
+  "ts": "2027-01-01T08:34:19",
+  "kind": "candidate",
+  "id": "law-basics-1276",
+  "note": "법무사 정승제 (@__jjjjjeee)"
+ },
+ {
+  "ts": "2027-01-01T08:34:19",
+  "kind": "candidate",
+  "id": "law-basics-1277",
+  "note": "법무사 정승제 (@__jjjjjeee)"
+ },
+ {
+  "ts": "2027-01-01T08:34:19",
+  "kind": "candidate",
+  "id": "law-basics-1278",
+  "note": "법무사 정승제 (@__jjjjjeee)"
+ },
+ {
+  "ts": "2027-01-01T08:34:19",
+  "kind": "candidate",
+  "id": "law-basics-1279",
+  "note": "법무사 정승제 (@__jjjjjeee)"
+ },
+ {
+  "ts": "2027-01-01T08:34:38",
+  "kind": "candidate",
+  "id": "law-basics-1280",
+  "note": "특허청 (상표)"
+ },
+ {
+  "ts": "2027-01-01T08:34:38",
+  "kind": "candidate",
+  "id": "law-basics-1281",
+  "note": "특허청 (상표)"
+ },
+ {
+  "ts": "2027-01-01T08:34:38",
+  "kind": "candidate",
+  "id": "law-basics-1282",
+  "note": "특허청 (상표)"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1283",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1284",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1285",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1286",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1287",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1288",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1289",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:19",
+  "kind": "candidate",
+  "id": "law-basics-1290",
+  "note": "한국저작권위원회"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1291",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1292",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1293",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1294",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1295",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1296",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1297",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:35:59",
+  "kind": "candidate",
+  "id": "law-basics-1298",
+  "note": "헬프미 법률사무소 블로그"
+ },
+ {
+  "ts": "2027-01-01T08:36:46",
+  "kind": "candidate",
+  "id": "licensing-1077",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:46",
+  "kind": "candidate",
+  "id": "licensing-1078",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:47",
+  "kind": "candidate",
+  "id": "licensing-1079",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:47",
+  "kind": "candidate",
+  "id": "licensing-1080",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:47",
+  "kind": "candidate",
+  "id": "licensing-1081",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:47",
+  "kind": "candidate",
+  "id": "licensing-1082",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:47",
+  "kind": "candidate",
+  "id": "licensing-1083",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:36:47",
+  "kind": "candidate",
+  "id": "licensing-1084",
+  "note": "고용허가제 EPS"
+ },
+ {
+  "ts": "2027-01-01T08:37:19",
+  "kind": "candidate",
+  "id": "licensing-1085",
+  "note": "국민신문고"
+ },
+ {
+  "ts": "2027-01-01T08:37:19",
+  "kind": "candidate",
+  "id": "licensing-1086",
+  "note": "국민신문고"
+ },
+ {
+  "ts": "2027-01-01T08:37:19",
+  "kind": "candidate",
+  "id": "licensing-1087",
+  "note": "국민신문고"
+ },
+ {
+  "ts": "2027-01-01T08:37:19",
+  "kind": "candidate",
+  "id": "licensing-1088",
+  "note": "국민신문고"
+ },
+ {
+  "ts": "2027-01-01T08:37:19",
+  "kind": "candidate",
+  "id": "licensing-1089",
+  "note": "국민신문고"
+ },
+ {
+  "ts": "2027-01-01T08:37:19",
+  "kind": "candidate",
+  "id": "licensing-1090",
+  "note": "국민신문고"
+ },
+ {
+  "ts": "2027-01-01T08:38:02",
+  "kind": "candidate",
+  "id": "licensing-1091",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1092",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1093",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1094",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1095",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1096",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1097",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:03",
+  "kind": "candidate",
+  "id": "licensing-1098",
+  "note": "법제처 생활법령정보"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1099",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1100",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1101",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1102",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1103",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1104",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1105",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:38:43",
+  "kind": "candidate",
+  "id": "licensing-1106",
+  "note": "정부24"
+ },
+ {
+  "ts": "2027-01-01T08:39:19",
+  "kind": "candidate",
+  "id": "licensing-1107",
+  "note": "중소벤처24"
+ },
+ {
+  "ts": "2027-01-01T08:39:19",
+  "kind": "candidate",
+  "id": "licensing-1108",
+  "note": "중소벤처24"
+ },
+ {
+  "ts": "2027-01-01T08:39:19",
+  "kind": "candidate",
+  "id": "licensing-1109",
+  "note": "중소벤처24"
+ },
+ {
+  "ts": "2027-01-01T08:39:19",
+  "kind": "candidate",
+  "id": "licensing-1110",
+  "note": "중소벤처24"
+ },
+ {
+  "ts": "2027-01-01T08:39:19",
+  "kind": "candidate",
+  "id": "licensing-1111",
+  "note": "중소벤처24"
+ },
+ {
+  "ts": "2027-01-01T08:39:19",
+  "kind": "candidate",
+  "id": "licensing-1112",
+  "note": "중소벤처24"
+ },
+ {
+  "ts": "2027-01-01T08:40:01",
+  "kind": "candidate",
+  "id": "licensing-1113",
+  "note": "하이코리아 (출입국·비자)"
+ },
+ {
+  "ts": "2027-01-01T08:40:01",
+  "kind": "candidate",
+  "id": "licensing-1114",
+  "note": "하이코리아 (출입국·비자)"
+ },
+ {
+  "ts": "2027-01-01T08:40:01",
+  "kind": "candidate",
+  "id": "licensing-1115",
+  "note": "하이코리아 (출입국·비자)"
+ },
+ {
+  "ts": "2027-01-01T08:40:01",
+  "kind": "candidate",
+  "id": "licensing-1116",
+  "note": "하이코리아 (출입국·비자)"
+ },
+ {
+  "ts": "2027-01-01T08:40:01",
+  "kind": "candidate",
+  "id": "licensing-1117",
+  "note": "하이코리아 (출입국·비자)"
+ },
+ {
+  "ts": "2027-01-01T08:40:01",
+  "kind": "candidate",
+  "id": "licensing-1118",
+  "note": "하이코리아 (출입국·비자)"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1755",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1756",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1757",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1758",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1759",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1760",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1761",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:46",
+  "kind": "candidate",
+  "id": "marketing-1762",
+  "note": "Meta 비즈니스 지원 센터"
+ },
+ {
+  "ts": "2027-01-01T08:40:55",
+  "kind": "candidate",
+  "id": "marketing-1763",
+  "note": "YouTube 크리에이터 (한국 공식 채널)"
+ },
+ {
+  "ts": "2027-01-01T08:41:28",
+  "kind": "candidate",
+  "id": "marketing-1764",
+  "note": "네이버 Search & Tech 블로그 (서치어드바이저 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:41:28",
+  "kind": "candidate",
+  "id": "marketing-1765",
+  "note": "네이버 Search & Tech 블로그 (서치어드바이저 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:41:28",
+  "kind": "candidate",
+  "id": "marketing-1766",
+  "note": "네이버 Search & Tech 블로그 (서치어드바이저 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:41:28",
+  "kind": "candidate",
+  "id": "marketing-1767",
+  "note": "네이버 Search & Tech 블로그 (서치어드바이저 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1768",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1769",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1770",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1771",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1772",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1773",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1774",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:07",
+  "kind": "candidate",
+  "id": "marketing-1775",
+  "note": "네이버 서치어드바이저 가이드 (SEO 공식)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1776",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1777",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1778",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1779",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1780",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1781",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "candidate",
+  "id": "marketing-1782",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:42:42",
+  "kind": "reconfirmed",
+  "id": "marketing-1705",
+  "note": "빌리쌤 (@billy___ssam)"
+ },
+ {
+  "ts": "2027-01-01T08:43:01",
+  "kind": "candidate",
+  "id": "marketing-1783",
+  "note": "캐릿"
+ },
+ {
+  "ts": "2027-01-01T08:43:01",
+  "kind": "candidate",
+  "id": "marketing-1784",
+  "note": "캐릿"
+ },
+ {
+  "ts": "2027-01-01T08:43:01",
+  "kind": "candidate",
+  "id": "marketing-1785",
+  "note": "캐릿"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0306",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0307",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0308",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0309",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0310",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0311",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "metrics-0312",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:43:43",
+  "kind": "candidate",
+  "id": "mindset-0462",
+  "note": "오늘부터 회계사 (@오늘부터회계사)"
+ },
+ {
+  "ts": "2027-01-01T08:44:13",
+  "kind": "candidate",
+  "id": "metrics-0313",
+  "note": "중소벤처기업부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:44:13",
+  "kind": "candidate",
+  "id": "metrics-0314",
+  "note": "중소벤처기업부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:44:13",
+  "kind": "candidate",
+  "id": "metrics-0315",
+  "note": "중소벤처기업부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:44:13",
+  "kind": "candidate",
+  "id": "metrics-0316",
+  "note": "중소벤처기업부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:44:13",
+  "kind": "candidate",
+  "id": "metrics-0317",
+  "note": "중소벤처기업부 보도자료"
+ },
+ {
+  "ts": "2027-01-01T08:45:00",
+  "kind": "candidate",
+  "id": "tax-0597",
+  "note": "국세상담센터 공지사항·FAQ"
+ },
+ {
+  "ts": "2027-01-01T08:45:00",
+  "kind": "candidate",
+  "id": "tax-0598",
+  "note": "국세상담센터 공지사항·FAQ"
+ },
+ {
+  "ts": "2027-01-01T08:45:00",
+  "kind": "candidate",
+  "id": "tax-0599",
+  "note": "국세상담센터 공지사항·FAQ"
+ },
+ {
+  "ts": "2027-01-01T08:45:00",
+  "kind": "candidate",
+  "id": "tax-0600",
+  "note": "국세상담센터 공지사항·FAQ"
+ },
+ {
+  "ts": "2027-01-01T08:45:00",
+  "kind": "candidate",
+  "id": "tax-0601",
+  "note": "국세상담센터 공지사항·FAQ"
+ },
+ {
+  "ts": "2027-01-01T08:45:00",
+  "kind": "candidate",
+  "id": "tax-0602",
+  "note": "국세상담센터 공지사항·FAQ"
+ },
+ {
+  "ts": "2027-01-01T08:45:28",
+  "kind": "candidate",
+  "id": "tax-0603",
+  "note": "서경화 세무사 (@tax_dagyeom)"
+ },
+ {
+  "ts": "2027-01-01T08:45:28",
+  "kind": "candidate",
+  "id": "tax-0604",
+  "note": "서경화 세무사 (@tax_dagyeom)"
+ },
+ {
+  "ts": "2027-01-01T08:45:28",
+  "kind": "reconfirmed",
+  "id": "tax-0581",
+  "note": "서경화 세무사 (@tax_dagyeom)"
+ },
+ {
+  "ts": "2027-01-01T08:45:28",
+  "kind": "reconfirmed",
+  "id": "tax-0525",
+  "note": "서경화 세무사 (@tax_dagyeom)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0543",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0588",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0564",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0587",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0565",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0568",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:02",
+  "kind": "reconfirmed",
+  "id": "tax-0566",
+  "note": "송진명 세무사 (@taxnode_song)"
+ },
+ {
+  "ts": "2027-01-01T08:46:58",
+  "kind": "merged",
+  "id": "marketing-1482",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:46:58",
+  "kind": "merged",
+  "id": "marketing-1487",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:46:58",
+  "kind": "merged",
+  "id": "marketing-1585",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0904",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0906",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0911",
+  "note": "+2"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0913",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0951",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1084",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0993",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0998",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0984",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1091",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1092",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1093",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1094",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1008",
+  "note": "+2"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1009",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0986",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0924",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0925",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0988",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0967",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1108",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-1024",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0930",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0936",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:49:04",
+  "kind": "merged",
+  "id": "licensing-0943",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:50:46",
+  "kind": "merged",
+  "id": "ai-tools-1552",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:50:46",
+  "kind": "merged",
+  "id": "ai-tools-1563",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:50:46",
+  "kind": "merged",
+  "id": "ai-tools-1638",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:51:29",
+  "kind": "merged",
+  "id": "tax-0510",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:51:29",
+  "kind": "merged",
+  "id": "tax-0515",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-0328",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-0452",
+  "note": "+2"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1263",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1262",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1180",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1181",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1273",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1184",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1185",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1186",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1274",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1190",
+  "note": "+2"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1191",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1276",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:17",
+  "kind": "merged",
+  "id": "law-basics-1163",
+  "note": "+1"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1552",
+  "note": "독립 2곳 weight 1.5"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1609",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1610",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1611",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1612",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1613",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1614",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1615",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1616",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1617",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1618",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1619",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1620",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1621",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1622",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1623",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1624",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1629",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1643",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1644",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1645",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1647",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1648",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1649",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1653",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1655",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1656",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1657",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1658",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1659",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1660",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1661",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1663",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "ai-tools-1664",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0007",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0330",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0426",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0429",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0452",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0564",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0625",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0627",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0706",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0834",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0836",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0858",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0862",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0891",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0894",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0925",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-0952",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1013",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1099",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1138",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1154",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1168",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1189",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1211",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1281",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "business-plan-1348",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1413",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1414",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1415",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1416",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1417",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1418",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1419",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1420",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1426",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1427",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1428",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1429",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1430",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1431",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1432",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "business-plan-1433",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0847",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0848",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0860",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0861",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0862",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0863",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0864",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0865",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0866",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0867",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0874",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0875",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0876",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0877",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0878",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0879",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "factory-ax-0880",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1245",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1255",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1256",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1257",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1258",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1259",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "growth-1260",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0479",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0480",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0481",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0482",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0483",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0484",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0485",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0486",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0487",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0489",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "hr-labor-0491",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1250",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1251",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1252",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1253",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1254",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1256",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1260",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1261",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1264",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1265",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1266",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1267",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1268",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1280",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1281",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1282",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1283",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1284",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1285",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1286",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1287",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1288",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "law-basics-1289",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "licensing-0037",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1081",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1084",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1087",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1098",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1100",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1101",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1102",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1110",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1114",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "licensing-1115",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1755",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1756",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1757",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1758",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1759",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1760",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1761",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1762",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1763",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1764",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1765",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1766",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1767",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1768",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1769",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1770",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1771",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1772",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1773",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1774",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1775",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1783",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1784",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "marketing-1785",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "metrics-0209",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0307",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0309",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0313",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0314",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0315",
+  "note": "실무자 실측(단일 출처)"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0316",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "metrics-0317",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "tax-0055",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "tax-0119",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "expired",
+  "id": "tax-0562",
+  "note": "마감 2026-12-31 지남"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "tax-0597",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "tax-0598",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "tax-0600",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "tax-0601",
+  "note": "공식 출처"
+ },
+ {
+  "ts": "2027-01-01T08:52:39",
+  "kind": "verified",
+  "id": "tax-0602",
+  "note": "공식 출처"
+ }
+]

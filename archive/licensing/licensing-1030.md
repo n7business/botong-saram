@@ -16,7 +16,7 @@ first_seen: '2026-12-30'
 last_confirmed: '2026-12-30'
 review_by: null
 supersedes: null
-superseded_by: null
+superseded_by: licensing-1107
 experiment: null
 law_ref: null
 contributor: null

@@ -4,7 +4,7 @@ domain: business-plan
 claim: 「2026년 스타트업 법률지원사업」은 4월 수정 공고로 예비창업자 대상이 '기술기반 예비창업자'로 좁혀졌으며, 기술 기반 예비창업자나
   창업기업은 2026-12-31 18:00까지 온라인으로 상담을 신청하면 지원한도 안에서 자문단의 법률·규제 자문을 받을 수 있고, 예비창업자는
   사업자등록증 같은 서류 없이 온라인 신청서와 개인정보 동의서만 내면 된다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

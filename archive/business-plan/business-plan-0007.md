@@ -3,7 +3,7 @@ id: business-plan-0007
 domain: business-plan
 claim: 대덕특구 딥테크 혁신성장 플랫폼(연구개발특구진흥재단)은 기술수요조사서를 필수로 내고 접수 순서대로 개별 인터뷰를 하므로 2026-12-31
   마감 전이라도 수요조사서를 먼저 갖춰 일찍 접수해야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.6
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-11-03'
 last_confirmed: '2026-11-03'
-review_by: null
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null

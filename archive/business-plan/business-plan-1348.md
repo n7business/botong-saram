@@ -3,7 +3,7 @@ id: business-plan-1348
 domain: business-plan
 claim: 2025년까지 팁스 R&D(일반·딥테크·글로벌)에 협약했거나 이를 완료한 창업기업은 2026-12-31 18:00까지 온라인으로 창업사업화·해외마케팅
   연계사업에 신청하면, 선정될 경우 사업별 최대 1억 5천만 원, 합계 최대 3억 원을 지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.87
 sources:

@@ -3,7 +3,7 @@ id: business-plan-0429
 domain: business-plan
 claim: 법률이나 규제 문제로 막힌 기술기반 창업기업과 예비창업자는 2026-12-31 18:00까지 스타트업 원스톱 지원센터에 온라인으로 상담을
   신청하면 법률 자문단을 연결받아 지원한도 안에서 자문을 받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

@@ -13,7 +13,7 @@ sources:
   quote: 사업소득자 40개 직종에 대한 고용보험 적용 확대를 위한 실태조사, 적용모델 설계, 관련 법령 개정 지원에 나선다.
   source: 근로복지공단 보도자료·공지
 first_seen: '2026-12-31'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: '2027-06-29'
 supersedes: null
 superseded_by: null

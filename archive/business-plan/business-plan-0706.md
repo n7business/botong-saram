@@ -3,7 +3,7 @@ id: business-plan-0706
 domain: business-plan
 claim: 중앙부처와 지자체의 그해 창업지원사업은 「중소기업창업 지원법」 제14조에 따라 하나의 통합공고로 공개되므로, 지원사업을 찾을 때는 개별
   공고를 하나씩 찾기 전에 통합공고(2026년분은 2026-12-31까지 게시)부터 확인해야 놓치는 사업이 줄어든다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -4,7 +4,7 @@ domain: business-plan
 claim: AI 전환(AX) 컨설팅이 필요한 기업은 2026-12-31까지 크몽 홈페이지에서 「기업 AX 전환 지원 프로그램」에 신청하면 10곳
   안에 뽑혀 기업당 최대 500만 원을 지원받을 수 있습니다. 선정 결과는 2027-01-08에 개별로 알려 주므로 그 전에는 지원을 전제로 AX
   일정을 확정하면 안 됩니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.6
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-16'
 last_confirmed: '2026-12-16'
-review_by: null
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null

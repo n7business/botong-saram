@@ -22,8 +22,13 @@ sources:
   seen: '2026-12-31'
   quote: Width was set, verify the rest.
   source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=HPn6uIMbATE
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2027-01-01'
+  quote: Check the scale before you quote.
+  source: THE ENGINEER (@theengineerfajob)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: null
 supersedes: null
 superseded_by: null

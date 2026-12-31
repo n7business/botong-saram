@@ -13,7 +13,7 @@ sources:
   quote: 시간 무관, 월 소득 80만 원 이상이면 가입 의무화
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: metrics-0209
 domain: metrics
 claim: 음식점·카페·제과점·반찬가게처럼 이미 영업 중인 식품 사업자는 해마다 3시간짜리 기존 영업자 위생교육을 받아야 하며, 2026년분은 작년
   12월에 들었더라도 2026년 12월 31일까지 다시 받아야 한다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 토스플레이스 사장님 스토리
 first_seen: '2026-12-03'
 last_confirmed: '2026-12-03'
-review_by: null
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null

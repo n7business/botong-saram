@@ -18,7 +18,7 @@ sources:
   quote: 사업장 단위의 퇴직연금 가입이 어려운 사람들도 노후를 준비할 수 있도록
   source: 근로복지공단 보도자료·공지
 first_seen: '2026-12-23'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: '2027-06-21'
 supersedes: null
 superseded_by: null

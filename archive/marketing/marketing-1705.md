@@ -11,8 +11,13 @@ sources:
   seen: '2026-12-30'
   quote: 9. 단문=조회수, 장문=팔로워 전략적 성장하기.
   source: 빌리쌤 (@billy___ssam)
+- url: https://www.threads.com/@billy___ssam/post/DhkkqafDBxH
+  author: 빌리쌤 (@billy___ssam)
+  seen: '2027-01-01'
+  quote: 짧은 글은 바이럴, 긴 글로 전환을 만들기
+  source: 빌리쌤 (@billy___ssam)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2027-01-01'
 review_by: null
 supersedes: null
 superseded_by: null

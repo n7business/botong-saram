@@ -3,7 +3,7 @@ id: business-plan-0426
 domain: business-plan
 claim: 팁스(R&D) 지원을 받으려면 먼저 팁스 운영사에게 투자와 추천을 받아야 하며, 그러면 2026-12-31 18:00까지 상시로 온라인
   신청해 24개월 동안 최대 8억원을 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

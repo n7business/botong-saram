@@ -3,7 +3,7 @@ id: business-plan-0330
 domain: business-plan
 claim: 경북 예천군에서 농업경영정보를 등록한 농업경영체는 2026-11-01~12-31에 농지 소재지 읍·면 행정복지센터에 신청하면 2027년
   유기농업자재를 유기 ha당 200만원, 무농약 150만원, 일반 100만원까지 지원받을 수 있다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

@@ -23,7 +23,7 @@ sources:
   quote: '[보도참고자료] 2027년도 적용 최저임금안 시간급 10,700원'
   source: 최저임금위원회 보도자료
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: '2027-06-28'
 supersedes: null
 superseded_by: null

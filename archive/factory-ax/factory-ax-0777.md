@@ -27,8 +27,18 @@ sources:
   seen: '2026-12-31'
   quote: start from this editable draft
   source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=HPn6uIMbATE
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2027-01-01'
+  quote: Mistake three, counting solids as engineering.
+  source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=E3R15j7bXoY
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2027-01-01'
+  quote: then verify bend force.
+  source: THE ENGINEER (@theengineerfajob)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-01'
 review_by: null
 supersedes: null
 superseded_by: null

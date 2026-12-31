@@ -3,7 +3,7 @@ id: business-plan-1138
 domain: business-plan
 claim: 사업자등록증상 사업장이 부산에 있고 2025년이나 2026년 연 매출이 0원 초과 3억 원 이하인 소상공인은 2026-12-31까지 동백전
   앱으로 신청하면 에너지바우처로 동백전 20만 원을 받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

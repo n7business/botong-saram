@@ -3,7 +3,7 @@ id: business-plan-0564
 domain: business-plan
 claim: 스타트업 원스톱 지원센터에 2026-12-31 18:00까지 온라인이나 전국 17개 창조경제혁신센터 방문으로 신청하는 창업기업은 개인사업자면
   사업자등록증, 법인이면 법인등기부등본을 내야 하며, 이미 선정된 창업지원사업이 있으면 선정확인서도 함께 내는 것이 좋다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 창업진흥원 사업공고
 first_seen: '2026-11-20'
 last_confirmed: '2026-11-20'
-review_by: '2027-03-20'
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null

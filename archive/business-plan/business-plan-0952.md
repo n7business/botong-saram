@@ -4,7 +4,7 @@ domain: business-plan
 claim: 인천에 본사나 공장이 있고 전년도 수출액이 2,000만 달러 이하인 식품·화장품·생활용품 중소제조업체는 2026-12-31까지 비즈오케이에서
   온라인으로 신청하면, 중국 선양시 인천 제품 홍보관 입점과 중국 온라인 플랫폼 입점·판매대행, 위생허가 등 중국 수출 필수 인증과 법률 컨설팅을
   지원받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.85
 sources:

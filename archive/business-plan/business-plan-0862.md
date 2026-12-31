@@ -3,7 +3,7 @@ id: business-plan-0862
 domain: business-plan
 claim: 서귀포시 농지에서 농사짓는 농업경영체는 2026-12-31까지 농지 소재지 읍·면·동사무소에 방문 신청하면 유기농업자재 구입비를 1ha당
   유기 200만 원, 무농약 150만 원, 일반 100만 원까지 지원받을 수 있습니다. 다만 농업경영정보를 등록하지 않았으면 대상이 아닙니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.8
 sources:

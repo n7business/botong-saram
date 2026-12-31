@@ -3,7 +3,7 @@ id: business-plan-0858
 domain: business-plan
 claim: 2025년 연매출(부가세 포함)이 2억 원 이하인 광주 광산구의 임차 소상공인은 2026-12-31까지 이메일이나 광산구청 방문으로 신청하면
   2025년 카드매출액의 0.4%를 최대 30만 원까지 카드수수료로 돌려받을 수 있습니다.
-status: verified
+status: expired
 evidence: policy
 confidence: 0.9
 sources:

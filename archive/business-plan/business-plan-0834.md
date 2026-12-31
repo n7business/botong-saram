@@ -4,7 +4,7 @@ domain: business-plan
 claim: 한라대학교 창업보육센터(원주)에는 예비창업자와 창업 7년 미만 창업자가 2026-12-31 23:59까지 이메일로 입주를 신청할 수 있습니다.
   다만 예비창업자는 입주 후 3개월 안에 사업자등록을 해야 하고, 이미 창업한 사람은 입주 후 1개월 안에 본사나 기업부설연구소·연구개발부서를 옮길
   수 있어야 합니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.88
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-03'
 last_confirmed: '2026-12-03'
-review_by: null
+review_by: '2026-12-31'
 supersedes: null
 superseded_by: null
 experiment: null
