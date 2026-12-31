@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-23'
   quote: 사업장 단위의 퇴직연금 가입이 어려운 사람들도 노후를 준비할 수 있도록
   source: 근로복지공단 보도자료·공지
+- url: https://www.comwel.or.kr/comwel/noti/pres.jsp?mode=view&article_no=2269897&board_no=892
+  author: 근로복지공단 공감소통실
+  seen: '2026-12-31'
+  quote: 사업장 단위의 퇴직연금 가입이 어려운 사람들도 노후를 준비할 수 있도록
+  source: 근로복지공단 보도자료·공지
 first_seen: '2026-12-23'
-last_confirmed: '2026-12-23'
+last_confirmed: '2026-12-31'
 review_by: '2027-06-21'
 supersedes: null
 superseded_by: null

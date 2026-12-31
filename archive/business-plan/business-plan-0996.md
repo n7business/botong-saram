@@ -4,7 +4,7 @@ domain: business-plan
 claim: 신안보·제약바이오·기후테크·K-소비재 분야 혁신 중소기업은 2026-12-30까지 중기부 「신성장 분야 혁신기업 육성사업」에 신청할 수
   있으며, 300곳에 선정되면 민간 '성장 디렉터'의 성장전략 지원과 금융·수출·인력·R&D·사업화·스마트공장 등 범부처 지원사업 묶음을 최대 5년간
   받을 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.7
 sources:
@@ -15,7 +15,7 @@ sources:
   source: 스타트업레시피 뉴스레터
 first_seen: '2026-12-09'
 last_confirmed: '2026-12-09'
-review_by: null
+review_by: '2026-12-30'
 supersedes: null
 superseded_by: null
 experiment: null

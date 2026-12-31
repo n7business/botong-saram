@@ -12,7 +12,7 @@ sources:
   quote: 아버지가 빌려준 돈을 돌려받을 권리도 상속돼.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

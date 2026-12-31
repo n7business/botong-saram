@@ -3,7 +3,7 @@ id: business-plan-1217
 domain: business-plan
 claim: 예비창업자나 창업 7년 이내 기업은 2026-12-30 18:00까지 동작구청 지역경제과에 방문하거나 이메일(2015090256@dongjak.go.kr)로
   신청하면 「동작구 청석창업지원센터」 공유오피스 18석 가운데 한 자리에 6개월 동안 입주할 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-21'
 last_confirmed: '2026-12-21'
-review_by: null
+review_by: '2026-12-30'
 supersedes: null
 superseded_by: null
 experiment: null

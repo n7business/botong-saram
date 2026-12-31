@@ -12,8 +12,18 @@ sources:
   seen: '2026-12-30'
   quote: That is desktop scale, not a warehouse vehicle.
   source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=2C4PZQYwVj0
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2026-12-31'
+  quote: One photo, width set to 1,500 millimeters.
+  source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=1bT45Sgivx8
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2026-12-31'
+  quote: Width was set, verify the rest.
+  source: THE ENGINEER (@theengineerfajob)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

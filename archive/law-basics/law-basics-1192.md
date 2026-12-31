@@ -12,7 +12,7 @@ sources:
   quote: 당첨금도 내 재산에 포함돼서 원칙적으로 1억 원을 다 갚아야 해.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: 돈을 빌리고 갚기로 한 사람이 친구라면 친구한테 청구하면 돼.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

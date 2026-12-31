@@ -13,7 +13,7 @@ sources:
   quote: 개방협력기술개발사업(기술이전사업화, 구매연계상생협력)만 대상
   source: 중소벤처기업부 사업공고
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: '2027-03-30'
 supersedes: null
 superseded_by: null

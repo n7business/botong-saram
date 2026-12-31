@@ -16,7 +16,7 @@ sources:
   source: 창업진흥원 사업공고
 first_seen: '2026-11-13'
 last_confirmed: '2026-11-13'
-review_by: '2026-12-30'
+review_by: '2027-03-13'
 supersedes: null
 superseded_by: null
 experiment: null

@@ -3,7 +3,7 @@ id: business-plan-1288
 domain: business-plan
 claim: 산업자동화·사이버보안·그린에너지 분야의 창업 7년 이내 기업(법인·개인사업자)은 2026-12-30 18:00까지 이메일(cylchoi@kpc.or.kr)로
   「제1회 한-요르단 기술융합포럼」 참가를 신청하면, 선정될 경우 1인 왕복 항공권과 암만 숙박을 지원받고 현지에서 피칭할 수 있습니다.
-status: candidate
+status: expired
 evidence: policy
 confidence: 0.9
 sources:
@@ -14,7 +14,7 @@ sources:
   source: 벤처스퀘어 지원사업 아카이브
 first_seen: '2026-12-25'
 last_confirmed: '2026-12-25'
-review_by: null
+review_by: '2026-12-30'
 supersedes: null
 superseded_by: null
 experiment: null

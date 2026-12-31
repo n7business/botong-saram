@@ -3,7 +3,7 @@ id: ai-tools-0892
 domain: ai-tools
 claim: AI 프롬프트를 자동으로 만드는 업무 도구를 고쳤다면 오류가 안 났다고 넘어가지 말고, 고치기 전과 후에 AI로 넘어가는 프롬프트 내용이
   똑같은지 직접 비교해야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

@@ -4,7 +4,7 @@ domain: ai-tools
 claim: 광고 영상을 자주 만들 AI 영상 모델을 고를 때는 품질 순위만 보지 말고 한 편을 만드는 데 드는 크레딧도 비교해야 한다. AI 영상은
   여러 번 다시 만들어야 하는 경우가 많은데, 화자 비교에서 30초 1080p 한 편이 MAGI-2는 75크레딧, Seedance 2.5는 480크레딧으로
   6.4배 차이가 났다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.45
 sources:

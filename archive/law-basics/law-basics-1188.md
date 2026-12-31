@@ -13,7 +13,7 @@ sources:
   quote: 친구의 카톡도 이체내역과 함께 보관해 두는 게 좋아.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

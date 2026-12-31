@@ -2,7 +2,7 @@
 id: law-basics-0933
 domain: law-basics
 claim: 저작권을 등록해 둔 사업자는 등록 저작물을 침해한 물품이 수출되거나 수입될 때 세관에 통관보류를 신청할 수 있다.
-status: verified
+status: merged
 evidence: policy
 confidence: 0.8
 sources:
@@ -28,5 +28,6 @@ tags:
 - 위조품
 - 수출입
 verified_by: 공식 출처
+merged_into: law-basics-0781
 ---
 자사 캐릭터·디자인·일러스트 같은 저작물을 베낀 물품이 해외에서 들어오거나 해외로 나가는 것을 막으려면, 먼저 그 저작권을 등록해 두어야 합니다. 등록된 저작물을 침해하는 물품에 대해서만 수출·수입 통관보류를 신청할 자격이 생깁니다. 굿즈나 디자인 상품을 파는 사업자라면 위조품이 유통되기 전에 핵심 저작물을 등록해 두세요.

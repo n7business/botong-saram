@@ -13,7 +13,7 @@ sources:
   quote: 참여기업은 별도 공고를 통해 모집 예정(’27. 2월)
   source: 중소벤처기업부 사업공고
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: '2027-03-30'
 supersedes: null
 superseded_by: null

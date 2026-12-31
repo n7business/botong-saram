@@ -13,7 +13,7 @@ sources:
   quote: 신칸센을 단순한 이동 수단을 넘어 연인들의 기다림과 재회
   source: 광고 건너뛰려다 걸려 넘어진 (@w0rkhardpla2hard)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

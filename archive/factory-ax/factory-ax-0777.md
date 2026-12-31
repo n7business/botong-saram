@@ -17,8 +17,18 @@ sources:
   seen: '2026-12-30'
   quote: Indexing accuracy, drive, and safety still need engineering.
   source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=2C4PZQYwVj0
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2026-12-31'
+  quote: Then engineer sensors, tension, and tolerances.
+  source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=1bT45Sgivx8
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2026-12-31'
+  quote: start from this editable draft
+  source: THE ENGINEER (@theengineerfajob)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null

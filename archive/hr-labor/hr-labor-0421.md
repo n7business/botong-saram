@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-28'
   quote: 상시근로자 50인 미만(건설업의 경우 공사 금액 50억원 미만) 사업장의 경우, 2028년 1월 1일까지 과태료 규정의 시행이 유예된다.
   source: 고용노동부 보도자료
+- url: https://www.threads.com/@angela_cpla/post/Dhao_qKE9lx
+  author: angela_cpla
+  seen: '2026-12-31'
+  quote: 위험성평가 미실시 과태료 (50인 이상)
+  source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-28'
-last_confirmed: '2026-12-28'
+last_confirmed: '2026-12-31'
 review_by: '2027-06-26'
 supersedes: hr-labor-0376
 superseded_by: null

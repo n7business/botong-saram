@@ -13,7 +13,7 @@ sources:
   quote: 인가 후에 당첨됐다면 갚을 금액이 자동으로 늘어나진 않아.
   source: 법무사 정승제 (@__jjjjjeee)
 first_seen: '2026-12-30'
-last_confirmed: '2026-12-30'
+last_confirmed: '2026-12-31'
 review_by: null
 supersedes: null
 superseded_by: null
