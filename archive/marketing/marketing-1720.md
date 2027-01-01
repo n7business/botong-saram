@@ -13,7 +13,7 @@ sources:
   quote: 문제가 발생한 경우 취할 수 있는 대응 조치와 도움을 받을 수 있는 지원 리소스를 알아봅니다.
   source: YouTube 크리에이터 (한국 공식 채널)
 first_seen: '2026-12-31'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-02'
 review_by: '2027-03-01'
 supersedes: null
 superseded_by: null

@@ -13,7 +13,7 @@ sources:
   quote: YouTube 계정을 안전하게 보호하면 내 계정의 해킹, 도용, 유출을 막을 수 있습니다.
   source: YouTube 크리에이터 (한국 공식 채널)
 first_seen: '2026-12-31'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-02'
 review_by: '2027-03-01'
 supersedes: null
 superseded_by: null

@@ -3,7 +3,7 @@ id: ai-tools-0204
 domain: ai-tools
 claim: AI가 반드시 지켜야 할 규칙이나 두 번 지적한 문제는 CLAUDE.md·메모리 같은 문서에 부탁하지 말고 퍼미션·훅·타입·린트·CI·테스트처럼
   강제력 있는 장치로 자동으로 막아야 한다.
-status: verified
+status: stale
 evidence: consensus
 confidence: 0.65
 sources:

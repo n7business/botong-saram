@@ -13,7 +13,7 @@ sources:
   quote: 작업 진행 상황에 따라 서비스 재개 시간이 변경될 수 있습니다.
   source: K-Startup 사업공고(모집중)
 first_seen: '2027-01-01'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: '2027-01-02'
 supersedes: null
 superseded_by: null

@@ -1,8 +1,9 @@
 # 보통사람 · AI 도구·트렌드 — 전체 목록(공식·여러 명·주의·실험)
-빌드 2027-01-01. SKILL.md에는 이 중 일부만 있다.
+빌드 2027-01-02. SKILL.md에는 이 중 일부만 있다.
 
 ## ⚠️ 다시 확인 필요 (개정·충돌·기한 경과)
 - ⚠️ 다시 확인 필요 · 클로드 코드를 Console API 키로 쓴다면 'claude --teleport'와 '/desktop' 명령은 쓸 수 없으므로, 웹·모바일·데스크톱으로 세션을 옮겨 다니려면 claude.ai 구독으로 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1223.md`
+- ⚠️ 다시 확인 필요 · 매주 내는 정형 보고서는 내용을 마크다운 원고로 쓰고 도구가 원고를 양식에 넣게 하면 서식 작업 시간을 크게 줄일 수 있다. 화자 사례에서는 한글에서 직접 채우면 40분쯤 걸리던 일이 10분 안팎으로 줄었다. — 요즘IT → `items/ai-tools-0930.md`
 - ⚠️ 다시 확인 필요 · AI 프롬프트를 자동으로 만드는 업무 도구를 고쳤다면 오류가 안 났다고 넘어가지 말고, 고치기 전과 후에 AI로 넘어가는 프롬프트 내용이 똑같은지 직접 비교해야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0892.md`
 - ⚠️ 다시 확인 필요 · 광고 영상을 자주 만들 AI 영상 모델을 고를 때는 품질 순위만 보지 말고 한 편을 만드는 데 드는 크레딧도 비교해야 한다. AI 영상은 여러 번 다시 만들어야 하는 경우가 많은데, 화자 비교에서 30초 1080p 한 편이 MAGI-2는 75크레딧, Seedance 2.5는 480크레딧으로 6.4배 차이가 났다. — 코드깎는노인 → `items/ai-tools-0911.md`
 - ⚠️ 다시 확인 필요 · 느린 시스템의 일부만 고쳐 기존 시스템에 붙이는 방식은 오히려 복잡도만 늘릴 수 있으므로, 얻는 성능 개선이 늘어나는 복잡도를 감당할 만한지 먼저 따져야 한다. — Anthropic Engineering 블로그 → `items/ai-tools-0874.md`
@@ -128,7 +129,7 @@
 - ⚠️ 다시 확인 필요 · 힉스필드 Seedance 2.5로 장면을 여러 개 만들 때는 720p로 생성해야 하는데, 화자 계정에서 15초 영상 기준 720p는 105크레딧, 1080p는 240크레딧으로 두 배 넘게 들었기 때문이다. — 코드깎는노인 → `items/ai-tools-0538.md`
 - ⚠️ 다시 확인 필요 · AI에게 계약서 같은 자료를 정리한 위키나 요약집을 만들게 할 때는 어떤 정보가 가장 중요한지 지시문에 분명히 적어야 하는데, 이를 적지 않으면 핵심 조건이 요약 과정에서 빠질 수 있기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0483.md`
 - ⚠️ 다시 확인 필요 · AI가 만든 문서 정리 위키는 한두 번 만들어 보고 쓸모를 판단하지 말고, 여러 번에 걸쳐 내용을 보태고 고치고 정리하게 해야 하는데, 처음 위키는 신입 직원 수준이라 이것만으로는 답을 잘 찾지 못하기 때문이다. — Anthropic Engineering 블로그 → `items/ai-tools-0484.md`
-- ⚠️ 다시 확인 필요 · 클로드 코드 업데이트를 따로 챙기기 어렵다면 Homebrew나 WinGet 대신 공식 설치 명령(Native Install)으로 설치해야 하는데, 이 방식만 백그라운드에서 자동으로 최신 버전으로 업데이트되기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0485.md`
+- ⚠️ 다시 확인 필요 · 클로드 코드를 Homebrew나 WinGet으로 설치하면 자동으로 업데이트되지 않으므로, 백그라운드에서 자동 업데이트되는 공식 설치 명령(Native Install)으로 설치하거나 brew upgrade·winget upgrade를 주기적으로 실행해야 보안 수정을 놓치지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0485.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드 설치 명령은 내려받는 동안 진행 상황을 보여 주지 않으므로 멈춘 줄 알고 끊지 말고, 끝나면 새 터미널 창을 열어 claude --version으로 버전 번호가 나오는지 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0486.md`
 - ⚠️ 다시 확인 필요 · 윈도우에서 클로드 코드를 설치할 때는 프롬프트가 PS C:\로 시작하는지 먼저 보고 PowerShell용과 CMD용 설치 명령 중 맞는 것을 넣어야 하는데, 다른 쪽 명령을 넣으면 오류가 나기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0487.md`
 - ⚠️ 다시 확인 필요 · 터미널이 낯설어 클로드 코드를 데스크톱 앱으로 쓰려면 앱만 설치하고 따로 CLI를 깔 필요는 없지만, 유료 구독이 있어야 쓸 수 있다는 점을 먼저 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0488.md`
@@ -138,7 +139,6 @@
 - ⚠️ 다시 확인 필요 · 클로드 코드에서 API 키로 페이블 5.2를 쓴다면 출력 토큰이 입력보다 5배 비싸고 캐시에서 다시 읽는 입력은 40분의 1 값이므로, 긴 자료는 매번 새로 넣지 말고 같은 맥락을 이어 쓰게 하고 결과물은 필요한 만큼만 길게 쓰게 해야 비용을 줄일 수 있다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0492.md`
 - ⚠️ 다시 확인 필요 · 구글 Vertex로 클로드 코드를 쓰면서 fast mode를 켰다면 global·us·eu 리전에서만 지원되고 Vertex가 거부하면 표준 속도로 돌아가므로, 속도가 빨라지지 않았다면 리전 설정부터 확인해야 한다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0493.md`
 - ⚠️ 다시 확인 필요 · 힉스필드 Genjutsu 영상은 1개에 50~100크레딧 이상(프로모션 적용 시 약 6달러)이 드므로, 결제 전에 가입 시 무료로 주는 Genjutsu 1회와 AI 인플루언서 5명으로 먼저 결과를 확인해야 한다. — 레인 | AI 바이브코딩 (@Vibe_RaiN) → `items/ai-tools-0496.md`
-- ⚠️ 다시 확인 필요 · 클로드 코드를 Homebrew나 WinGet으로 설치했다면 자동으로 업데이트되지 않으므로, brew upgrade나 winget upgrade를 주기적으로 실행해야 보안 수정을 놓치지 않는다. — Claude Code 공식 문서 → `items/ai-tools-0451.md`
 - ⚠️ 다시 확인 필요 · 업무용 컴퓨터에 Homebrew로 클로드 코드를 설치할 때는 claude-code@latest 대신 claude-code를 고르는 편이 좋은데, 일주일쯤 늦게 받는 대신 큰 문제가 생긴 버전은 건너뛰기 때문이다. — Claude Code 공식 문서 → `items/ai-tools-0452.md`
 - ⚠️ 다시 확인 필요 · 윈도우에서 WSL 없이 클로드 코드를 쓴다면 Git for Windows를 먼저 설치해야, 클로드 코드가 PowerShell 대신 Bash 도구로 명령을 실행할 수 있다. — Claude Code 공식 문서 → `items/ai-tools-0453.md`
 - ⚠️ 다시 확인 필요 · 컴퓨터에 ANTHROPIC_API_KEY 환경변수가 설정되어 있으면 클로드 코드가 첫 실행 때 그 키를 쓸지 묻는데, 구독 요금제로 쓰려면 승인하지 말고 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-0454.md`
@@ -168,6 +168,7 @@
 - ⚠️ 다시 확인 필요 · 클로드 코드가 사소한 결정마다 묻는 게 번거로우면 출력 스타일을 Proactive로 바꾸면 되지만, 권한 확인 창은 그대로 뜨므로 승인 기준까지 느슨해지는 것은 아니다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0389.md`
 - ⚠️ 다시 확인 필요 · 클로드 코드를 쓰면서 코딩을 직접 익히고 싶다면 출력 스타일을 Learning으로 두어야, AI가 일상적인 구현은 하고 설계 판단이 필요한 몇 줄은 내가 직접 작성하게 맡겨 준다. — Claude Code 릴리스 노트 (CHANGELOG) → `items/ai-tools-0390.md`
 - ⚠️ 다시 확인 필요 · AI로 직원 개인의 작업 속도만 높이면 이익이 늘지 않을 수 있으므로, 이익을 바라면 개별 작업 단위가 아니라 업무 흐름 전체를 다시 설계해야 한다. — 양실장의 바이브코딩대학 (@VibecodingUniversity) → `items/ai-tools-0391.md`
+- ⚠️ 다시 확인 필요 · AI가 반드시 지켜야 할 규칙이나 두 번 지적한 문제는 CLAUDE.md·메모리 같은 문서에 부탁하지 말고 퍼미션·훅·타입·린트·CI·테스트처럼 강제력 있는 장치로 자동으로 막아야 한다. — 요즘IT, 노마드 코더 Nomad Coders, 짐코딩 (@gymcoding), 서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm) → `items/ai-tools-0204.md`
 - ⚠️ 다시 확인 필요 · AI 코딩 도구에는 기능을 하나씩 맡기고 잘된 상태마다 git 커밋해 두어야, 결과가 잘못되거나 되감기가 일부만 복구될 때도 바로 앞 세이브 포인트로 돌아갈 수 있다. — 코드깎는노인 → `items/ai-tools-0259.md`
 - ⚠️ 다시 확인 필요 · AI 에이전트의 메모리에는 화면이나 시스템에서 바로 확인되는 정보를 쌓지 말고, 직접 알아낸 전략·계획·검증된 규칙만 적어야 오래된 기록을 뒤지느라 작업이 늦어지는 일을 줄일 수 있다. — Anthropic Engineering 블로그 → `items/ai-tools-0273.md`
 - ⚠️ 다시 확인 필요 · 최신 Claude 모델에는 메모리에 무엇을 적을지 고정 규칙을 주지 말고 메모리의 용도만 알려 줘야, 메모리로 얻는 성능 향상을 잃지 않는다. — Anthropic Engineering 블로그 → `items/ai-tools-0274.md`
@@ -274,6 +275,13 @@
 - ⚠️ 다시 확인 필요 · 영상 AI 생성 비용(포인트)은 모델마다 20~160으로 크게 다르고 할인·가격 변동이 잦으므로, 만들기 전에 생성하기 버튼에 표시된 비용을 반드시 확인한다. — 코드깎는노인 → `items/ai-tools-0139.md`
 
 ## 🏛 공식 발표 · 📚 연구·저서
+- 🏛 공식 발표 · 클로드 코드에서 로그아웃하면 연결해 둔 MCP 서버 로그인과 플러그인 비밀값까지 함께 지워지므로, 계정만 바꾸려면 로그아웃하지 말고 /login이나 VS Code의 Switch account를 써야 한다. — Claude Code 공식 문서 → `items/ai-tools-1670.md`
+- 🏛 공식 발표 · VS Code에서 클로드 코드를 쓸 때는 지금 열어 둔 파일과 드래그해 선택한 글자를 클로드가 기본으로 알게 되므로, 고객 정보가 든 파일은 닫고 선택도 풀어 둔 뒤 질문해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1671.md`
+- 🏛 공식 발표 · 클로드 구독이 살아 있는데 클로드 코드에 'This organization has been disabled'가 뜨면 다시 결제하지 말고, 컴퓨터에 남은 예전 API 키가 구독 로그인 대신 쓰이고 있는지부터 확인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1672.md`
+- 🏛 공식 발표 · 클로드 코드에 로그인할 때 브라우저가 안 열리거나 로그인 뒤 localhost 연결 오류가 나면, 터미널에서 c를 눌러 로그인 주소를 복사해 브라우저에서 직접 열고 나온 코드를 붙여 넣으면 된다. — Claude Code 공식 문서 → `items/ai-tools-1673.md`
+- 🏛 공식 발표 · 윈도우에서 npm으로 클로드 코드를 설치하다 'running scripts is disabled on this system' 오류가 나면, 보안 정책을 풀기 전에 PowerShell용 공식 설치 명령으로 바꿔 설치하면 된다. — Claude Code 공식 문서 → `items/ai-tools-1674.md`
+- 🏛 공식 발표 · 클로드 코드를 npm으로 설치했다면 sudo를 붙여 설치하거나 npm update -g로 올리지 말고, npm install -g @anthropic-ai/claude-code@latest로 업데이트해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1675.md`
+- 🏛 공식 발표 · 클로드 코드를 올릴 클라우드 서버(VPS)를 빌릴 때는 메모리 4GB 이상을 골라야 하며, 작은 서버에서 설치가 'Killed'로 끝나면 메모리 부족부터 의심해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1676.md`
 - 🏛 공식 발표 · 맥에서 클로드 코드 로그인 정보가 암호화되지 않은 파일로 저장되는 것을 막으려면, claude doctor에 'macOS Keychain is not writable' 경고가 있는지 확인하고 키체인을 고친 뒤 다시 로그인해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1609.md`
 - 🏛 공식 발표 · 윈도우에서 클로드 코드가 실행하는 명령을 샌드박스로 격리하려면 일반 윈도우나 WSL 1이 아니라 WSL 2 안에 설치해야 한다. — Claude Code 공식 문서 → `items/ai-tools-1610.md`
 - 🏛 공식 발표 · 클로드 코드를 stable 채널로 쓰는데 새로 나온 모델을 바로 써야 한다면, 자동 업데이트 채널을 latest로 바꿔야 한다. — Claude Code 공식 문서 → `items/ai-tools-1611.md`
@@ -456,7 +464,6 @@
 - 🏛 공식 발표 · AI 도구 품질 이상은 막연한 불만 대신 /feedback 명령이나 재현 가능한 구체 예시로 보고해야 실제 수정으로 이어진다. — Anthropic Engineering 블로그 → `items/ai-tools-0005.md`
 
 ## 👥 여러 출처가 반복해서 말하는 것
-- 👥 출처 4곳 · AI가 반드시 지켜야 할 규칙이나 두 번 지적한 문제는 CLAUDE.md·메모리 같은 문서에 부탁하지 말고 퍼미션·훅·타입·린트·CI·테스트처럼 강제력 있는 장치로 자동으로 막아야 한다. — 요즘IT, 노마드 코더 Nomad Coders, 짐코딩 (@gymcoding), 서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm) → `items/ai-tools-0204.md`
 - 👥 출처 3곳 · 앱스토어나 플레이스토어에서 'Higgsfield' 앱을 찾아 설치하지 말아야 한다. 화자에 따르면 힉스필드는 모바일 앱이 없어서 스토어에 있는 같은 이름의 앱은 힉스필드가 만든 것이 아니기 때문이다. — 노마드 코더 Nomad Coders, 레인 | AI 바이브코딩 (@Vibe_RaiN), 코드깎는노인 → `items/ai-tools-0727.md`
 - 👥 출처 2곳 · Claude로 PPT를 만들 때는 레퍼런스 이미지·컬러 코드·폰트 파일·로고 여백 지시를 함께 주고 2페이지 샘플만 먼저 뽑아 수정한 뒤 전체를 생성하고, 완성된 디자인은 스킬로 저장해 재사용한다. — 요즘IT, 레인 | AI 바이브코딩 (@Vibe_RaiN) → `items/ai-tools-0017.md`
 - 👥 출처 2곳 · IDE 설치·프로젝트 생성·GitHub 연결 같은 개발 환경 설정에서 막히면 검색하지 말고 Claude Code에 그대로 물어보고, 오류 메시지는 복사해서 통째로 던진다. — 요즘IT, 서울대 한범 교수의 AI 바이브코딩 (@ProfHanBuhm) → `items/ai-tools-0035.md`

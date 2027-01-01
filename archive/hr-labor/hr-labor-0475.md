@@ -13,7 +13,7 @@ sources:
   quote: 내년 1월부터 푸른씨앗 가입 대상이 기존 50인 미만에서 100인 미만 사업장으로 확대된다.
   source: 근로복지공단 보도자료·공지
 first_seen: '2026-12-31'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: '2027-06-29'
 supersedes: null
 superseded_by: null

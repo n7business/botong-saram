@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-25'
   quote: 특히 쪼개기 계약·휴게시설 등 공동주택 취약 분야에 대한 사업장 감독과 컨설팅을 강화하고
   source: 고용노동부 보도자료
+- url: https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20512
+  author: 고용노동부
+  seen: '2027-01-02'
+  quote: 취약 업종에는쪼개기 계약과 차별에 대한 감독&middot;컨설팅을 집중하고
+  source: 고용노동부 보도자료
 first_seen: '2026-12-25'
-last_confirmed: '2026-12-25'
+last_confirmed: '2027-01-02'
 review_by: '2027-06-23'
 supersedes: null
 superseded_by: null

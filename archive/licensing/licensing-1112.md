@@ -13,7 +13,7 @@ sources:
   quote: 상세검색 버튼을 클릭하여 분야 및 신청 상태 등 검색 조건을 추가할 수 있습니다.
   source: 중소벤처24
 first_seen: '2027-01-01'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: null
 supersedes: null
 superseded_by: null

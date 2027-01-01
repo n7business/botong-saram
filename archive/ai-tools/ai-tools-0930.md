@@ -3,7 +3,7 @@ id: ai-tools-0930
 domain: ai-tools
 claim: 매주 내는 정형 보고서는 내용을 마크다운 원고로 쓰고 도구가 원고를 양식에 넣게 하면 서식 작업 시간을 크게 줄일 수 있다. 화자 사례에서는
   한글에서 직접 채우면 40분쯤 걸리던 일이 10분 안팎으로 줄었다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.7
 sources:

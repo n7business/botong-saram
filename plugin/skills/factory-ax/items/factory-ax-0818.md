@@ -4,10 +4,12 @@
 
 AI가 만든 모델은 여러 부품이 한 덩어리로 합쳐진 것처럼 보일 수 있습니다. 파일을 받으면 CAD 프로그램에서 부품을 하나씩 떼어 냈다가 다시 조립해 보세요. 그다음 모든 방향으로 돌려 보며 빠지거나 붙어 버린 부품이 없는지 확인합니다. 부품이 따로 움직여야 이후 설계 변경이 수월합니다. 부품 개수가 많다고 해서 실제로 제작할 수 있는 설계라는 뜻은 아닙니다.
 
-- 근거 anecdote · 처음 2026-12-31 · 최근 확인 2026-12-31 · 재검토 —
+- 근거 anecdote · 처음 2026-12-31 · 최근 확인 2027-01-02 · 재검토 —
 
 ## 출처
 - THE ENGINEER (@theengineerfajob) · 2026-12-31 · https://www.youtube.com/watch?v=1bT45Sgivx8
   > Trap three, solids that look merged.
 - THE ENGINEER (@theengineerfajob) · 2026-12-31 · https://www.youtube.com/watch?v=2C4PZQYwVj0
   > 106 blocks, each movable in your CAD program.
+- THE ENGINEER (@theengineerfajob) · 2027-01-02 · https://www.youtube.com/watch?v=c7023SipsnQ
+  > 40 separate solids, not one surface.

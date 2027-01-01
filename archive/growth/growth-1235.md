@@ -3,7 +3,7 @@ id: growth-1235
 domain: growth
 claim: 중소벤처기업부 지역별 통계에서 대전 중소기업 수를 인용할 때는 화면 위쪽 숫자(20.1만 개)를 바로 옮기지 말고 아래 연도 표의 숫자(21.1만
   개)와 맞춰 봐야 한다.
-status: verified
+status: stale
 evidence: observed
 confidence: 0.75
 sources:
@@ -21,7 +21,7 @@ first_seen: '2026-12-31'
 last_confirmed: '2026-12-31'
 review_by: '2027-03-31'
 supersedes: null
-superseded_by: null
+superseded_by: growth-1286
 experiment: null
 law_ref: null
 contributor: null

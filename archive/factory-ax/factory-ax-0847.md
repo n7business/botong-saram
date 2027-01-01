@@ -14,7 +14,7 @@ sources:
     지지 않습니다.
   source: KAMP 인공지능 제조 플랫폼 — 제조AI 적용 우수사례
 first_seen: '2027-01-01'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: '2027-04-01'
 supersedes: null
 superseded_by: null

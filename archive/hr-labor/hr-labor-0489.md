@@ -12,8 +12,13 @@ sources:
   seen: '2027-01-01'
   quote: 실질적으로 근로자임에도 사업소득자로 처리돼 사회보험의 보호를 받지 못하는 이른바 ‘가짜 3.3’ 노동자의 권리보호
   source: 근로복지공단 보도자료·공지
+- url: https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20512
+  author: 고용노동부
+  seen: '2027-01-02'
+  quote: 가짜 3.3 등 편법적 고용 관행 근절을 통해
+  source: 고용노동부 보도자료
 first_seen: '2027-01-01'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: '2027-06-30'
 supersedes: null
 superseded_by: null

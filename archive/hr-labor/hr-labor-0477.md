@@ -12,8 +12,13 @@ sources:
   seen: '2026-12-31'
   quote: 사업소득자 40개 직종에 대한 고용보험 적용 확대를 위한 실태조사, 적용모델 설계, 관련 법령 개정 지원에 나선다.
   source: 근로복지공단 보도자료·공지
+- url: https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20512
+  author: 고용노동부
+  seen: '2027-01-02'
+  quote: 인적용역 사업소득자까지 고용보험 적용을 확대하여
+  source: 고용노동부 보도자료
 first_seen: '2026-12-31'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: '2027-06-29'
 supersedes: null
 superseded_by: null

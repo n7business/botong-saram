@@ -13,7 +13,7 @@ sources:
   quote: '변경내역 : 지역소득 통계표 내 분기 지역내총생산(GRDP) 추가 제공'
   source: KOSIS 국가통계포털
 first_seen: '2026-12-31'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-02'
 review_by: '2027-03-31'
 supersedes: null
 superseded_by: null

@@ -1,4 +1,4 @@
-# 클로드 코드 업데이트를 따로 챙기기 어렵다면 Homebrew나 WinGet 대신 공식 설치 명령(Native Install)으로 설치해야 하는데, 이 방식만 백그라운드에서 자동으로 최신 버전으로 업데이트되기 때문이다.
+# 클로드 코드를 Homebrew나 WinGet으로 설치하면 자동으로 업데이트되지 않으므로, 백그라운드에서 자동 업데이트되는 공식 설치 명령(Native Install)으로 설치하거나 brew upgrade·winget upgrade를 주기적으로 실행해야 보안 수정을 놓치지 않는다.
 
 ⚠️ 다시 확인 필요 · Claude Code 공식 문서
 

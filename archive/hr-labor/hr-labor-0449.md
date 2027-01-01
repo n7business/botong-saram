@@ -15,7 +15,7 @@ sources:
     1월 지급분 부터 적용입니다.'
   source: 노무사 박혜리 | 혜리로운 노무생활 (@angela_cpla)
 first_seen: '2026-12-30'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: null
 supersedes: null
 superseded_by: null

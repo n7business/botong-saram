@@ -13,7 +13,7 @@ sources:
   quote: 2025년 기준 기업규모 및 장애인 기업 관련 통계표
   source: KOSIS 국가통계포털
 first_seen: '2027-01-01'
-last_confirmed: '2027-01-01'
+last_confirmed: '2027-01-02'
 review_by: '2027-04-01'
 supersedes: null
 superseded_by: null

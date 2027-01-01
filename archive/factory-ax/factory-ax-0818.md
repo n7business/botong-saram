@@ -17,8 +17,13 @@ sources:
   seen: '2026-12-31'
   quote: 106 blocks, each movable in your CAD program.
   source: THE ENGINEER (@theengineerfajob)
+- url: https://www.youtube.com/watch?v=c7023SipsnQ
+  author: THE ENGINEER (@theengineerfajob)
+  seen: '2027-01-02'
+  quote: 40 separate solids, not one surface.
+  source: THE ENGINEER (@theengineerfajob)
 first_seen: '2026-12-31'
-last_confirmed: '2026-12-31'
+last_confirmed: '2027-01-02'
 review_by: null
 supersedes: null
 superseded_by: null
